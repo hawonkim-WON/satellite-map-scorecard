@@ -1,0 +1,176 @@
+{
+ "sampled": 3363,
+ "read": 3363,
+ "blocks": 169,
+ "frame": {
+  "symbol": 317449,
+  "outline_500_1000": 10602,
+  "outline_1000_2500": 8976,
+  "outline_under_500": 6420,
+  "outline_2500_10000": 3589,
+  "outline_10000_up": 363
+ },
+ "outlined_buildings": {
+  "captured": 0.8639,
+  "ci": [
+   0.8132,
+   0.8893
+  ],
+  "majority_built": 0.7228,
+  "mean_built_share": 0.6931
+ },
+ "symbol_buildings": {
+  "captured": 0.36,
+  "ci": [
+   0.2757,
+   0.4325
+  ],
+  "n": 600,
+  "majority_built": 0.2017,
+  "mean_built_share": 0.2222
+ },
+ "by_stratum": {
+  "outline_10000_up": {
+   "n": 363,
+   "captured": 0.9421,
+   "majority_built": 0.8815,
+   "mean_built_share": 0.8399,
+   "mean_cells": 384.8,
+   "ring_built": 0.5569,
+   "top_class_when_missed": {
+    "grassland": 10,
+    "tree cover": 5,
+    "bare": 4,
+    "water": 2
+   }
+  },
+  "outline_1000_2500": {
+   "n": 600,
+   "captured": 0.9233,
+   "majority_built": 0.81,
+   "mean_built_share": 0.7623,
+   "mean_cells": 43.4,
+   "ring_built": 0.4813,
+   "top_class_when_missed": {
+    "grassland": 22,
+    "tree cover": 17,
+    "bare": 5,
+    "cropland": 1,
+    "water": 1
+   }
+  },
+  "outline_2500_10000": {
+   "n": 600,
+   "captured": 0.9483,
+   "majority_built": 0.8967,
+   "mean_built_share": 0.8446,
+   "mean_cells": 104.1,
+   "ring_built": 0.5582,
+   "top_class_when_missed": {
+    "grassland": 20,
+    "tree cover": 5,
+    "bare": 5,
+    "water": 1
+   }
+  },
+  "outline_500_1000": {
+   "n": 600,
+   "captured": 0.8683,
+   "majority_built": 0.7217,
+   "mean_built_share": 0.6943,
+   "mean_cells": 23.6,
+   "ring_built": 0.4104,
+   "top_class_when_missed": {
+    "grassland": 39,
+    "tree cover": 33,
+    "bare": 4,
+    "cropland": 1,
+    "water": 1,
+    "moss": 1
+   }
+  },
+  "outline_under_500": {
+   "n": 600,
+   "captured": 0.7217,
+   "majority_built": 0.4967,
+   "mean_built_share": 0.5016,
+   "mean_cells": 14.9,
+   "ring_built": 0.2955,
+   "top_class_when_missed": {
+    "tree cover": 89,
+    "grassland": 64,
+    "bare": 7,
+    "water": 3,
+    "cropland": 3,
+    "moss": 1
+   }
+  },
+  "symbol": {
+   "n": 600,
+   "captured": 0.36,
+   "majority_built": 0.2017,
+   "mean_built_share": 0.2222,
+   "mean_cells": 7.6,
+   "ring_built": 0.1323,
+   "top_class_when_missed": {
+    "tree cover": 249,
+    "grassland": 129,
+    "bare": 3,
+    "cropland": 2,
+    "moss": 1
+   }
+  }
+ },
+ "by_type": {
+  "barn": {
+   "n": 104,
+   "captured": 0.7115
+  },
+  "greenhouse": {
+   "n": 70,
+   "captured": 0.6571
+  },
+  "school": {
+   "n": 179,
+   "captured": 0.9385
+  },
+  "unspecifiedBuilding": {
+   "n": 2915,
+   "captured": 0.7746
+  }
+ },
+ "by_surroundings": {
+  "outline / ring under 1% built": {
+   "n": 216,
+   "captured": 0.5
+  },
+  "outline / 1-10%": {
+   "n": 408,
+   "captured": 0.701
+  },
+  "outline / 10-30%": {
+   "n": 398,
+   "captured": 0.8467
+  },
+  "outline / over 30%": {
+   "n": 1741,
+   "captured": 0.9696
+  },
+  "symbol / ring under 1% built": {
+   "n": 193,
+   "captured": 0.1036
+  },
+  "symbol / 1-10%": {
+   "n": 201,
+   "captured": 0.2935
+  },
+  "symbol / 10-30%": {
+   "n": 108,
+   "captured": 0.5185
+  },
+  "symbol / over 30%": {
+   "n": 98,
+   "captured": 0.8265
+  }
+ }
+}

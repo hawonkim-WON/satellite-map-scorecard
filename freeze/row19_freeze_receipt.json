@@ -1,0 +1,7 @@
+{"frozen": "2026-12-27", "row": "ESA WorldCover 2021 built-up class vs buildings of the British Columbia TRIM Enhanced Base Map",
+ "sha256": {"src/fetch_buildings.py": "2662d5f08ae3f36f22afae2d204f06b66b448e1894b5e8c96657bb1d23e5c71a", "src/frame_bld.py": "d5601c4ffdd9d9a138680d21d41f29fad0ccb97cbf66fb3fc6b95a38b36a8407", "src/score_bld.py": "a364a3e0cdcee78b8e97aaaf93620c0f8beec949552834f45fc962f633b8f8c9", "src/summarise_bld.py": "6b32f81372d0663628e257eadb9d87efca83869896fa9120218fb8bdbff2b648", "config/params.json": "1496eae7dd70e4f6526eb921d2a9323938acc9ecd5a245a2917446b4fb40325d",
+  "freeze/frame_counts.json": "063acc7df4a0aacd1d92c8434b91ede3d642211b0863315f060af1ebe11a5821", "freeze/test_sample.csv": "0bf3cc51f7a47316edd182c0b81aec94107d43b264b9b2bfe8a3d71f8ecb6bfa",
+  "all downloaded building pages, concatenated in name order (not in the repository)": "670c27a1dab948e8d2fbf5f446657ad1fb2b892d60e0a71f7f18beffc0b54da4",
+  "test_buildings.gpkg (outlines of the test sample, not in the repository)": "8b421ffb2de04b0b4b4b168a90b4bbc508db885ae3b8a23d9dd39bdc9fd380b5"},
+ "state_at_freeze": "the map has been read only at the development sample (1,550 buildings in 49 blocks)",
+ "rules_set": "by the assistant, before the map was read at any test building"}

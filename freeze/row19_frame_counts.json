@@ -1,0 +1,22 @@
+{
+ "dev": {
+  "symbol": 81169,
+  "outline_500_1000": 2016,
+  "outline_1000_2500": 1481,
+  "outline_under_500": 1055,
+  "outline_2500_10000": 511,
+  "outline_10000_up": 50
+ },
+ "test": {
+  "symbol": 317449,
+  "outline_500_1000": 10602,
+  "outline_1000_2500": 8976,
+  "outline_under_500": 6420,
+  "outline_2500_10000": 3589,
+  "outline_10000_up": 363
+ },
+ "blocks": {
+  "dev": 102,
+  "test": 406
+ }
+}

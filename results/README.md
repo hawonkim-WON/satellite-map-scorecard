@@ -19,6 +19,7 @@
 - `row16_forest_type/` – `test_summary.json`, `test_scored.csv` (one row per plot: plot id, block, position, survey year, record cover type `type_couv`, height and density class, map value, map type).
 - `row17_tree_cover/` – `test_summary.json`, `test_scored.csv` (one row per plot: plot id, block, position, survey year, cover type, height class, density class `cl_dens`, map tree cover at the cell `map_cover`, mean of the 3 × 3 cells `map_cover_3x3`).
 - `row18_crop_grass_100m/` – `test_summary.json`, `test_pair.json` (100 m against 10 m on the same parcels), `test_sampled.csv` (one row per parcel: file, declared crop, area, centre point, `wc_top` = the 10 m map's class from row 14, `map_value` = the 100 m map's class code, `top` = that class folded to the row 14 legend). CC BY-SA 4.0.
+- `row19_builtup/` – `test_summary.json` only. The table with one row per building is withheld: the building records are "Access Only" in the BC Data Catalogue. The freeze receipt holds its hash and the hash of the test sample list.
 
 Column notes
 

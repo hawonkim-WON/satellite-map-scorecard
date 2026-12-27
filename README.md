@@ -1,7 +1,7 @@
 # Public satellite map scorecard
 
 Public satellite maps, each scored once against government records that were made without satellites.
-Eighteen rows so far: two burned-area rows, one flood row, one land cover row, one tree height row, one forest loss row, one forest baseline row, two biomass rows, two crop rows, two surface water rows, one elevation row, one wetland row, one forest type row, one tree cover row, one row that repeats the cropland and grassland test with a 100 m map.
+Nineteen rows so far: two burned-area rows, one flood row, one land cover row, one tree height row, one forest loss row, one forest baseline row, two biomass rows, two crop rows, two surface water rows, one elevation row, one wetland row, one forest type row, one tree cover row, one row that repeats the cropland and grassland test with a 100 m map, one buildings row.
 The scoring rules were fixed and committed before the test data was scored.
 
 This is a research note. It is not a product claim, and the numbers describe these maps in the regions tested only.
@@ -38,6 +38,42 @@ so both numbers are shown. The low figure in row 1 reflects a gap in one distrib
 
 For reference, on the same 388 fires the Hansen Global Forest Change loss-year map marks 367 (94.6%).
 That map shows tree cover loss of any cause, including logging, so it is not a like-for-like burned-area map.
+
+## Row 19: buildings
+
+ESA WorldCover 2021 v200 (10 m), built-up class, against the buildings of the British Columbia government base map (TRIM Enhanced Base Map, 433,681 buildings; the catalogue says the data were first collected in the 1990s and are no longer maintained).
+The record has two kinds: about 33,000 buildings drawn by their own outline, and about 400,000 small buildings drawn as a standard square of about 145 m² at their position ("symbol").
+Blocks of 0.5° were split at random, 102 for development and 406 for test; 3,363 test buildings were drawn by stratum and all were read.
+A building is captured when more than 10% of the 10 m cells its outline touches are built-up on the map (the threshold of row 11).
+
+| | Test | 95% interval | Development |
+|---|---|---|---|
+| **Outlined buildings** (29,950 in the frame, size classes weighted) | **86.4%** | 81.3–88.9 | 88.1% |
+| **Symbol buildings** (317,449 in the frame) | 216 / 600 (**36.0%**) | 27.6–43.3 | 31.7% |
+
+| Stratum | Buildings | Captured | More than half built-up | Built-up in the ring 90–180 m away |
+|---|---|---|---|---|
+| Symbol (about 145 m²) | 600 | 36.0% | 20.2% | 13.2% |
+| Outline under 500 m² | 600 | 72.2% | 49.7% | 29.6% |
+| Outline 500–1,000 m² | 600 | 86.8% | 72.2% | 41.0% |
+| Outline 1,000–2,500 m² | 600 | 92.3% | 81.0% | 48.1% |
+| Outline 2,500–10,000 m² | 600 | 94.8% | 89.7% | 55.8% |
+| Outline 10,000 m² or more | 363 | 94.2% | 88.2% | 55.7% |
+
+| Built-up share of the ring | Outlined captured | Symbol captured |
+|---|---|---|
+| Under 1% (isolated) | 108 / 216 (50.0%) | 20 / 193 (10.4%) |
+| 1–10% | 70.1% | 29.4% |
+| 10–30% | 84.7% | 51.9% |
+| Over 30% | 97.0% | 82.7% |
+
+- The map sees built-up areas rather than buildings: the same size of building is found in town and missed when it stands alone.
+- Of 384 missed symbol buildings the map calls 249 tree cover and 129 grassland.
+- **Misses only.** Buildings put up after the base map are not in the record, so false alarms cannot be measured.
+- **The record is old.** A building demolished since is counted as a miss although the map is right; we do not know how many. This pushes the capture rate down.
+- The map class includes roads and paved surfaces; a car park beside the building counts as capture. This pushes the capture rate up. The 10% threshold is lenient: with "more than half", outlined 72.3% and symbol 20.2%.
+- A symbol is not the building's shape or exact position.
+- **The building records are not in this repository.** The province lists this dataset as "Access Only", not under its open licence, so we publish the code, the counts and the summary, and no table with one row per building. `fetch_buildings.py` downloads the records from the province's public service.
 
 ## Row 18: cropland and grassland on a 100 m map
 
@@ -490,6 +526,8 @@ were under water a year earlier. It does mean that a flood flag on this map is n
 
 22. A class with the same name points at different land on different maps: declared grassland in Europe is called grassland 86% of the time on a 10 m map (row 14) and 8% on a 100 m map (row 18), while annual crops are 96% and 90%. Change the map and "grassland area" changes wholesale.
 
+23. Small things are found when what surrounds them is the same thing: a building is captured 97% of the time inside a built-up area and half the time (one in ten for small buildings) when it stands alone (row 19). Surroundings, not only size, decide capture.
+
 ## Limits
 
 - Few regions: British Columbia for fire, English floodplains for flood, the European Union for land cover, forest and crops, southern and central Quebec for tree height, logging and biomass. Do not carry the numbers elsewhere.
@@ -499,6 +537,7 @@ were under water a year earlier. It does mean that a flood flag on this map is n
 - Row 3 is small: 59 outlines from 12 events, 31 of them from January 2024. Intervals are drawn by event.
 - Rows 2a and 2b are different products, so the two years are not pooled.
 - Rows 2 and 3 reuse the row 1 rules; they were not chosen separately. The row 4 rules were set before the 2022 survey was laid on any map. The row 5 rules were set before any map was read at a test plot; the lidar at the test plots had been read first, to compare its make-up with the development sheets.
+- Row 19: British Columbia only; misses only; record from the 1990s; per-building tables withheld for licence reasons.
 - Row 18: seven European regions, parcels of 1 ha or more, one cell per parcel; map 2019 against declarations 2021; cropland definition not checked.
 - Row 17: southern Quebec, stands 7 m or taller; density class ranges not confirmed from a document; meanings of the two cover numbers not reconciled.
 - Row 16: southern Quebec, stands 7 m or taller; one 100 m cell against a stand class; definitions of mixed not reconciled.
@@ -520,6 +559,7 @@ were under water a year earlier. It does mean that a flood flag on this map is n
 
 - `code/fire/` – mosaic builders (`mcd64.py`, `mcd64_fill.py`, `gabam.py`), `score_fire.py`, `summarise.py`, settings.
 - `code/flood/` – `score_flood.py`, `summarise_flood.py`, settings.
+- `code/builtup/` – `fetch_buildings.py`, `frame_bld.py` (blocks, strata, samples), `score_bld.py`, `summarise_bld.py`, settings.
 - `code/crop_grass_100m/` – `clip_map.py`, `sample_lc100.py` (class at the parcel's centre point), `pair_maps.py`, settings. The summary is made with `code/crop_grass/summarise_cg.py`, unchanged.
 - `code/tree_cover/` – `clip_map.py` (reads the tile index of the global file and fetches the Quebec window), `score_cover.py`, settings.
 - `code/forest_type/` – `clip_map.py` (cuts the Quebec window out of the global file on Zenodo), `score_type.py`, settings. The plots come from `code/biomass/prep_plots.py`.
@@ -560,6 +600,7 @@ The raw inputs are not included. They can be downloaded from the sources below.
 - Copernicus Global Land Service Land Cover 100 m, collection 3, epoch 2019: Zenodo, doi:10.5281/zenodo.3939050 (CC BY 4.0). Buchhorn et al. 2020.
 - JRC Global Surface Water v1.4 (occurrence 1984–2021): European Commission, Joint Research Centre. Pekel et al. 2016, Nature 540:418–422.
 - Freshwater Atlas lakes and wetlands: Province of British Columbia, Open Government Licence – British Columbia.
+- Buildings – TRIM Enhanced Base Map (EBM): Province of British Columbia, listed as "Access Only" in the BC Data Catalogue. Not redistributed here.
 - ESA WorldCereal 2021 products v100: Zenodo, doi:10.5281/zenodo.7875105 (CC BY 4.0). Van Tricht et al. 2023, Earth System Science Data 15:5491–5515.
 - EuroCrops 2021 country files: Zenodo, doi:10.5281/zenodo.14094196 (CC BY-SA 4.0). Schneider et al. 2023, Scientific Data.
 - ESA CCI Biomass v7.0 (Santoro and Cartus 2026), ESA Climate Change Initiative, free and open access; tiles from the CEDA Archive.
@@ -595,6 +636,7 @@ The raw inputs are not included. They can be downloaded from the sources below.
 | 16 | `8a756ee`, 2026-12-23 15:20 | `0f8b614`, 2026-12-23 15:21 |
 | 17 | `ff8c2d3`, 2026-12-26 21:25 | `bbcb7bb`, 2026-12-26 21:26 |
 | 18 | `6d26ae1`, 2026-12-27 06:53 | `85d89ed`, 2026-12-27 06:54 |
+| 19 | `c880cb5`, 2026-12-27 07:02 | `4bfa952`, 2026-12-27 07:05 |
 
   These hashes cannot be checked from outside. What can be checked is that the frozen file hashes in `freeze/` match the files in `code/`.
 
