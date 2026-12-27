@@ -1,0 +1,8 @@
+{"frozen": "2026-12-27", "row": "Copernicus LC100 2019 (100 m) cropland and herbaceous vegetation vs EuroCrops 2021 declarations, same parcels as row 14",
+ "sha256": {"src/clip_map.py": "1a26aaead22d71d70c60d500dcaf3a9b5b99c2c37dfd30874e8c757bd3fc6a30", "src/sample_lc100.py": "cd517a6f9dc82894f7d4f938e96b4859db6a13c8559f2a92f50ed294084aa7a9", "src/pair_maps.py": "56f4cec9943245c57c971cc7f325ca9bdfc464c410bb9589a8e0634e45013edc", "config/params.json": "91cd9545c46584f8da2cecb53c5c26e8bb19ea62b8776b54ad53b51554193e71",
+  "../row14_crop_grass/src/summarise_cg.py (used unchanged)": "afe38fbbcf5b07a9d86475aef9b6df9159e16c25c664f0d1ce6f71d374d2fccd",
+  "map window cut from the Zenodo file (lc100_2019_eu.tif, not in the repository)": "851e9ede3764ca6a61e7b05f6b63075c1039043a827d650efcaf88fa9162a14a",
+  "row 14 test table (test_sampled.csv, gives parcel centre points and the 10 m result)": "85357cf7b481c9fde9bfe271a887e815d03ebf7184f03d1e0e2d7bc1eac22cac",
+  "row 14 development table (dev_sampled.csv)": "a23300c4b875bbbe4ab10b0ad0f36a40d0c11dbf2e39f865b1d5a595d83c056f"},
+ "state_at_freeze": "this map has been read only at development parcels (Austria, Flanders, Latvia); the test parcels were scored against other maps in rows 10 and 14",
+ "rules_set": "by the assistant, before this map was read at any test parcel"}

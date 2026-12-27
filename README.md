@@ -1,7 +1,7 @@
 # Public satellite map scorecard
 
 Public satellite maps, each scored once against government records that were made without satellites.
-Seventeen rows so far: two burned-area rows, one flood row, one land cover row, one tree height row, one forest loss row, one forest baseline row, two biomass rows, two crop rows, two surface water rows, one elevation row, one wetland row, one forest type row, one tree cover row.
+Eighteen rows so far: two burned-area rows, one flood row, one land cover row, one tree height row, one forest loss row, one forest baseline row, two biomass rows, two crop rows, two surface water rows, one elevation row, one wetland row, one forest type row, one tree cover row, one row that repeats the cropland and grassland test with a 100 m map.
 The scoring rules were fixed and committed before the test data was scored.
 
 This is a research note. It is not a product claim, and the numbers describe these maps in the regions tested only.
@@ -38,6 +38,37 @@ so both numbers are shown. The low figure in row 1 reflects a gap in one distrib
 
 For reference, on the same 388 fires the Hansen Global Forest Change loss-year map marks 367 (94.6%).
 That map shows tree cover loss of any cause, including logging, so it is not a like-for-like burned-area map.
+
+## Row 18: cropland and grassland on a 100 m map
+
+Copernicus Global Land Service LC100 2019 (100 m), discrete classification, against the same EuroCrops 2021 declared parcels as row 14 (seven test files, 25,747 parcels of 1 ha or more, all read).
+The map is read at the one cell that holds the parcel's centre point. Forest classes are folded into "tree cover". Declared groups and headline are those of row 14.
+
+| | 100 m map (this row) | 95% interval | Development | 10 m map (row 14, same parcels) |
+|---|---|---|---|---|
+| **Annual crop called cropland** | 11,206 / 12,396 (**90.4%**) | 89.4–91.4 | 86.7% | 96.3% |
+| **Grassland called herbaceous vegetation** | 941 / 11,171 (**8.4%**) | 7.2–9.7 | 18.1% | 85.6% |
+
+| What the map calls declared grassland | Parcels | Share |
+|---|---|---|
+| Cropland | 6,310 | 56.5% |
+| Tree cover (all forest classes) | 3,812 | 34.1% |
+| – of which "open forest, unknown type" | 1,811 | 16.2% |
+| Herbaceous vegetation | 941 | 8.4% |
+| Other | 108 | 1.0% |
+
+| Same parcels, both maps | Both right | Only 10 m | Only 100 m | Neither |
+|---|---|---|---|---|
+| Annual crop 12,396 | 10,923 | 1,020 | 283 | 170 |
+| Grassland 11,171 | 858 | 8,701 | 83 | 1,529 |
+
+- Grassland is low in all seven files (2% to 17%) and does not improve with parcel size (under 2 ha 6.7%, 5 ha or more 10.9%), so cell size alone does not explain it.
+- For annual crops cell size shows: under 2 ha 84.3%, 5 ha or more 95.1%. Of 1,190 misses, 943 are called tree cover.
+- **We did not check whether the map's cropland definition includes managed grassland.** If it does, the 56% called cropland is not an error by the map's own legend. Grassland area still cannot be counted from this map.
+- **Map year 2019, declarations 2021.** The comparison with the 10 m map (2021) includes two years of change; we did not measure how much.
+- One cell per parcel; a 1 ha parcel is the size of one cell. We did not count centre points that fall outside their parcel.
+- Development and test differ for grassland (18.1% and 8.4%); it varies by country.
+- `pair_maps.py` imports `summarise_cg.py` by its path in our working layout; in this repository that file is `code/crop_grass/summarise_cg.py`.
 
 ## Row 17: tree cover fraction
 
@@ -457,6 +488,8 @@ were under water a year earlier. It does mean that a flood flag on this map is n
 
 21. A map value in percent is squeezed at the high end: tree cover fraction averages 83% even where the inventory says 25–40% (row 17). The biomass map reading low in large forests (row 8) is the same kind of squeeze. Differences inside forest are hard to read from such values.
 
+22. A class with the same name points at different land on different maps: declared grassland in Europe is called grassland 86% of the time on a 10 m map (row 14) and 8% on a 100 m map (row 18), while annual crops are 96% and 90%. Change the map and "grassland area" changes wholesale.
+
 ## Limits
 
 - Few regions: British Columbia for fire, English floodplains for flood, the European Union for land cover, forest and crops, southern and central Quebec for tree height, logging and biomass. Do not carry the numbers elsewhere.
@@ -466,6 +499,7 @@ were under water a year earlier. It does mean that a flood flag on this map is n
 - Row 3 is small: 59 outlines from 12 events, 31 of them from January 2024. Intervals are drawn by event.
 - Rows 2a and 2b are different products, so the two years are not pooled.
 - Rows 2 and 3 reuse the row 1 rules; they were not chosen separately. The row 4 rules were set before the 2022 survey was laid on any map. The row 5 rules were set before any map was read at a test plot; the lidar at the test plots had been read first, to compare its make-up with the development sheets.
+- Row 18: seven European regions, parcels of 1 ha or more, one cell per parcel; map 2019 against declarations 2021; cropland definition not checked.
 - Row 17: southern Quebec, stands 7 m or taller; density class ranges not confirmed from a document; meanings of the two cover numbers not reconciled.
 - Row 16: southern Quebec, stands 7 m or taller; one 100 m cell against a stand class; definitions of mixed not reconciled.
 - Row 15: British Columbia only; definitions of wetland differ between record and map (see the row); one general land cover map; map read by range request, so no file hashes.
@@ -486,6 +520,7 @@ were under water a year earlier. It does mean that a flood flag on this map is n
 
 - `code/fire/` – mosaic builders (`mcd64.py`, `mcd64_fill.py`, `gabam.py`), `score_fire.py`, `summarise.py`, settings.
 - `code/flood/` – `score_flood.py`, `summarise_flood.py`, settings.
+- `code/crop_grass_100m/` – `clip_map.py`, `sample_lc100.py` (class at the parcel's centre point), `pair_maps.py`, settings. The summary is made with `code/crop_grass/summarise_cg.py`, unchanged.
 - `code/tree_cover/` – `clip_map.py` (reads the tile index of the global file and fetches the Quebec window), `score_cover.py`, settings.
 - `code/forest_type/` – `clip_map.py` (cuts the Quebec window out of the global file on Zenodo), `score_type.py`, settings. The plots come from `code/biomass/prep_plots.py`.
 - `code/wetland/` – `frame_wet.py` (sample by size class, row 11 split), `fetch_wetlands.py`, `score_wet.py` (land cover classes inside each wetland), `summarise_wet.py`, settings.
@@ -559,6 +594,7 @@ The raw inputs are not included. They can be downloaded from the sources below.
 | 15 | `36d4b15`, 2026-12-23 10:02 | `e4c0e3e`, 2026-12-23 10:08 |
 | 16 | `8a756ee`, 2026-12-23 15:20 | `0f8b614`, 2026-12-23 15:21 |
 | 17 | `ff8c2d3`, 2026-12-26 21:25 | `bbcb7bb`, 2026-12-26 21:26 |
+| 18 | `6d26ae1`, 2026-12-27 06:53 | `85d89ed`, 2026-12-27 06:54 |
 
   These hashes cannot be checked from outside. What can be checked is that the frozen file hashes in `freeze/` match the files in `code/`.
 
@@ -567,4 +603,4 @@ The raw inputs are not included. They can be downloaded from the sources below.
 - Code (`code/`): MIT, see `LICENSE`.
 - Text and result tables (this README, `results/`, `freeze/`): CC BY 4.0, see `LICENSE-CC-BY-4.0.md`.
 - The result tables contain identifiers and attributes from the British Columbia fire perimeter data, the British Columbia Freshwater Atlas and the Environment Agency Recorded Flood Outlines, used under their open government licences (see Data sources).
-- `results/row10_croptype/test_sampled.csv` and `results/row14_crop_grass/test_sampled.csv` are derived from EuroCrops (declared crop, area and a point per sampled parcel) and are shared under CC BY-SA 4.0, the licence of that dataset.
+- `results/row10_croptype/test_sampled.csv`, `results/row14_crop_grass/test_sampled.csv` and `results/row18_crop_grass_100m/test_sampled.csv` are derived from EuroCrops (declared crop, area and a point per sampled parcel) and are shared under CC BY-SA 4.0, the licence of that dataset.

@@ -1,0 +1,20 @@
+{
+ "annual_crop": {
+  "n": 12396,
+  "both": 10923,
+  "only_10m": 1020,
+  "only_100m": 283,
+  "neither": 170,
+  "right_10m": 0.9635,
+  "right_100m": 0.904
+ },
+ "grassland": {
+  "n": 11171,
+  "both": 858,
+  "only_10m": 8701,
+  "only_100m": 83,
+  "neither": 1529,
+  "right_10m": 0.8557,
+  "right_100m": 0.0842
+ }
+}
