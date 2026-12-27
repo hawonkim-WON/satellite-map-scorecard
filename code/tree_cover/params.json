@@ -1,0 +1,3 @@
+{"map": "Copernicus Global Land Service LC100 v3.0.1 2019, Tree-CoverFraction layer", "window": [-80, 44.9, -57, 53],
+ "density_ranges": {"A": [80, 101], "B": [60, 80], "C": [40, 60], "D": [25, 40]}, "nodata": 255,
+ "forest_thresholds": [10, 25, 30], "resamples": 2000, "seed": 20270113}

@@ -1,0 +1,6 @@
+{"frozen": "2026-12-26", "row": "Copernicus LC100 2019 tree cover fraction vs Quebec inventory crown density class, at the row 8 plots",
+ "sha256": {"src/clip_map.py": "faa21ad8aaaa726688687216a27b15ce012e215a138b1c16e849e56a2ec549d9", "src/score_cover.py": "b5f1eded63678cbe6853073dc40a4c4eee968d2ee0afbe92634d6bccfedc77bf", "config/params.json": "d5154fe9088cd02c535fd6678a688faa7d21dafe777dad668f375ff7615275d4",
+  "map window cut from the Zenodo file (tree_cover_2019_qc.tif, not in the repository)": "c4ae56590ab19dba9340ad9e8738cb2742366d600c68dba5863282594063223f",
+  "row 8 plot table (plots.csv, not in the repository)": "069b088a39ad00978b19c5b28ffe97cd486a0568fdfe2cf05f434b7a10b8a1bf"},
+ "state_at_freeze": "this layer has been read only at development plots and in one 2 x 1 degree box used to check the cut against the row 16 layer; the test plots were scored against other maps in rows 8 and 16",
+ "rules_set": "by the assistant, before this layer was read at any test plot"}

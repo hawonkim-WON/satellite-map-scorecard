@@ -17,6 +17,7 @@
 - `row14_crop_grass/` – `test_summary.json`, `test_sampled.csv` (one row per parcel: the row 10 parcel columns, valid cells, the share of each WorldCover class `c10` … `c100`, and the most frequent class `top`).
 - `row15_wetland/` – `test_summary.json`, `test_scored.csv` (one row per wetland: Freshwater Atlas polygon id, watershed group, area, size class, a point inside, valid cells, the share of each WorldCover class `c10` … `c100`, and the most frequent class `top`).
 - `row16_forest_type/` – `test_summary.json`, `test_scored.csv` (one row per plot: plot id, block, position, survey year, record cover type `type_couv`, height and density class, map value, map type).
+- `row17_tree_cover/` – `test_summary.json`, `test_scored.csv` (one row per plot: plot id, block, position, survey year, cover type, height class, density class `cl_dens`, map tree cover at the cell `map_cover`, mean of the 3 × 3 cells `map_cover_3x3`).
 
 Column notes
 

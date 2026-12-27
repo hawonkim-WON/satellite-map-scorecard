@@ -1,7 +1,7 @@
 # Public satellite map scorecard
 
 Public satellite maps, each scored once against government records that were made without satellites.
-Sixteen rows so far: two burned-area rows, one flood row, one land cover row, one tree height row, one forest loss row, one forest baseline row, two biomass rows, two crop rows, two surface water rows, one elevation row, one wetland row, one forest type row.
+Seventeen rows so far: two burned-area rows, one flood row, one land cover row, one tree height row, one forest loss row, one forest baseline row, two biomass rows, two crop rows, two surface water rows, one elevation row, one wetland row, one forest type row, one tree cover row.
 The scoring rules were fixed and committed before the test data was scored.
 
 This is a research note. It is not a product claim, and the numbers describe these maps in the regions tested only.
@@ -38,6 +38,34 @@ so both numbers are shown. The low figure in row 1 reflects a gap in one distrib
 
 For reference, on the same 388 fires the Hansen Global Forest Change loss-year map marks 367 (94.6%).
 That map shows tree cover loss of any cause, including logging, so it is not a like-for-like burned-area map.
+
+## Row 17: tree cover fraction
+
+Copernicus Global Land Service LC100 2019 (100 m), tree cover fraction layer (0–100%), against the crown density class of the stand at each sample plot of the Quebec fifth forest inventory.
+Same plots and blocks as rows 8 and 16. Density classes as we know them from Quebec forest mapping: A over 80%, B 60–80%, C 40–60%, D 25–40%. **We could not confirm these ranges from a document.**
+The map value at the plot's cell is put in the same ranges. All 34,328 test plots were read.
+
+| | Test | 95% interval | Development |
+|---|---|---|---|
+| **Same class** | 14,026 / 34,328 (**40.9%**) | 37.1–44.3 | 34.8% |
+| Guessing the most common class (B) | 46.2% | | 48.9% |
+| Within one class | 30,143 / 34,328 (87.8%) | 85.2–89.8 | 84.1% |
+| Map value 30% or more | 34,260 / 34,328 (99.8%) | 99.7–99.9 | 99.8% |
+
+| Record class | Plots | Map mean | Map median | 10th percentile | Same class |
+|---|---|---|---|---|---|
+| A (over 80%) | 13,719 | 91.5 | 96 | 76 | 87.2% |
+| B (60–80%) | 15,854 | 90.6 | 96 | 73 | 11.4% |
+| C (40–60%) | 3,830 | 86.9 | 94 | 64 | 6.3% |
+| D (25–40%) | 925 | 82.9 | 87 | 61 | 1.7% |
+
+- Agreement is below what guessing the most common class gives.
+- The map puts almost every forest plot in the densest class: 84% on the map, 40% in the record. In the sparsest record class the map mean is still 83%.
+- Rank correlation between record class and map value is 0.10. The mean of the 3 × 3 cells around the plot gives the same picture.
+- "Is it forest" is answered: 99.8% of plots are at 30% or more.
+- **The two numbers may not mean the same thing.** As we understand it, the record class is the crown cover of the main storey of the stand, read from aerial photographs; the map may count low and young trees too. We cannot say how much of the gap is meaning and how much is the map saturating.
+- Plots exist only in stands 7 m or taller, so land under 25% cover is not in the record: this row says nothing about the low end of the map.
+- The global file is a 5.7 GB BigTIFF that the usual remote reader did not open; `clip_map.py` reads the file's tile index and fetches only the tiles of the window.
 
 ## Row 16: forest type
 
@@ -427,6 +455,8 @@ were under water a year earlier. It does mean that a flood flag on this map is n
 
 20. Maps get the two ends right and go wrong in the middle class: conifer and broadleaved are swapped 1% of the time, but "mixed" is overused and three-class agreement is 64% (row 16). Row 14 has the same shape: crops and grassland are told apart, forage on arable land and fallow are not.
 
+21. A map value in percent is squeezed at the high end: tree cover fraction averages 83% even where the inventory says 25–40% (row 17). The biomass map reading low in large forests (row 8) is the same kind of squeeze. Differences inside forest are hard to read from such values.
+
 ## Limits
 
 - Few regions: British Columbia for fire, English floodplains for flood, the European Union for land cover, forest and crops, southern and central Quebec for tree height, logging and biomass. Do not carry the numbers elsewhere.
@@ -436,6 +466,7 @@ were under water a year earlier. It does mean that a flood flag on this map is n
 - Row 3 is small: 59 outlines from 12 events, 31 of them from January 2024. Intervals are drawn by event.
 - Rows 2a and 2b are different products, so the two years are not pooled.
 - Rows 2 and 3 reuse the row 1 rules; they were not chosen separately. The row 4 rules were set before the 2022 survey was laid on any map. The row 5 rules were set before any map was read at a test plot; the lidar at the test plots had been read first, to compare its make-up with the development sheets.
+- Row 17: southern Quebec, stands 7 m or taller; density class ranges not confirmed from a document; meanings of the two cover numbers not reconciled.
 - Row 16: southern Quebec, stands 7 m or taller; one 100 m cell against a stand class; definitions of mixed not reconciled.
 - Row 15: British Columbia only; definitions of wetland differ between record and map (see the row); one general land cover map; map read by range request, so no file hashes.
 - Row 14: parcels of 1 ha or more in seven European regions; the call is the most frequent class, which hides mixing at parcel edges; map read by range request, so no file hashes.
@@ -455,6 +486,7 @@ were under water a year earlier. It does mean that a flood flag on this map is n
 
 - `code/fire/` – mosaic builders (`mcd64.py`, `mcd64_fill.py`, `gabam.py`), `score_fire.py`, `summarise.py`, settings.
 - `code/flood/` – `score_flood.py`, `summarise_flood.py`, settings.
+- `code/tree_cover/` – `clip_map.py` (reads the tile index of the global file and fetches the Quebec window), `score_cover.py`, settings.
 - `code/forest_type/` – `clip_map.py` (cuts the Quebec window out of the global file on Zenodo), `score_type.py`, settings. The plots come from `code/biomass/prep_plots.py`.
 - `code/wetland/` – `frame_wet.py` (sample by size class, row 11 split), `fetch_wetlands.py`, `score_wet.py` (land cover classes inside each wetland), `summarise_wet.py`, settings.
 - `code/crop_grass/` – `sample_wc.py` (land cover classes inside the row 10 parcels), `summarise_cg.py`, settings. The parcels come from `code/croptype/prep_parcels.py`.
@@ -526,6 +558,7 @@ The raw inputs are not included. They can be downloaded from the sources below.
 | 14 | `e14bab4`, 2026-12-23 07:24; repeated after the reader fix in `4e3417c`, 2026-12-23 07:33 | `2e3f78a`, 2026-12-23 07:53 |
 | 15 | `36d4b15`, 2026-12-23 10:02 | `e4c0e3e`, 2026-12-23 10:08 |
 | 16 | `8a756ee`, 2026-12-23 15:20 | `0f8b614`, 2026-12-23 15:21 |
+| 17 | `ff8c2d3`, 2026-12-26 21:25 | `bbcb7bb`, 2026-12-26 21:26 |
 
   These hashes cannot be checked from outside. What can be checked is that the frozen file hashes in `freeze/` match the files in `code/`.
 
