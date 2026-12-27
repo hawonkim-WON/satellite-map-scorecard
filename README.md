@@ -1,7 +1,7 @@
 # Public satellite map scorecard
 
 Public satellite maps, each scored once against government records that were made without satellites.
-Twenty-one rows so far: two burned-area rows, one flood row, one land cover row, one tree height row, one forest loss row, one forest baseline row, two biomass rows, two crop rows, two surface water rows, one elevation row, one wetland row, one forest type row, one tree cover row, one row that repeats the cropland and grassland test with a 100 m map, one buildings row, two rows on the year a forest loss map gives.
+Twenty-two rows so far: two burned-area rows, one flood row, one land cover row, one tree height row, one forest loss row, one forest baseline row, two biomass rows, two crop rows, two surface water rows, one elevation row, one wetland row, one forest type row, one tree cover row, one row that repeats the cropland and grassland test with a 100 m map, one buildings row, two rows on the year a forest loss map gives, one row on what a land cover map calls a clearcut as years pass.
 The scoring rules were fixed and committed before the test data was scored.
 
 This is a research note. It is not a product claim, and the numbers describe these maps in the regions tested only.
@@ -38,6 +38,35 @@ so both numbers are shown. The low figure in row 1 reflects a gap in one distrib
 
 For reference, on the same 388 fires the Hansen Global Forest Change loss-year map marks 367 (94.6%).
 That map shows tree cover loss of any cause, including logging, so it is not a like-for-like burned-area map.
+
+## Row 22: years after a clearcut until the map says tree cover again
+
+ESA WorldCover 2021 v200 (10 m), read inside the same Quebec clearcut outlines as row 20 (government records of stand-replacing harvest, recorded year 2002–2022, GPS boundary, 1 ha or more; 3,150 test outlines, 150 per year, 188 management territories; all read).
+What the map calls the place: the most frequent class inside the outline. Years since the cut: 2021 minus the recorded year.
+**This row has no right or wrong**: when a regrowing clearcut should count as tree cover depends on a definition. The row measures what the map does.
+
+| Years since the cut | Outlines | **Called tree cover** | 95% interval | Mean share of tree cells | Development |
+|---|---|---|---|---|---|
+| Cut after the map (2022) | 150 | 99.3% | 98.6–100 | 99% | 100% |
+| 0 (2021) | 150 | 100% | | 98% | 100% |
+| 1–3 | 450 | **80.7%** | 70.6–88.8 | 72% | 80.0% |
+| 4–6 | 450 | **52.2%** | 44.6–58.6 | 51% | 39.2% |
+| 7–9 | 450 | **43.1%** | 32.0–54.7 | 47% | 36.7% |
+| 10–12 | 450 | **69.3%** | 52.5–83.0 | 66% | 61.7% |
+| 13–15 | 450 | **78.4%** | 66.1–87.8 | 77% | 56.7% |
+| 16–19 | 600 | **83.8%** | 74.2–91.5 | 81% | 91.9% |
+
+| Years | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Tree cover (%) | 92 | 73 | 77 | 61 | 53 | 42 | 36 | 39 | 55 | 67 | 65 | 77 | 73 | 74 | 88 | 77 | 83 | 88 | 87 |
+
+- When not tree cover, the map says grassland (888 of 3,150; moss 2, bare 1). Shrubland was never the most frequent class.
+- The lowest point is 6 to 8 years after the cut, not right after it.
+- **We do not know why clearcuts 1 to 3 years old are still called tree cover.** The 30 m loss map found loss in 96% of the same outlines (row 20), so outlines and years are not off. A fiscal-year label could explain part of years 0 and 1 (row 21) but not years 2 and 3. Regeneration left standing by this harvest method, or older imagery in the map, are candidates we did not test.
+- **One map of one year is laid on cuts of many years**; no place was followed through time. Harvest methods and regions that changed over the years are mixed in.
+- Intervals are 20 to 30 points wide; development and test differ at 13–15 years (56.7% and 78.4%).
+- Quebec boreal forest; growth rates differ elsewhere. Planted and naturally regrown cuts are not separated. Tree height and cover on the ground were not measured.
+- The test outlines had been read with another map in row 20; their receipt is `freeze/row20_freeze_receipt.json`, and `freeze/row22_freeze_receipt.json` carries the same outline hash.
 
 ## Row 21: the season of a clearcut and the year on the map
 
@@ -588,6 +617,8 @@ were under water a year earlier. It does mean that a flood flag on this map is n
 
 25. The year on a loss map is the year the cut was first seen in summer images, not the year of the cut: cuts made from October to December are dated the following year 92% of the time (row 21).
 
+26. A land cover map lets a clearcut leave the tree class late and takes it back after about ten years: 81% of clearcuts 1 to 3 years old are still tree cover, the lowest share is at 6 to 8 years (36–42%), and after 15 years it is above 80% again (row 22). One such map does not find recent cuts and does not tell a 15-year-old stand from uncut forest.
+
 ## Limits
 
 - Few regions: British Columbia for fire, English floodplains for flood, the European Union for land cover, forest and crops, southern and central Quebec for tree height, logging and biomass. Do not carry the numbers elsewhere.
@@ -597,6 +628,7 @@ were under water a year earlier. It does mean that a flood flag on this map is n
 - Row 3 is small: 59 outlines from 12 events, 31 of them from January 2024. Intervals are drawn by event.
 - Rows 2a and 2b are different products, so the two years are not pooled.
 - Rows 2 and 3 reuse the row 1 rules; they were not chosen separately. The row 4 rules were set before the 2022 survey was laid on any map. The row 5 rules were set before any map was read at a test plot; the lidar at the test plots had been read first, to compare its make-up with the development sheets.
+- Row 22: one map year laid on cuts of many years; the tree-cover call at 1–3 years is unexplained; Quebec boreal clearcuts only.
 - Row 21: Quebec public forest; only sectors whose work dates are short; reported dates not checked against felling dates.
 - Row 20: Quebec clearcuts only; meaning of the recorded year (calendar or fiscal) not confirmed.
 - Row 19: British Columbia only; misses only; record from the 1990s; per-building tables withheld for licence reasons.
@@ -621,6 +653,7 @@ were under water a year earlier. It does mean that a flood flag on this map is n
 
 - `code/fire/` – mosaic builders (`mcd64.py`, `mcd64_fill.py`, `gabam.py`), `score_fire.py`, `summarise.py`, settings.
 - `code/flood/` – `score_flood.py`, `summarise_flood.py`, settings.
+- `code/regrowth/` – `sample_cuts_wc.py` (classes inside each outline), `summarise_regrowth.py`, settings. The outlines come from `code/loss_year/frame_year.py`.
 - `code/loss_month/` – `frame_month.py` (sectors with short dated work, split), `summarise_month.py`, settings. The map is read with `code/loss_year/score_year.py`.
 - `code/loss_year/` – `frame_year.py` (selection, split, samples), `score_year.py` (loss cells per year inside each outline), `summarise_year.py`, settings.
 - `code/builtup/` – `fetch_buildings.py`, `frame_bld.py` (blocks, strata, samples), `score_bld.py`, `summarise_bld.py`, settings.
@@ -704,6 +737,7 @@ The raw inputs are not included. They can be downloaded from the sources below.
 | 19 | `c880cb5`, 2026-12-27 07:02 | `4bfa952`, 2026-12-27 07:05 |
 | 20 | `9b5fcf2`, 2026-12-27 12:54 | `0807dcb`, 2026-12-27 12:55 |
 | 21 | `a625876`, 2026-12-27 17:05 | `5ce6e3c`, 2026-12-27 17:05 |
+| 22 | `735522d`, 2026-12-27 17:56 | `5697993`, 2026-12-27 18:01 |
 
   These hashes cannot be checked from outside. What can be checked is that the frozen file hashes in `freeze/` match the files in `code/`.
 

@@ -1,0 +1,6 @@
+{"frozen": "2026-12-27", "row": "ESA WorldCover 2021 tree cover class on Quebec clearcuts by years since the recorded cut (row 20 samples)",
+ "sha256": {"src/sample_cuts_wc.py": "d4bcd7059544910c71119f3d5694a7b6ed128d2a5d85eddf38c2bc1cd43bbe53", "src/summarise_regrowth.py": "ce7db6d6d9b5b47674bdce4b093b6fc03aa7101296db6dbc538df02f5a0010ef", "config/params.json": "65319e0234f85466b2d034a22348851124442d4e90837f1ff4b2f2abdd26b1f4",
+  "../row20_loss_year/freeze/test_sample.csv (the same test clearcuts)": "a3eefd82ccb590eed038ad43588dc24e69cf39de9ca32eb685dd0bc0448a9d34",
+  "test_cuts.gpkg (outlines, not in the repository; the hash equals the one in the row 20 receipt)": "29ebce580e3f12b7410be8b77c92e87fb34a769e0ab404c7138ba86cd98d436d"},
+ "state_at_freeze": "this map has been read only on the 840 development clearcuts. The test clearcuts were read with another map (Hansen loss year) in row 20.",
+ "rules_set": "by the assistant, before this map was read on any test clearcut"}
