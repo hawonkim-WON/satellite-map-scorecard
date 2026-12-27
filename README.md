@@ -1,7 +1,7 @@
 # Public satellite map scorecard
 
 Public satellite maps, each scored once against government records that were made without satellites.
-Twenty-three rows so far: two burned-area rows, one flood row, one land cover row, one tree height row, one forest loss row, one forest baseline row, two biomass rows, two crop rows, two surface water rows, one elevation row, one wetland row, one forest type row, one tree cover row, one row that repeats the cropland and grassland test with a 100 m map, one buildings row, two rows on the year a forest loss map gives, two rows on what land cover maps say about a clearcut as years pass.
+Twenty-four rows so far: two burned-area rows, one flood row, one land cover row, one tree height row, one forest loss row, one forest baseline row, two biomass rows, two crop rows, two surface water rows, one elevation row, one wetland row, one forest type row, one tree cover row, one row that repeats the cropland and grassland test with a 100 m map, one buildings row, two rows on the year a forest loss map gives, two rows on what land cover maps say about a clearcut as years pass, one row on subtracting two yearly land cover maps.
 The scoring rules were fixed and committed before the test data was scored.
 
 This is a research note. It is not a product claim, and the numbers describe these maps in the regions tested only.
@@ -38,6 +38,36 @@ so both numbers are shown. The low figure in row 1 reflects a gap in one distrib
 
 For reference, on the same 388 fires the Hansen Global Forest Change loss-year map marks 367 (94.6%).
 That map shows tree cover loss of any cause, including logging, so it is not a like-for-like burned-area map.
+
+## Row 24: subtracting two yearly land cover maps
+
+Chosen after rows 22 and 23 were known. Rows 22 and 23 looked at one map of one year; this row looks at the same places in two map years.
+ESA WorldCover 2020 (v100) minus ESA WorldCover 2021 (v200), inside the same Quebec clearcut outlines (3,150 test outlines, 150 per recorded year 2002–2022; all read). The 2021 values are the table of row 22; only the 2020 map was read anew.
+Per outline: share of tree cells in each map. **Shown as a cut**: the share falls by 0.25 or more from 2020 to 2021 (threshold written before the development table was made). Shown as regrowth: it rises by 0.25 or more.
+**The two versions were made with different algorithms.** We understand the producer advises against reading their difference as change, but did not check that wording at the source. This row measures what happens if one subtracts them anyway.
+
+| Recorded year of the cut | Outlines | **Shown as a cut** | 95% interval | Shown as regrowth | Tree share 2020 → 2021 | Development |
+|---|---|---|---|---|---|---|
+| 2022 (cut after both maps) | 150 | 2.0% | 0–4.1 | 0% | 99 → 99% | 0% |
+| 2021 | 150 | 1.3% | 0–3.0 | 0% | 99 → 98% | 5.0% |
+| **2020 (closest to "between the maps")** | 150 | **24.0%** | 14.4–35.1 | 1.3% | 97 → 81% | 25.0% |
+| 2019 | 150 | 19.3% | 10.4–27.3 | 12.0% | 72 → 67% | 27.5% |
+| 2016–2018 | 450 | **30.2%** | 23.9–36.1 | 6.0% | 72 → 59% | 20.8% |
+| 2011–2015 | 750 | **22.7%** | 16.9–30.4 | 4.5% | 60 → 49% | 8.5% |
+| 2002–2010 | 1,350 | 3.6% | 2.4–5.5 | 7.9% | 73 → 76% | 3.6% |
+
+| Recorded year | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Shown as a cut (%) | 12 | 7 | 13 | 27 | 34 | 32 | 31 | 37 | 22 | 19 | 24 | 1 | 2 |
+| Tree share 2020 (%) | 63 | 65 | 58 | 60 | 60 | 60 | 67 | 74 | 75 | 72 | 97 | 99 | 99 |
+| Tree share 2021 (%) | 63 | 64 | 54 | 45 | 41 | 42 | 52 | 59 | 67 | 67 | 81 | 98 | 99 |
+
+- A quarter of the cuts recorded for 2020 show up; the rest are still tree cover in the 2021 map (the late drop of row 22).
+- Places cut 3 to 8 years earlier (2013–2017) show up as a new cut more often (27–37%) than the cuts of 2020, although the record has no cut there between the maps. The 2020 version calls 60–74% of those places tree cover; the 2021 version 41–59%. We cannot tell whether that comes from the algorithm or from the images used.
+- False alarms on forest not yet cut are low (1–2%). The errors sit on regrowing ground, not on standing forest.
+- In this sample 425 outlines are shown as a cut and 36 of them are recorded for 2020; the sample takes the same number per year, so this is not a real-world proportion.
+- "Recorded 2020 = between the maps" is approximate: the recorded year may be a fiscal year and autumn cuts appear late in images (rows 20, 21).
+- 150 outlines per year, intervals 10 to 20 points wide; development and test differ for 2011–2015 (8.5% and 22.7%). Quebec boreal clearcuts only. The 2021 values were known when this row was designed.
 
 ## Row 23: tree cover fraction after a clearcut
 
@@ -651,6 +681,8 @@ were under water a year earlier. It does mean that a flood flag on this map is n
 
 27. A tree cover fraction map also drops late and little on a clearcut: 73–75% one to two years after the cut against 87% before, and 42–44% at the lowest point five to six years after (row 23). A 30% tree cover threshold does not separate cut from uncut forest.
 
+28. Subtracting two yearly land cover maps catches old cuts more than new ones: 24% of the cuts made between the maps show up, while 27–37% of places cut 3 to 8 years earlier show up as new loss (row 24). False alarms on uncut forest are 1–2%.
+
 ## Limits
 
 - Few regions: British Columbia for fire, English floodplains for flood, the European Union for land cover, forest and crops, southern and central Quebec for tree height, logging and biomass. Do not carry the numbers elsewhere.
@@ -660,6 +692,7 @@ were under water a year earlier. It does mean that a flood flag on this map is n
 - Row 3 is small: 59 outlines from 12 events, 31 of them from January 2024. Intervals are drawn by event.
 - Rows 2a and 2b are different products, so the two years are not pooled.
 - Rows 2 and 3 reuse the row 1 rules; they were not chosen separately. The row 4 rules were set before the 2022 survey was laid on any map. The row 5 rules were set before any map was read at a test plot; the lidar at the test plots had been read first, to compare its make-up with the development sheets.
+- Row 24: the two map versions use different algorithms; "between the maps" is approximate; the 0.25 threshold is ours.
 - Row 23: true cover on the clearcuts not measured; one map year laid on cuts of many years; 100 m cells see beyond small outlines.
 - Row 22: one map year laid on cuts of many years; the tree-cover call at 1–3 years is unexplained; Quebec boreal clearcuts only.
 - Row 21: Quebec public forest; only sectors whose work dates are short; reported dates not checked against felling dates.
@@ -686,6 +719,7 @@ were under water a year earlier. It does mean that a flood flag on this map is n
 
 - `code/fire/` – mosaic builders (`mcd64.py`, `mcd64_fill.py`, `gabam.py`), `score_fire.py`, `summarise.py`, settings.
 - `code/flood/` – `score_flood.py`, `summarise_flood.py`, settings.
+- `code/map_difference/` – `sample_cuts_wc2020.py` (the reader of row 22 pointed at the 2020 map), `summarise_difference.py` (takes the 2020 table and the 2021 table of row 22), settings.
 - `code/cover_after_cut/` – `sample_cuts_cover.py` (mean fraction inside each outline), `summarise_cover.py`, settings.
 - `code/regrowth/` – `sample_cuts_wc.py` (classes inside each outline), `summarise_regrowth.py`, settings. The outlines come from `code/loss_year/frame_year.py`.
 - `code/loss_month/` – `frame_month.py` (sectors with short dated work, split), `summarise_month.py`, settings. The map is read with `code/loss_year/score_year.py`.
@@ -773,6 +807,7 @@ The raw inputs are not included. They can be downloaded from the sources below.
 | 21 | `a625876`, 2026-12-27 17:05 | `5ce6e3c`, 2026-12-27 17:05 |
 | 22 | `735522d`, 2026-12-27 17:56 | `5697993`, 2026-12-27 18:01 |
 | 23 | `2bf4074`, 2026-12-27 18:24 | `cb7086b`, 2026-12-27 18:25 |
+| 24 | `6ad87ae`, 2026-12-27 18:32 | `4560060`, 2026-12-27 18:37 |
 
   These hashes cannot be checked from outside. What can be checked is that the frozen file hashes in `freeze/` match the files in `code/`.
 

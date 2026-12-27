@@ -1,0 +1,7 @@
+{"frozen": "2026-12-27", "row": "difference of ESA WorldCover 2020 and 2021 on Quebec clearcuts by recorded year (row 20 samples)",
+ "sha256": {"src/sample_cuts_wc2020.py": "a47efb800d995d42c0cfdcc39677a63ba7015d3ec51517ac476fb2c089e2dd6c", "src/summarise_difference.py": "8795f28c2bf138b580305cb95faad93c5ed91fd1618821b9150c4f2070d0ab45", "config/params.json": "9557da9fe831a5f2d8efae478e131e8d2b4ff1adcc9281c608d975c35f09f2bc",
+  "../row22_regrowth/test/results/test_sampled.csv (the 2021 map on the test clearcuts, already scored in row 22)": "467722d02bc46986c90ee0b4d8bfceaf7fc9b06c15a09679351862e7b0568856",
+  "../row20_loss_year/freeze/test_sample.csv (the same test clearcuts)": "a3eefd82ccb590eed038ad43588dc24e69cf39de9ca32eb685dd0bc0448a9d34",
+  "test_cuts.gpkg (outlines, not in the repository; the hash equals the one in the row 20 receipt)": "29ebce580e3f12b7410be8b77c92e87fb34a769e0ab404c7138ba86cd98d436d"},
+ "state_at_freeze": "the 2020 map has been read only on the 840 development clearcuts. The 2021 map on the test clearcuts is known from row 22; the 2020 map on them has not been read.",
+ "rules_set": "by the assistant, after rows 22 and 23 were known and before the 2020 map was read on any test clearcut. The drop of 0.25 was written before the development table was produced and was not changed."}

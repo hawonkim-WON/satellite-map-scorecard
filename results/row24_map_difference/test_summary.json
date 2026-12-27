@@ -1,0 +1,316 @@
+{
+ "sampled": 3150,
+ "read_in_both": 3150,
+ "by_group": {
+  "cut after both maps (2022)": {
+   "shown_as_cut": {
+    "n": 150,
+    "mean": 0.02,
+    "ci": [
+     0.0,
+     0.0409
+    ]
+   },
+   "shown_as_regrowth": {
+    "n": 150,
+    "mean": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "tree_share_2020": 0.9946,
+   "tree_share_2021": 0.9865,
+   "most_frequent_class_changed": 0.0067,
+   "tree_to_other": 1,
+   "other_to_tree": 0
+  },
+  "2021": {
+   "shown_as_cut": {
+    "n": 150,
+    "mean": 0.0133,
+    "ci": [
+     0.0,
+     0.0298
+    ]
+   },
+   "shown_as_regrowth": {
+    "n": 150,
+    "mean": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "tree_share_2020": 0.9946,
+   "tree_share_2021": 0.9795,
+   "most_frequent_class_changed": 0.0,
+   "tree_to_other": 0,
+   "other_to_tree": 0
+  },
+  "2020": {
+   "shown_as_cut": {
+    "n": 150,
+    "mean": 0.24,
+    "ci": [
+     0.1444,
+     0.3508
+    ]
+   },
+   "shown_as_regrowth": {
+    "n": 150,
+    "mean": 0.0133,
+    "ci": [
+     0.0,
+     0.0497
+    ]
+   },
+   "tree_share_2020": 0.9701,
+   "tree_share_2021": 0.8125,
+   "most_frequent_class_changed": 0.08,
+   "tree_to_other": 11,
+   "other_to_tree": 1
+  },
+  "2019": {
+   "shown_as_cut": {
+    "n": 150,
+    "mean": 0.1933,
+    "ci": [
+     0.1043,
+     0.2727
+    ]
+   },
+   "shown_as_regrowth": {
+    "n": 150,
+    "mean": 0.12,
+    "ci": [
+     0.0373,
+     0.2143
+    ]
+   },
+   "tree_share_2020": 0.7216,
+   "tree_share_2021": 0.6675,
+   "most_frequent_class_changed": 0.2267,
+   "tree_to_other": 22,
+   "other_to_tree": 12
+  },
+  "2016-2018": {
+   "shown_as_cut": {
+    "n": 450,
+    "mean": 0.3022,
+    "ci": [
+     0.2385,
+     0.3608
+    ]
+   },
+   "shown_as_regrowth": {
+    "n": 450,
+    "mean": 0.06,
+    "ci": [
+     0.0272,
+     0.0977
+    ]
+   },
+   "tree_share_2020": 0.7202,
+   "tree_share_2021": 0.5921,
+   "most_frequent_class_changed": 0.2667,
+   "tree_to_other": 96,
+   "other_to_tree": 22
+  },
+  "2011-2015": {
+   "shown_as_cut": {
+    "n": 750,
+    "mean": 0.2267,
+    "ci": [
+     0.169,
+     0.3037
+    ]
+   },
+   "shown_as_regrowth": {
+    "n": 750,
+    "mean": 0.0453,
+    "ci": [
+     0.0212,
+     0.0766
+    ]
+   },
+   "tree_share_2020": 0.6049,
+   "tree_share_2021": 0.4937,
+   "most_frequent_class_changed": 0.2373,
+   "tree_to_other": 140,
+   "other_to_tree": 36
+  },
+  "2002-2010": {
+   "shown_as_cut": {
+    "n": 1350,
+    "mean": 0.0363,
+    "ci": [
+     0.0235,
+     0.0549
+    ]
+   },
+   "shown_as_regrowth": {
+    "n": 1350,
+    "mean": 0.0793,
+    "ci": [
+     0.0452,
+     0.1199
+    ]
+   },
+   "tree_share_2020": 0.7347,
+   "tree_share_2021": 0.7641,
+   "most_frequent_class_changed": 0.1089,
+   "tree_to_other": 42,
+   "other_to_tree": 103
+  }
+ },
+ "by_year": {
+  "2002": {
+   "n": 150,
+   "tree20": 0.777,
+   "tree21": 0.832,
+   "cut": 0.027,
+   "regrowth": 0.093
+  },
+  "2003": {
+   "n": 150,
+   "tree20": 0.807,
+   "tree21": 0.848,
+   "cut": 0.0,
+   "regrowth": 0.073
+  },
+  "2004": {
+   "n": 150,
+   "tree20": 0.766,
+   "tree21": 0.802,
+   "cut": 0.02,
+   "regrowth": 0.06
+  },
+  "2005": {
+   "n": 150,
+   "tree20": 0.73,
+   "tree21": 0.748,
+   "cut": 0.033,
+   "regrowth": 0.047
+  },
+  "2006": {
+   "n": 150,
+   "tree20": 0.829,
+   "tree21": 0.849,
+   "cut": 0.02,
+   "regrowth": 0.06
+  },
+  "2007": {
+   "n": 150,
+   "tree20": 0.725,
+   "tree21": 0.736,
+   "cut": 0.053,
+   "regrowth": 0.06
+  },
+  "2008": {
+   "n": 150,
+   "tree20": 0.665,
+   "tree21": 0.714,
+   "cut": 0.027,
+   "regrowth": 0.133
+  },
+  "2009": {
+   "n": 150,
+   "tree20": 0.68,
+   "tree21": 0.716,
+   "cut": 0.027,
+   "regrowth": 0.1
+  },
+  "2010": {
+   "n": 150,
+   "tree20": 0.633,
+   "tree21": 0.631,
+   "cut": 0.12,
+   "regrowth": 0.087
+  },
+  "2011": {
+   "n": 150,
+   "tree20": 0.648,
+   "tree21": 0.637,
+   "cut": 0.073,
+   "regrowth": 0.073
+  },
+  "2012": {
+   "n": 150,
+   "tree20": 0.581,
+   "tree21": 0.543,
+   "cut": 0.133,
+   "regrowth": 0.08
+  },
+  "2013": {
+   "n": 150,
+   "tree20": 0.596,
+   "tree21": 0.451,
+   "cut": 0.267,
+   "regrowth": 0.033
+  },
+  "2014": {
+   "n": 150,
+   "tree20": 0.599,
+   "tree21": 0.414,
+   "cut": 0.34,
+   "regrowth": 0.013
+  },
+  "2015": {
+   "n": 150,
+   "tree20": 0.602,
+   "tree21": 0.423,
+   "cut": 0.32,
+   "regrowth": 0.027
+  },
+  "2016": {
+   "n": 150,
+   "tree20": 0.666,
+   "tree21": 0.515,
+   "cut": 0.313,
+   "regrowth": 0.047
+  },
+  "2017": {
+   "n": 150,
+   "tree20": 0.744,
+   "tree21": 0.591,
+   "cut": 0.373,
+   "regrowth": 0.033
+  },
+  "2018": {
+   "n": 150,
+   "tree20": 0.751,
+   "tree21": 0.671,
+   "cut": 0.22,
+   "regrowth": 0.1
+  },
+  "2019": {
+   "n": 150,
+   "tree20": 0.722,
+   "tree21": 0.667,
+   "cut": 0.193,
+   "regrowth": 0.12
+  },
+  "2020": {
+   "n": 150,
+   "tree20": 0.97,
+   "tree21": 0.813,
+   "cut": 0.24,
+   "regrowth": 0.013
+  },
+  "2021": {
+   "n": 150,
+   "tree20": 0.995,
+   "tree21": 0.98,
+   "cut": 0.013,
+   "regrowth": 0.0
+  },
+  "2022": {
+   "n": 150,
+   "tree20": 0.995,
+   "tree21": 0.987,
+   "cut": 0.02,
+   "regrowth": 0.0
+  }
+ }
+}
