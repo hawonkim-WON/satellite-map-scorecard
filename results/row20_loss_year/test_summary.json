@@ -1,0 +1,244 @@
+{
+ "sampled": 3150,
+ "read": 3150,
+ "territories": 188,
+ "found": {
+  "n": 3150,
+  "yes": 3024,
+  "share": 0.96,
+  "ci": [
+   0.9148,
+   0.9906
+  ]
+ },
+ "same_year": {
+  "n": 3024,
+  "yes": 1059,
+  "share": 0.3502,
+  "ci": [
+   0.318,
+   0.38
+  ]
+ },
+ "same_or_next_year": {
+  "n": 3024,
+  "yes": 2747,
+  "share": 0.9084,
+  "ci": [
+   0.878,
+   0.937
+  ]
+ },
+ "within_one_year": {
+  "n": 3024,
+  "yes": 2846,
+  "share": 0.9411
+ },
+ "within_two_years": {
+  "n": 3024,
+  "yes": 2957,
+  "share": 0.9778
+ },
+ "offset_counts": {
+  "-4": 20,
+  "-3": 9,
+  "-2": 28,
+  "-1": 99,
+  "0": 1059,
+  "1": 1688,
+  "2": 83,
+  "3": 15,
+  "4": 23
+ },
+ "offset_mean": 0.589,
+ "mean_share_of_loss_cells_in_recorded_year": 0.3365,
+ "mean_share_of_loss_cells_in_recorded_or_next_year": 0.8787,
+ "by_recorded_year": {
+  "2002": {
+   "n": 150,
+   "found": 0.9,
+   "same": 0.3704,
+   "same_or_next": 0.6741,
+   "offset_mean": 1.47
+  },
+  "2003": {
+   "n": 150,
+   "found": 0.8667,
+   "same": 0.1615,
+   "same_or_next": 0.8846,
+   "offset_mean": 0.95
+  },
+  "2004": {
+   "n": 150,
+   "found": 0.9133,
+   "same": 0.2482,
+   "same_or_next": 0.9124,
+   "offset_mean": 0.91
+  },
+  "2005": {
+   "n": 150,
+   "found": 0.9267,
+   "same": 0.3597,
+   "same_or_next": 0.8705,
+   "offset_mean": 0.67
+  },
+  "2006": {
+   "n": 150,
+   "found": 0.9467,
+   "same": 0.4155,
+   "same_or_next": 0.9577,
+   "offset_mean": 0.6
+  },
+  "2007": {
+   "n": 150,
+   "found": 0.9267,
+   "same": 0.3453,
+   "same_or_next": 0.8561,
+   "offset_mean": 0.56
+  },
+  "2008": {
+   "n": 150,
+   "found": 0.9733,
+   "same": 0.3219,
+   "same_or_next": 0.8767,
+   "offset_mean": 0.77
+  },
+  "2009": {
+   "n": 150,
+   "found": 0.9067,
+   "same": 0.25,
+   "same_or_next": 0.9118,
+   "offset_mean": 0.42
+  },
+  "2010": {
+   "n": 150,
+   "found": 0.9533,
+   "same": 0.3077,
+   "same_or_next": 0.8951,
+   "offset_mean": 0.62
+  },
+  "2011": {
+   "n": 150,
+   "found": 0.96,
+   "same": 0.2222,
+   "same_or_next": 0.9097,
+   "offset_mean": 0.64
+  },
+  "2012": {
+   "n": 150,
+   "found": 0.9467,
+   "same": 0.3099,
+   "same_or_next": 0.9648,
+   "offset_mean": 0.78
+  },
+  "2013": {
+   "n": 150,
+   "found": 0.9933,
+   "same": 0.4832,
+   "same_or_next": 0.9799,
+   "offset_mean": 0.41
+  },
+  "2014": {
+   "n": 150,
+   "found": 0.9933,
+   "same": 0.349,
+   "same_or_next": 0.9799,
+   "offset_mean": 0.61
+  },
+  "2015": {
+   "n": 150,
+   "found": 0.98,
+   "same": 0.415,
+   "same_or_next": 0.9048,
+   "offset_mean": 0.25
+  },
+  "2016": {
+   "n": 150,
+   "found": 1.0,
+   "same": 0.38,
+   "same_or_next": 0.9133,
+   "offset_mean": 0.35
+  },
+  "2017": {
+   "n": 150,
+   "found": 1.0,
+   "same": 0.4933,
+   "same_or_next": 0.8867,
+   "offset_mean": 0.43
+  },
+  "2018": {
+   "n": 150,
+   "found": 0.9933,
+   "same": 0.4027,
+   "same_or_next": 0.9195,
+   "offset_mean": 0.31
+  },
+  "2019": {
+   "n": 150,
+   "found": 0.9933,
+   "same": 0.4497,
+   "same_or_next": 0.9195,
+   "offset_mean": 0.28
+  },
+  "2020": {
+   "n": 150,
+   "found": 1.0,
+   "same": 0.2933,
+   "same_or_next": 0.9733,
+   "offset_mean": 0.59
+  },
+  "2021": {
+   "n": 150,
+   "found": 0.9933,
+   "same": 0.396,
+   "same_or_next": 0.9262,
+   "offset_mean": 0.41
+  },
+  "2022": {
+   "n": 150,
+   "found": 0.9933,
+   "same": 0.3356,
+   "same_or_next": 0.9329,
+   "offset_mean": 0.5
+  }
+ },
+ "by_code": {
+  "CPR": {
+   "n": 1581,
+   "same": 0.3106,
+   "same_or_next": 0.8868
+  },
+  "CPRS_U": {
+   "n": 1348,
+   "same": 0.3939,
+   "same_or_next": 0.9377
+  },
+  "CRS": {
+   "n": 54,
+   "same": 0.3148,
+   "same_or_next": 0.9444
+  },
+  "CT": {
+   "n": 41,
+   "same": 0.4878,
+   "same_or_next": 0.7317
+  }
+ },
+ "by_ha": {
+  "(0.0, 5.0]": {
+   "n": 1515,
+   "same": 0.3558,
+   "same_or_next": 0.8845
+  },
+  "(5.0, 20.0]": {
+   "n": 1083,
+   "same": 0.3472,
+   "same_or_next": 0.9326
+  },
+  "(20.0, 1000000000.0]": {
+   "n": 426,
+   "same": 0.338,
+   "same_or_next": 0.9319
+  }
+ }
+}

@@ -1,0 +1,7 @@
+{"frozen": "2026-12-27", "row": "Hansen GFC v1.12 loss year vs the recorded year of clearcuts in the Quebec interventions layer",
+ "sha256": {"src/frame_year.py": "5f3abcfc941e7b6e47fe8b93febba8ae73b8585d56acad1716084c22741b4543", "src/score_year.py": "5837df8a48e115e151cc131e0c77ead8b645f5bfb0b77f4d031baecbaf9888c7", "src/summarise_year.py": "fd042c57f8a850308cf333aafde2613cd10202849a6c8aa5a8a7dde8d0f2e0e8", "config/params.json": "d9b0a958c1533cc139f501eb895431e4f1bdcdf00b240f0b34d439ba6a363b45",
+  "freeze/frame_counts.json": "65c2acc7b1d59c14bb088bdd059aad8e35eeddc0223b42bb6c7dca68bb0ea033", "freeze/test_sample.csv": "a3eefd82ccb590eed038ad43588dc24e69cf39de9ca32eb685dd0bc0448a9d34",
+  "INTERV_FORES_PROV_GDB.zip (government file, not in the repository)": "aa133d2c6ce0f9c6c19e93e2a5adce975bf65490d10770044ae676217b23cc09",
+  "test_cuts.gpkg (outlines of the test sample, not in the repository)": "29ebce580e3f12b7410be8b77c92e87fb34a769e0ab404c7138ba86cd98d436d"},
+ "state_at_freeze": "the map has been read only at the development sample (840 clearcuts in 51 territories). Row 6 read the same map on other records (RATF sectors of 2021-23), some of which may be the same cuts as test polygons of 2021-22 here; row 6 did not look at the year the map gives.",
+ "rules_set": "by the assistant, before the map was read at any test clearcut of this row"}

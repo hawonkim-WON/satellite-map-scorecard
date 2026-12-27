@@ -1,7 +1,7 @@
 # Public satellite map scorecard
 
 Public satellite maps, each scored once against government records that were made without satellites.
-Nineteen rows so far: two burned-area rows, one flood row, one land cover row, one tree height row, one forest loss row, one forest baseline row, two biomass rows, two crop rows, two surface water rows, one elevation row, one wetland row, one forest type row, one tree cover row, one row that repeats the cropland and grassland test with a 100 m map, one buildings row.
+Twenty rows so far: two burned-area rows, one flood row, one land cover row, one tree height row, one forest loss row, one forest baseline row, two biomass rows, two crop rows, two surface water rows, one elevation row, one wetland row, one forest type row, one tree cover row, one row that repeats the cropland and grassland test with a 100 m map, one buildings row, one row on the year a forest loss map gives.
 The scoring rules were fixed and committed before the test data was scored.
 
 This is a research note. It is not a product claim, and the numbers describe these maps in the regions tested only.
@@ -38,6 +38,32 @@ so both numbers are shown. The low figure in row 1 reflects a gap in one distrib
 
 For reference, on the same 388 fires the Hansen Global Forest Change loss-year map marks 367 (94.6%).
 That map shows tree cover loss of any cause, including logging, so it is not a like-for-like burned-area map.
+
+## Row 20: the year of a clearcut
+
+Hansen Global Forest Change v1.12, loss year (30 m, 2001–2024), against the year of harvest in the Quebec government layer of harvest and other forest interventions (since 1976).
+Kept from the record: stand-replacing harvest (codes CT, CPR, CRS, CPRS_U), recorded year 2002–2022, 1 ha or more, boundary produced by a GPS method, so that outlines drawn on screen from imagery are left out (99,395 polygons).
+Management territories were split at random, 65 for development and 262 for test; 150 test clearcuts were drawn for each recorded year (3,150, all read).
+A clearcut is found when at least 10% of its cells carry a loss year; its map year is the loss year carried by most of its loss cells.
+
+| | Test | 95% interval | Development |
+|---|---|---|---|
+| Loss found | 3,024 / 3,150 (96.0%) | 91.5–99.1 | 99.4% |
+| **Map year equals recorded year** | 1,059 / 3,024 (**35.0%**) | 31.8–38.0 | 26.6% |
+| **Map year is the recorded year or the year after** | 2,747 / 3,024 (**90.8%**) | 87.8–93.7 | 95.0% |
+| Within one year either way | 94.1% | | 96.4% |
+| Within two years | 97.8% | | 98.7% |
+
+| Map year minus recorded year | −4 or less | −3 | −2 | −1 | **0** | **+1** | +2 | +3 | +4 or more |
+|---|---|---|---|---|---|---|---|---|---|
+| Clearcuts | 20 | 9 | 28 | 99 | **1,059** | **1,688** | 83 | 15 | 23 |
+
+- The map most often gives the year after the record (56%); mean difference +0.59 years. It holds for every recorded year from 2002 to 2022.
+- Clearcuts recorded in 2020 (150): same year 29%, same or next year 97%. About two thirds are dated 2021 on the map.
+- For a decision with a cut-off date, the map year taken at face value moves most of the cut-off year's harvest past the date. The other direction is rare: the map is earlier than the record in 5% of cases.
+- **We could not confirm whether the recorded year is a calendar year or a fiscal year starting in April.** It equals the fiscal-year field in every row. If fiscal, a January–March cut belongs to the next calendar year and part of the "+1" is the record's labelling, not a late map. A winter cut first seen in the next summer's images also gives +1. This row cannot separate the two; either way the map year and the recorded year do not match to the year.
+- Stand-replacing harvest in Quebec only, a snowy boreal forest; do not carry this to the tropics. The headline gives every year the same weight, while the record has far more GPS-surveyed polygons after 2013.
+- Row 6 read the same map on other records of 2021–23 and did not look at the year.
 
 ## Row 19: buildings
 
@@ -528,6 +554,8 @@ were under water a year earlier. It does mean that a flood flag on this map is n
 
 23. Small things are found when what surrounds them is the same thing: a building is captured 97% of the time inside a built-up area and half the time (one in ten for small buildings) when it stands alone (row 19). Surroundings, not only size, decide capture.
 
+24. "Whether" can be right while "when" slips a year: the loss map finds 96% of clearcuts but gives the recorded year for 35%, mostly one year late (row 20). With a cut-off date, the map year alone is not enough.
+
 ## Limits
 
 - Few regions: British Columbia for fire, English floodplains for flood, the European Union for land cover, forest and crops, southern and central Quebec for tree height, logging and biomass. Do not carry the numbers elsewhere.
@@ -537,6 +565,7 @@ were under water a year earlier. It does mean that a flood flag on this map is n
 - Row 3 is small: 59 outlines from 12 events, 31 of them from January 2024. Intervals are drawn by event.
 - Rows 2a and 2b are different products, so the two years are not pooled.
 - Rows 2 and 3 reuse the row 1 rules; they were not chosen separately. The row 4 rules were set before the 2022 survey was laid on any map. The row 5 rules were set before any map was read at a test plot; the lidar at the test plots had been read first, to compare its make-up with the development sheets.
+- Row 20: Quebec clearcuts only; meaning of the recorded year (calendar or fiscal) not confirmed.
 - Row 19: British Columbia only; misses only; record from the 1990s; per-building tables withheld for licence reasons.
 - Row 18: seven European regions, parcels of 1 ha or more, one cell per parcel; map 2019 against declarations 2021; cropland definition not checked.
 - Row 17: southern Quebec, stands 7 m or taller; density class ranges not confirmed from a document; meanings of the two cover numbers not reconciled.
@@ -559,6 +588,7 @@ were under water a year earlier. It does mean that a flood flag on this map is n
 
 - `code/fire/` – mosaic builders (`mcd64.py`, `mcd64_fill.py`, `gabam.py`), `score_fire.py`, `summarise.py`, settings.
 - `code/flood/` – `score_flood.py`, `summarise_flood.py`, settings.
+- `code/loss_year/` – `frame_year.py` (selection, split, samples), `score_year.py` (loss cells per year inside each outline), `summarise_year.py`, settings.
 - `code/builtup/` – `fetch_buildings.py`, `frame_bld.py` (blocks, strata, samples), `score_bld.py`, `summarise_bld.py`, settings.
 - `code/crop_grass_100m/` – `clip_map.py`, `sample_lc100.py` (class at the parcel's centre point), `pair_maps.py`, settings. The summary is made with `code/crop_grass/summarise_cg.py`, unchanged.
 - `code/tree_cover/` – `clip_map.py` (reads the tile index of the global file and fetches the Quebec window), `score_cover.py`, settings.
@@ -606,6 +636,7 @@ The raw inputs are not included. They can be downloaded from the sources below.
 - ESA CCI Biomass v7.0 (Santoro and Cartus 2026), ESA Climate Change Initiative, free and open access; tiles from the CEDA Archive.
 - Quebec fifth forest inventory temporary sample plots (PET5): Ministère des Ressources naturelles et des Forêts du Québec, forest open data.
 - JRC Global Forest Cover 2020 V4: European Commission, Joint Research Centre (CC BY 4.0). Bourgoin et al. 2026, Earth System Science Data 18:1331–1365.
+- Récolte et autres interventions sylvicoles (depuis 1976), layer INTERV_FORES_PROV: Ministère des Ressources naturelles et des Forêts du Québec, Données Québec (CC BY 4.0).
 - RATF (Rapport d'activité technique et financier) 2019-20, 2021-22, 2022-23: Ministère des Ressources naturelles et des Forêts du Québec (CC BY 4.0).
 - Lidar-derived canopy height model (MHC) and acquisition index: Government of Quebec, forest open data.
 - LUCAS Copernicus 2018 and 2022: European Commission, Joint Research Centre (CC BY 4.0). d'Andrimont et al., Earth System Science Data.
@@ -637,6 +668,7 @@ The raw inputs are not included. They can be downloaded from the sources below.
 | 17 | `ff8c2d3`, 2026-12-26 21:25 | `bbcb7bb`, 2026-12-26 21:26 |
 | 18 | `6d26ae1`, 2026-12-27 06:53 | `85d89ed`, 2026-12-27 06:54 |
 | 19 | `c880cb5`, 2026-12-27 07:02 | `4bfa952`, 2026-12-27 07:05 |
+| 20 | `9b5fcf2`, 2026-12-27 12:54 | `0807dcb`, 2026-12-27 12:55 |
 
   These hashes cannot be checked from outside. What can be checked is that the frozen file hashes in `freeze/` match the files in `code/`.
 

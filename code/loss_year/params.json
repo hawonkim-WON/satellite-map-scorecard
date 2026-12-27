@@ -1,0 +1,4 @@
+{"map": "Hansen Global Forest Change v1.12, loss year (30 m), 2001-2024",
+ "clearcut_codes": ["CT", "CPR", "CRS", "CPRS_U"], "gps_methods": ["GPS", "DGPS", "WAAS"], "min_ha": 1.0, "years": [2002, 2022],
+ "dev_share": 0.2, "split_seed": 20270120, "sample_seed": 20270121, "per_year": {"dev": 40, "test": 150},
+ "min_loss_share": 0.10, "resamples": 2000, "seed": 20270122}
