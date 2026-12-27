@@ -1,0 +1,7 @@
+{"frozen": "2026-12-27", "row": "Hansen GFC v1.12 loss year vs the calendar year and season of Quebec clearcuts with short dated work (RATF)",
+ "sha256": {"src/frame_month.py": "a5ad5c5adddbc91e1d06c6644fa65cd5436c6d15d1f75ec3af6babb9974a4c1d", "src/summarise_month.py": "51b864f776676709f087a3ed2f1689d1b6a563421f9a8629f40feec11cfa5c25", "config/params.json": "0cb064addb2fd5173affd4209a912b1494b6a5d57bd2fb1367370faf0d43e8f3",
+  "../row20_loss_year/src/score_year.py (used unchanged)": "5837df8a48e115e151cc131e0c77ead8b645f5bfb0b77f4d031baecbaf9888c7",
+  "freeze/frame_counts.json": "86c4f8a803fa409dfcaa8b3017536cca4ab151b5702e4ff4003e591341f70497", "freeze/test_units.csv": "408dd7aa7a0657dcedc7b4d821cb2ee1457dd4cf41fa4ebf79e196e5bac6ca5c", "freeze/ratf_files_sha256.txt": "b24827c652d10ee3ea51fc36aea7bfee0f4bc21f49325f0e55565d1af3b2b04e",
+  "test_cuts.gpkg (outlines of the test units, not in the repository)": "852c63523e900ab498ece4f1bd2c58fc94dfa1132ca8accd228a41383d74d51e"},
+ "state_at_freeze": "the year the map gives has been looked at only for the 189 development units (13 management units). Rows 6 and 9 read maps on RATF sectors of 2019-23 for other questions (was the cut found; biomass change); row 20 read this map's year on another government layer that may hold some of the same cuts under other keys.",
+ "rules_set": "by the assistant, before the map year was looked at for any test unit of this row"}

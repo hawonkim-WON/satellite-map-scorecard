@@ -21,6 +21,7 @@
 - `row18_crop_grass_100m/` – `test_summary.json`, `test_pair.json` (100 m against 10 m on the same parcels), `test_sampled.csv` (one row per parcel: file, declared crop, area, centre point, `wc_top` = the 10 m map's class from row 14, `map_value` = the 100 m map's class code, `top` = that class folded to the row 14 legend). CC BY-SA 4.0.
 - `row19_builtup/` – `test_summary.json` only. The table with one row per building is withheld: the building records are "Access Only" in the BC Data Catalogue. The freeze receipt holds its hash and the hash of the test sample list.
 - `row20_loss_year/` – `test_summary.json`, `test_scored.csv` (one row per clearcut: record key `GEOC_IFM`, harvest code, recorded `year`, area, boundary method, territory, and `n00`…`n24` = number of cells inside the outline with no loss, loss in 2001 … loss in 2024).
+- `row21_loss_month/` – `test_summary.json`, `test_scored.csv` (one row per sector: sector and management unit, treatment code, area, start and end date, calendar `year`, `month` and `quarter` of the middle day, source file, and `n00`…`n24` as in row 20).
 
 Column notes
 

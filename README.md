@@ -1,7 +1,7 @@
 # Public satellite map scorecard
 
 Public satellite maps, each scored once against government records that were made without satellites.
-Twenty rows so far: two burned-area rows, one flood row, one land cover row, one tree height row, one forest loss row, one forest baseline row, two biomass rows, two crop rows, two surface water rows, one elevation row, one wetland row, one forest type row, one tree cover row, one row that repeats the cropland and grassland test with a 100 m map, one buildings row, one row on the year a forest loss map gives.
+Twenty-one rows so far: two burned-area rows, one flood row, one land cover row, one tree height row, one forest loss row, one forest baseline row, two biomass rows, two crop rows, two surface water rows, one elevation row, one wetland row, one forest type row, one tree cover row, one row that repeats the cropland and grassland test with a 100 m map, one buildings row, two rows on the year a forest loss map gives.
 The scoring rules were fixed and committed before the test data was scored.
 
 This is a research note. It is not a product claim, and the numbers describe these maps in the regions tested only.
@@ -38,6 +38,36 @@ so both numbers are shown. The low figure in row 1 reflects a gap in one distrib
 
 For reference, on the same 388 fires the Hansen Global Forest Change loss-year map marks 367 (94.6%).
 That map shows tree cover loss of any cause, including logging, so it is not a like-for-like burned-area map.
+
+## Row 21: the season of a clearcut and the year on the map
+
+Row 20 left one question open: is the map late, or is the record's year a fiscal year? This row uses records with dates.
+Hansen Global Forest Change v1.12, loss year, against clearcut sectors of the Quebec yearly reports of work on public forest (RATF, ten yearly files from 2014-15 to 2024-25).
+Kept: clearcut family, every polygon surveyed by GPS, 1 ha or more, start and end dates **inside one calendar year and no more than 62 days apart** (1,230 sectors, 2014–2023).
+Management units were split at random, 13 for development and 39 for test; all 1,041 test sectors were read and loss was found in 1,037.
+Map year: the loss year carried by most loss cells (the code of row 20, unchanged). Season: the quarter of the middle day of the work.
+
+| Season of the cut | Sectors | **Map year equals calendar year of the cut** | 95% interval | Dated the year after | Development |
+|---|---|---|---|---|---|
+| January–March | 459 | **95.9%** | 93.2–99.4 | 0.4% | 90.6% |
+| April–June | 101 | **86.1%** | 71.9–97.3 | 13.9% | 96.3% |
+| July–September | 285 | **74.7%** | 65.0–83.1 | 22.5% | 81.8% |
+| October–December | 192 | **7.8%** | 1.6–14.2 | 91.7% | 23.8% |
+| All | 1,037 | 72.8% | 66.4–80.0 | | 81.4% |
+
+| Month | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Sectors | 67 | 334 | 58 | 22 | 28 | 51 | 85 | 77 | 123 | 49 | 72 | 71 |
+| Same year | 97% | 95% | 98% | 73% | 82% | 94% | 93% | 81% | 59% | 10% | 0% | 14% |
+| Year after | 0% | 1% | 0% | 27% | 18% | 6% | 6% | 14% | 39% | 88% | 100% | 86% |
+
+- Cuts up to August are dated in their own year; cuts from October to December are dated the year after; September is the turning point. The map year behaves like "the year the cut was first seen in summer images".
+- For a 31 December cut-off: loss the map dates to the following year includes cuts made in the autumn before the cut-off. The map is earlier than the true year in 2% of sectors.
+- Read with row 20: its "+1 year" is consistent with a fiscal-year label (January–March cuts) plus late dating of autumn cuts. We still have not confirmed that the row 20 record uses fiscal years.
+- **Only sectors with short dated work are used.** Most dated sectors give the whole fiscal year as their span and were left out; the 1,230 kept may lean towards operators who record dates carefully. February holds a third of the test sectors. We did not check that the reported dates are the felling dates.
+- Quebec public forest, snowy boreal conditions; not to be carried to tropical wet and dry seasons. Development and test differ for the autumn quarter (23.8% and 7.8%; 21 development sectors).
+- Two yearly files (2013-14, 2020-21) have other fields and were left out; the 2017-18 file has no dates. Rows 6 and 9 read maps on some of these sectors for other questions.
+- `frame_month.py` writes the units; they are then read with `code/loss_year/score_year.py`.
 
 ## Row 20: the year of a clearcut
 
@@ -556,6 +586,8 @@ were under water a year earlier. It does mean that a flood flag on this map is n
 
 24. "Whether" can be right while "when" slips a year: the loss map finds 96% of clearcuts but gives the recorded year for 35%, mostly one year late (row 20). With a cut-off date, the map year alone is not enough.
 
+25. The year on a loss map is the year the cut was first seen in summer images, not the year of the cut: cuts made from October to December are dated the following year 92% of the time (row 21).
+
 ## Limits
 
 - Few regions: British Columbia for fire, English floodplains for flood, the European Union for land cover, forest and crops, southern and central Quebec for tree height, logging and biomass. Do not carry the numbers elsewhere.
@@ -565,6 +597,7 @@ were under water a year earlier. It does mean that a flood flag on this map is n
 - Row 3 is small: 59 outlines from 12 events, 31 of them from January 2024. Intervals are drawn by event.
 - Rows 2a and 2b are different products, so the two years are not pooled.
 - Rows 2 and 3 reuse the row 1 rules; they were not chosen separately. The row 4 rules were set before the 2022 survey was laid on any map. The row 5 rules were set before any map was read at a test plot; the lidar at the test plots had been read first, to compare its make-up with the development sheets.
+- Row 21: Quebec public forest; only sectors whose work dates are short; reported dates not checked against felling dates.
 - Row 20: Quebec clearcuts only; meaning of the recorded year (calendar or fiscal) not confirmed.
 - Row 19: British Columbia only; misses only; record from the 1990s; per-building tables withheld for licence reasons.
 - Row 18: seven European regions, parcels of 1 ha or more, one cell per parcel; map 2019 against declarations 2021; cropland definition not checked.
@@ -588,6 +621,7 @@ were under water a year earlier. It does mean that a flood flag on this map is n
 
 - `code/fire/` – mosaic builders (`mcd64.py`, `mcd64_fill.py`, `gabam.py`), `score_fire.py`, `summarise.py`, settings.
 - `code/flood/` – `score_flood.py`, `summarise_flood.py`, settings.
+- `code/loss_month/` – `frame_month.py` (sectors with short dated work, split), `summarise_month.py`, settings. The map is read with `code/loss_year/score_year.py`.
 - `code/loss_year/` – `frame_year.py` (selection, split, samples), `score_year.py` (loss cells per year inside each outline), `summarise_year.py`, settings.
 - `code/builtup/` – `fetch_buildings.py`, `frame_bld.py` (blocks, strata, samples), `score_bld.py`, `summarise_bld.py`, settings.
 - `code/crop_grass_100m/` – `clip_map.py`, `sample_lc100.py` (class at the parcel's centre point), `pair_maps.py`, settings. The summary is made with `code/crop_grass/summarise_cg.py`, unchanged.
@@ -637,7 +671,7 @@ The raw inputs are not included. They can be downloaded from the sources below.
 - Quebec fifth forest inventory temporary sample plots (PET5): Ministère des Ressources naturelles et des Forêts du Québec, forest open data.
 - JRC Global Forest Cover 2020 V4: European Commission, Joint Research Centre (CC BY 4.0). Bourgoin et al. 2026, Earth System Science Data 18:1331–1365.
 - Récolte et autres interventions sylvicoles (depuis 1976), layer INTERV_FORES_PROV: Ministère des Ressources naturelles et des Forêts du Québec, Données Québec (CC BY 4.0).
-- RATF (Rapport d'activité technique et financier) 2019-20, 2021-22, 2022-23: Ministère des Ressources naturelles et des Forêts du Québec (CC BY 4.0).
+- RATF (Rapport d'activité technique et financier) 2019-20, 2021-22, 2022-23 (rows 6 and 9) and 2014-15 to 2024-25 except 2020-21 (row 21): Ministère des Ressources naturelles et des Forêts du Québec (CC BY 4.0).
 - Lidar-derived canopy height model (MHC) and acquisition index: Government of Quebec, forest open data.
 - LUCAS Copernicus 2018 and 2022: European Commission, Joint Research Centre (CC BY 4.0). d'Andrimont et al., Earth System Science Data.
 
@@ -669,6 +703,7 @@ The raw inputs are not included. They can be downloaded from the sources below.
 | 18 | `6d26ae1`, 2026-12-27 06:53 | `85d89ed`, 2026-12-27 06:54 |
 | 19 | `c880cb5`, 2026-12-27 07:02 | `4bfa952`, 2026-12-27 07:05 |
 | 20 | `9b5fcf2`, 2026-12-27 12:54 | `0807dcb`, 2026-12-27 12:55 |
+| 21 | `a625876`, 2026-12-27 17:05 | `5ce6e3c`, 2026-12-27 17:05 |
 
   These hashes cannot be checked from outside. What can be checked is that the frozen file hashes in `freeze/` match the files in `code/`.
 

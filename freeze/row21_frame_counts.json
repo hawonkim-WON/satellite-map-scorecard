@@ -1,0 +1,152 @@
+{
+ "RATF_2014_15.gdb": {
+  "sectors_dropped_for_unreadable_outline": 0,
+  "clearcut_sectors_with_polygons": 4656,
+  "all_gps": 3023,
+  "with_dates": 1873,
+  "short_span_one_year": 102,
+  "at_least_min_ha": 98
+ },
+ "RATF_2015_16.gdb": {
+  "sectors_dropped_for_unreadable_outline": 1,
+  "clearcut_sectors_with_polygons": 4882,
+  "all_gps": 3052,
+  "with_dates": 2024,
+  "short_span_one_year": 87,
+  "at_least_min_ha": 85
+ },
+ "RATF_2016_17.gdb": {
+  "sectors_dropped_for_unreadable_outline": 0,
+  "clearcut_sectors_with_polygons": 5917,
+  "all_gps": 3745,
+  "with_dates": 2581,
+  "short_span_one_year": 164,
+  "at_least_min_ha": 161
+ },
+ "RATF_2017_18.gdb": {
+  "sectors_dropped_for_unreadable_outline": 0,
+  "clearcut_sectors_with_polygons": 6345,
+  "all_gps": 3442,
+  "with_dates": 0,
+  "short_span_one_year": 0,
+  "at_least_min_ha": 0
+ },
+ "RATF_2018-19.gdb": {
+  "sectors_dropped_for_unreadable_outline": 0,
+  "clearcut_sectors_with_polygons": 6394,
+  "all_gps": 3685,
+  "with_dates": 2501,
+  "short_span_one_year": 115,
+  "at_least_min_ha": 115
+ },
+ "RATF_2019-20.gdb": {
+  "sectors_dropped_for_unreadable_outline": 0,
+  "clearcut_sectors_with_polygons": 6326,
+  "all_gps": 3016,
+  "with_dates": 1942,
+  "short_span_one_year": 269,
+  "at_least_min_ha": 257
+ },
+ "RATF_2021_22.gdb": {
+  "sectors_dropped_for_unreadable_outline": 0,
+  "clearcut_sectors_with_polygons": 7226,
+  "all_gps": 3033,
+  "with_dates": 2126,
+  "short_span_one_year": 212,
+  "at_least_min_ha": 190
+ },
+ "RATF_2022_23.gdb": {
+  "sectors_dropped_for_unreadable_outline": 0,
+  "clearcut_sectors_with_polygons": 7504,
+  "all_gps": 2774,
+  "with_dates": 1838,
+  "short_span_one_year": 262,
+  "at_least_min_ha": 227
+ },
+ "RATF_2023_24.gdb": {
+  "sectors_dropped_for_unreadable_outline": 0,
+  "clearcut_sectors_with_polygons": 6440,
+  "all_gps": 2052,
+  "with_dates": 1342,
+  "short_span_one_year": 93,
+  "at_least_min_ha": 74
+ },
+ "Ratf_2024_25.gdb": {
+  "sectors_dropped_for_unreadable_outline": 0,
+  "clearcut_sectors_with_polygons": 7817,
+  "all_gps": 2399,
+  "with_dates": 991,
+  "short_span_one_year": 36,
+  "at_least_min_ha": 27
+ },
+ "dropped_as_repeat": 4,
+ "dev": {
+  "units": 189,
+  "management_units": 13,
+  "by_year_quarter": {
+   "2014 Q1": 6,
+   "2014 Q4": 3,
+   "2015 Q1": 10,
+   "2015 Q3": 7,
+   "2016 Q1": 7,
+   "2016 Q2": 2,
+   "2016 Q3": 11,
+   "2018 Q2": 4,
+   "2018 Q3": 12,
+   "2018 Q4": 4,
+   "2019 Q1": 16,
+   "2019 Q2": 14,
+   "2019 Q4": 4,
+   "2020 Q1": 20,
+   "2020 Q2": 1,
+   "2020 Q3": 3,
+   "2021 Q2": 6,
+   "2021 Q3": 8,
+   "2021 Q4": 2,
+   "2022 Q1": 5,
+   "2023 Q1": 21,
+   "2023 Q3": 15,
+   "2023 Q4": 8
+  }
+ },
+ "test": {
+  "units": 1041,
+  "management_units": 39,
+  "by_year_quarter": {
+   "2014 Q2": 5,
+   "2014 Q3": 40,
+   "2014 Q4": 17,
+   "2015 Q1": 19,
+   "2015 Q2": 21,
+   "2015 Q3": 24,
+   "2015 Q4": 23,
+   "2016 Q1": 29,
+   "2016 Q2": 15,
+   "2016 Q3": 29,
+   "2016 Q4": 36,
+   "2017 Q1": 36,
+   "2017 Q3": 3,
+   "2018 Q1": 5,
+   "2018 Q2": 9,
+   "2018 Q3": 71,
+   "2018 Q4": 30,
+   "2019 Q1": 8,
+   "2019 Q2": 15,
+   "2019 Q3": 45,
+   "2019 Q4": 14,
+   "2020 Q1": 116,
+   "2021 Q1": 3,
+   "2021 Q2": 20,
+   "2021 Q3": 6,
+   "2021 Q4": 52,
+   "2022 Q1": 88,
+   "2022 Q2": 1,
+   "2022 Q3": 54,
+   "2022 Q4": 10,
+   "2023 Q1": 157,
+   "2023 Q2": 16,
+   "2023 Q3": 13,
+   "2023 Q4": 11
+  }
+ }
+}
