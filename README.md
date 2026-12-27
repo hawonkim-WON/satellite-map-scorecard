@@ -1,7 +1,7 @@
 # Public satellite map scorecard
 
 Public satellite maps, each scored once against government records that were made without satellites.
-Twenty-two rows so far: two burned-area rows, one flood row, one land cover row, one tree height row, one forest loss row, one forest baseline row, two biomass rows, two crop rows, two surface water rows, one elevation row, one wetland row, one forest type row, one tree cover row, one row that repeats the cropland and grassland test with a 100 m map, one buildings row, two rows on the year a forest loss map gives, one row on what a land cover map calls a clearcut as years pass.
+Twenty-three rows so far: two burned-area rows, one flood row, one land cover row, one tree height row, one forest loss row, one forest baseline row, two biomass rows, two crop rows, two surface water rows, one elevation row, one wetland row, one forest type row, one tree cover row, one row that repeats the cropland and grassland test with a 100 m map, one buildings row, two rows on the year a forest loss map gives, two rows on what land cover maps say about a clearcut as years pass.
 The scoring rules were fixed and committed before the test data was scored.
 
 This is a research note. It is not a product claim, and the numbers describe these maps in the regions tested only.
@@ -38,6 +38,36 @@ so both numbers are shown. The low figure in row 1 reflects a gap in one distrib
 
 For reference, on the same 388 fires the Hansen Global Forest Change loss-year map marks 367 (94.6%).
 That map shows tree cover loss of any cause, including logging, so it is not a like-for-like burned-area map.
+
+## Row 23: tree cover fraction after a clearcut
+
+Chosen after the result of row 22 was known, to see whether that pattern belongs to one map only.
+Copernicus Global Land Cover (CGLS-LC100) v3.0.1, 2019, tree cover fraction (100 m; the file of row 17, clipped again with wider bounds), read inside the same Quebec clearcut outlines as rows 20 and 22 (3,150 test outlines, 188 management territories; all read).
+Per outline: the mean fraction of the cells whose centre is inside; 220 small outlines hold no cell centre and were read as the one cell under a point inside.
+Years since the cut: 2019 minus the recorded year. Cuts recorded 2020–2022 were made after the map and stand for the forest before cutting. **No right or wrong in this row.**
+
+| Years since the cut | Outlines | **Mean tree cover** | 95% interval | Outlines at 30% or more | Development (mean) |
+|---|---|---|---|---|---|
+| Before the cut (recorded 2020–22) | 450 | 86.9% | 84.2–90.5 | 100% | 87.8% |
+| 0 (2019) | 150 | 75.6% | 74.1–77.2 | 100% | 78.7% |
+| 1–3 | 450 | **70.2%** | 68.3–72.1 | 97.8% | 68.9% |
+| 4–6 | 450 | **44.8%** | 41.8–47.6 | 83.1% | 37.4% |
+| 7–9 | 450 | **50.9%** | 44.7–57.8 | 87.1% | 43.1% |
+| 10–12 | 450 | **57.2%** | 49.0–65.0 | 91.8% | 50.1% |
+| 13–17 | 750 | **60.8%** | 52.7–68.3 | 94.8% | 56.4% |
+
+| Years | −3 | −2 | −1 | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Mean cover (%) | 89 | 87 | 85 | 76 | 75 | 73 | 63 | 49 | 42 | 44 | 48 | 54 | 51 | 57 | 57 | 58 | 61 | 57 | 60 | 65 | 63 |
+
+- The shape of row 22 appears again with another map and another year: little drop in the first two years, lowest at 5 to 6 years, slow return.
+- Even at the lowest point the map gives 42–44%; 82% of clearcuts five years old are at 30% or more. On this map "tree cover of 30% or more" does not mean "not cut".
+- After 17 years the fraction has not returned to the level before cutting (63% against 87%).
+- Looked at after the freeze, not a registered rule: outlines over 30 ha also read 74% at 1–3 years (30 outlines), so neighbouring forest inside the 100 m cells is not the whole reason.
+- **We do not know why the drop is late and small.** Candidates: the map uses images of several years (the 2015–2019 series is produced as one stream; we did not check how much earlier imagery enters the 2019 value); the harvest method leaves regeneration; slash or young shrubs read as trees. None tested.
+- **The true tree cover on the clearcuts was not measured**, so a high map value and real remaining trees cannot be told apart. One map year is laid on cuts of many years; no place was followed through time.
+- The recorded year may be a fiscal year (rows 20, 21). Quebec boreal clearcuts only; planted and naturally regrown cuts are not separated. The test outlines had been read with other maps in rows 20 and 22.
+- The clip is written with `code/tree_cover/clip_map.py` (bounds −80, 44.5, −62.5, 52).
 
 ## Row 22: years after a clearcut until the map says tree cover again
 
@@ -619,6 +649,8 @@ were under water a year earlier. It does mean that a flood flag on this map is n
 
 26. A land cover map lets a clearcut leave the tree class late and takes it back after about ten years: 81% of clearcuts 1 to 3 years old are still tree cover, the lowest share is at 6 to 8 years (36–42%), and after 15 years it is above 80% again (row 22). One such map does not find recent cuts and does not tell a 15-year-old stand from uncut forest.
 
+27. A tree cover fraction map also drops late and little on a clearcut: 73–75% one to two years after the cut against 87% before, and 42–44% at the lowest point five to six years after (row 23). A 30% tree cover threshold does not separate cut from uncut forest.
+
 ## Limits
 
 - Few regions: British Columbia for fire, English floodplains for flood, the European Union for land cover, forest and crops, southern and central Quebec for tree height, logging and biomass. Do not carry the numbers elsewhere.
@@ -628,6 +660,7 @@ were under water a year earlier. It does mean that a flood flag on this map is n
 - Row 3 is small: 59 outlines from 12 events, 31 of them from January 2024. Intervals are drawn by event.
 - Rows 2a and 2b are different products, so the two years are not pooled.
 - Rows 2 and 3 reuse the row 1 rules; they were not chosen separately. The row 4 rules were set before the 2022 survey was laid on any map. The row 5 rules were set before any map was read at a test plot; the lidar at the test plots had been read first, to compare its make-up with the development sheets.
+- Row 23: true cover on the clearcuts not measured; one map year laid on cuts of many years; 100 m cells see beyond small outlines.
 - Row 22: one map year laid on cuts of many years; the tree-cover call at 1–3 years is unexplained; Quebec boreal clearcuts only.
 - Row 21: Quebec public forest; only sectors whose work dates are short; reported dates not checked against felling dates.
 - Row 20: Quebec clearcuts only; meaning of the recorded year (calendar or fiscal) not confirmed.
@@ -653,6 +686,7 @@ were under water a year earlier. It does mean that a flood flag on this map is n
 
 - `code/fire/` – mosaic builders (`mcd64.py`, `mcd64_fill.py`, `gabam.py`), `score_fire.py`, `summarise.py`, settings.
 - `code/flood/` – `score_flood.py`, `summarise_flood.py`, settings.
+- `code/cover_after_cut/` – `sample_cuts_cover.py` (mean fraction inside each outline), `summarise_cover.py`, settings.
 - `code/regrowth/` – `sample_cuts_wc.py` (classes inside each outline), `summarise_regrowth.py`, settings. The outlines come from `code/loss_year/frame_year.py`.
 - `code/loss_month/` – `frame_month.py` (sectors with short dated work, split), `summarise_month.py`, settings. The map is read with `code/loss_year/score_year.py`.
 - `code/loss_year/` – `frame_year.py` (selection, split, samples), `score_year.py` (loss cells per year inside each outline), `summarise_year.py`, settings.
@@ -738,6 +772,7 @@ The raw inputs are not included. They can be downloaded from the sources below.
 | 20 | `9b5fcf2`, 2026-12-27 12:54 | `0807dcb`, 2026-12-27 12:55 |
 | 21 | `a625876`, 2026-12-27 17:05 | `5ce6e3c`, 2026-12-27 17:05 |
 | 22 | `735522d`, 2026-12-27 17:56 | `5697993`, 2026-12-27 18:01 |
+| 23 | `2bf4074`, 2026-12-27 18:24 | `cb7086b`, 2026-12-27 18:25 |
 
   These hashes cannot be checked from outside. What can be checked is that the frozen file hashes in `freeze/` match the files in `code/`.
 

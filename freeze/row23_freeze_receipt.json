@@ -1,0 +1,8 @@
+{"frozen": "2026-12-27", "row": "CGLS-LC100 2019 tree cover fraction (100 m) on Quebec clearcuts by years since the recorded cut (row 20 samples)",
+ "sha256": {"src/sample_cuts_cover.py": "4c0b6ada76436959375ddba21f0037427d1762ff434b999cf074375d4da1aa25", "src/summarise_cover.py": "c17a5d00148da40638cb67f4d9a1282814daee7a3fbf3a39d9826d20ee5afe12", "config/params.json": "8c08be084e095df0976169cb2a603e65c47ed7d1552ed34284dbf9d42c6cdcf6",
+  "../row17_tree_cover/src/clip_map.py (used unchanged, bounds -80 44.5 -62.5 52)": "faa21ad8aaaa726688687216a27b15ce012e215a138b1c16e849e56a2ec549d9",
+  "../row20_loss_year/freeze/test_sample.csv (the same test clearcuts)": "a3eefd82ccb590eed038ad43588dc24e69cf39de9ca32eb685dd0bc0448a9d34",
+  "tree_cover_2019_qc_wide.tif (map clip, not in the repository)": "39ca43e78e090cc0aed28b51fb5a629d87a415d46f2d901bbfbbae796a8e1809",
+  "test_cuts.gpkg (outlines, not in the repository; the hash equals the one in the row 20 receipt)": "29ebce580e3f12b7410be8b77c92e87fb34a769e0ab404c7138ba86cd98d436d"},
+ "state_at_freeze": "this map has been read only on the 840 development clearcuts. The test clearcuts were read with two other maps in rows 20 and 22. Row 17 read this map at field plots, not at clearcuts.",
+ "rules_set": "by the assistant, after the result of row 22 was known and before this map was read on any test clearcut"}

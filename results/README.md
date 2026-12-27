@@ -23,6 +23,7 @@
 - `row20_loss_year/` – `test_summary.json`, `test_scored.csv` (one row per clearcut: record key `GEOC_IFM`, harvest code, recorded `year`, area, boundary method, territory, and `n00`…`n24` = number of cells inside the outline with no loss, loss in 2001 … loss in 2024).
 - `row21_loss_month/` – `test_summary.json`, `test_scored.csv` (one row per sector: sector and management unit, treatment code, area, start and end date, calendar `year`, `month` and `quarter` of the middle day, source file, and `n00`…`n24` as in row 20).
 - `row22_regrowth/` – `test_summary.json`, `test_sampled.csv` (one row per outline: the row 20 columns, then `cells`, the share of each WorldCover class `c10`…`c100`, and `top`, the most frequent class).
+- `row23_cover_after_cut/` – `test_summary.json`, `test_sampled.csv` (one row per outline: the row 20 columns, then `cells`, `how` (`inside` or `point`), and the mean, lowest and highest tree cover fraction of the cells).
 
 Column notes
 
