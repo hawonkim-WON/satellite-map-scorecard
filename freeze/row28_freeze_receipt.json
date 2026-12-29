@@ -1,0 +1,7 @@
+{"frozen": "2026-12-29", "row": "Meta / WRI canopy height map and GLAD 2020 class height against heights measured on the ground at British Columbia forest inventory plots",
+ "sha256": {"src/prep_ground.py": "001cb9269c054d73c181dbfb02195be5a4404b273bf8195c1a1d587b5247a0b6", "src/summarise_ground.py": "60e7621b31fa8732246dfa4956a1914615c04f99a6a10e8ad52ec53afe8a0e99", "config/params.json": "b7b5cce88fefa291fc0ef227a01045138e30e7e8d35fc7e1b90c30d86fc1e7ab",
+  "../row5_height/src/sample_height.py (used unchanged, maps mode)": "d06913b95de33467ff8a4dc82248544c5e0c9ee2ffba56ed417242da007ed3c9",
+  "freeze/frame_counts.json": "d5db8030f218cac5c4e60829a043facbd9e1af5efc82fb5f51ed5651f091e7c2", "freeze/test_plots.csv": "fa1a892153bf3714e9b08f349be92fb9f235980671ef068dbe715968f9a0af8b",
+  "site pages s_0.csv, s_1.csv (downloaded 2026-12-29, not in the repository)": ["d0925fc2960108100fe6811c1ef2ce6fba8fa722f073999742607c0d8b237035", "acd211ee00dd96308a3aa718fdf2ae2676115aca7ff77d5f9703748558b64432"]},
+ "state_at_freeze": "the maps have been read only at the 279 development plots (49 blocks). This record has not been used in an earlier row.",
+ "rules_set": "by the assistant, the scoring of row 5 with a ground-measured height in place of lidar, before the maps were read at any test plot"}

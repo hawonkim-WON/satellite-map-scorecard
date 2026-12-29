@@ -1,7 +1,7 @@
 # Public satellite map scorecard
 
 Public satellite maps, each scored once against government records that were made without satellites.
-Twenty-seven rows so far: two burned-area rows, one flood row, one land cover row, one tree height row, one forest loss row, one forest baseline row, two biomass rows, two crop rows, two surface water rows, one elevation row, one wetland row, one forest type row, one tree cover row, one row that repeats the cropland and grassland test with a 100 m map, one buildings row, three rows on the year a forest loss map gives, three rows on what land cover maps say about a clearcut as years pass, one row on subtracting two yearly land cover maps, one row on a yearly land cover series made with one method.
+Twenty-eight rows so far: two burned-area rows, one flood row, one land cover row, two tree height rows, one forest loss row, one forest baseline row, two biomass rows, two crop rows, two surface water rows, one elevation row, one wetland row, one forest type row, one tree cover row, one row that repeats the cropland and grassland test with a 100 m map, one buildings row, three rows on the year a forest loss map gives, three rows on what land cover maps say about a clearcut as years pass, one row on subtracting two yearly land cover maps, one row on a yearly land cover series made with one method.
 The scoring rules were fixed and committed before the test data was scored.
 
 This is a research note. It is not a product claim, and the numbers describe these maps in the regions tested only.
@@ -38,6 +38,34 @@ so both numbers are shown. The low figure in row 1 reflects a gap in one distrib
 
 For reference, on the same 388 fires the Hansen Global Forest Change loss-year map marks 367 (94.6%).
 That map shows tree cover loss of any cause, including logging, so it is not a like-for-like burned-area map.
+
+## Row 28: tree height maps against heights measured on the ground
+
+The two maps of row 5, in another region and against another kind of record: heights measured by field crews, not airborne lidar.
+Maps: the Meta / WRI global canopy height map (about 1 m; 95th percentile in a 30 m square, image year within 2 years of the measurement) and the class height of the University of Maryland GLAD 2020 land cover (30 m; plots measured 2018–2022).
+Record: British Columbia Forest Inventory Ground Plots – Public Access (Open Government Licence – British Columbia): for each site the year of the last measurement and the **height of the leading species**.
+Kept: height present, position taken with a GPS unit, last measured 2007–2022 (1,222 of 12,238 sites). Blocks of 0.5° were split at random: 279 development plots, 943 test plots (146 blocks; both maps read at all 943).
+
+| Map | Plots scored (blocks) | **Mean absolute error** | 95% interval | Bias (map − ground) | Within 5 m | Correlation | Development | Writing the mean everywhere* |
+|---|---|---|---|---|---|---|---|---|
+| Meta, 95th percentile of the square | 312 (77) | **6.03 m** | 5.38–6.71 | −2.34 m | 51.6% | 0.40 | 6.55 m | 5.62 m |
+| GLAD 2020 class height | 531 (117) | **6.94 m** | 6.37–7.49 | +2.52 m | 43.5% | 0.31 | 6.08 m | 5.94 m |
+
+\* Computed after the freeze, not a registered rule: the error of writing the mean ground height of the scored plots (16–17 m) at every plot.
+
+| Height measured on the ground | Meta plots | Meta error / bias | GLAD plots | GLAD error / bias |
+|---|---|---|---|---|
+| Under 10 m | 54 | 5.2 / +4.0 m | 89 | 9.8 / +9.0 m |
+| 10–20 m | 174 | 5.1 / −1.7 m | 288 | 6.4 / +4.5 m |
+| 20–30 m | 70 | 7.5 / −6.6 m | 119 | 5.2 / −3.4 m |
+| 30 m and more | 14 | 13.9 / −13.7 m | 35 | 9.7 / −9.7 m |
+
+- At these plots neither map does better than writing the same height everywhere; both pull towards the middle (low stands too high, tall stands too low).
+- **We did not read how "height of the leading species" is measured** (which trees, how averaged), nor the size and shape of the plots; the 30 m square is the one of row 5. A difference of definition goes into the bias; it does not easily explain the low correlation.
+- **The plots span a narrow range of heights** (mostly mature stands of 10–25 m, standard deviation 7 m), which lowers any correlation, and they come from several programmes, not from an even sample of the forest.
+- Row 5 (Quebec, lidar) gave 5.65 m for the Meta map. Region and kind of record differ together, so the two rows cannot say which one matters.
+- GPS positions under canopy are off by metres; the 304 plots with differential GPS alone give 5.89 m. Meta mean of the square instead of the 95th percentile: 7.53 m, bias −5.76 m. Plots with an image more than 2 years from the measurement (631): 6.75 m.
+- The maps are read with `code/height/sample_height.py` (maps mode).
 
 ## Row 27: a yearly land cover series made with one method
 
@@ -786,6 +814,8 @@ were under water a year earlier. It does mean that a flood flag on this map is n
 
 31. Calling fresh clearcuts tree cover is a property of one map, not of land cover maps in general: a yearly series made with one method takes 88% of clearcuts out of the tree class in the year of the cut or the next, with 2% false alarms before the cut (row 27), while on the same clearcuts ESA WorldCover 2021 still calls 63% of the previous year's cuts tree cover (row 26).
 
+32. Inside mature forest, public tree height maps hardly tell tall stands from short ones: against heights measured on the ground their errors (6.0 m and 6.9 m) are no smaller than those of writing the mean everywhere (5.6 m and 5.9 m) (row 28; the definition of the ground height was not confirmed).
+
 ## Limits
 
 - Few regions: British Columbia for fire, English floodplains for flood, the European Union for land cover, forest and crops, southern and central Quebec for tree height, logging and biomass. Do not carry the numbers elsewhere.
@@ -795,6 +825,7 @@ were under water a year earlier. It does mean that a flood flag on this map is n
 - Row 3 is small: 59 outlines from 12 events, 31 of them from January 2024. Intervals are drawn by event.
 - Rows 2a and 2b are different products, so the two years are not pooled.
 - Rows 2 and 3 reuse the row 1 rules; they were not chosen separately. The row 4 rules were set before the 2022 survey was laid on any map. The row 5 rules were set before any map was read at a test plot; the lidar at the test plots had been read first, to compare its make-up with the development sheets.
+- Row 28: definition of the ground height and plot size not confirmed; narrow range of heights; not an even sample.
 - Row 27: version history of the series not checked; clearcuts only; the 0.25 threshold is ours.
 - Row 26: varies widely by district; the difference from Quebec is unexplained; one map year laid on cuts of many years.
 - Row 25: capture method of the outlines unknown; reported dates not checked; live record layer.
@@ -825,6 +856,7 @@ were under water a year earlier. It does mean that a flood flag on this map is n
 
 - `code/fire/` – mosaic builders (`mcd64.py`, `mcd64_fill.py`, `gabam.py`), `score_fire.py`, `summarise.py`, settings.
 - `code/flood/` – `score_flood.py`, `summarise_flood.py`, settings.
+- `code/height_ground/` – `prep_ground.py` (selection and split of the ground plots), `summarise_ground.py`, settings.
 - `code/annual_series/` – `sample_series.py` (tree share inside each outline in every yearly map), `summarise_series.py`, settings.
 - `code/regrowth_bc/` – `frame_bc_years.py` (sample per year of cutting, outlines), `summarise_halfyear.py`, settings.
 - `code/loss_month_bc/` – `fetch_openings.py` (attribute pages), `frame_bc.py` (selection, split, sample, outlines), settings.
@@ -866,6 +898,7 @@ The raw inputs are not included. They can be downloaded from the sources below.
 - Recorded Flood Outlines: Environment Agency, Open Government Licence v3.0.
 - ESA WorldCover 2020 v100 and 2021 v200 (CC BY 4.0), read from the ESA WorldCover bucket on AWS.
 - British Columbia RESULTS – Openings (`WHSE_FOREST_VEGETATION.RSLT_OPENING_SVW`), Open Government Licence – British Columbia, read from the province's WFS on 2026-12-29 (rows 25, 26 and 27).
+- British Columbia Forest Inventory Ground Plots – Public Access (`WHSE_FOREST_VEGETATION.ISMC_FOREST_INVENTORY_SITES_SV`), Open Government Licence – British Columbia, read from the province's WFS on 2026-12-29 (row 28).
 - Impact Observatory / Esri 10 m annual land use land cover (CC BY 4.0), read from AWS open data.
 - Meta / WRI global canopy height maps (Tolan et al. 2024), read from the Data for Good bucket on AWS.
 - GLAD global land cover and land use 2020 v2 (Potapov et al. 2022), University of Maryland.
@@ -921,6 +954,7 @@ The raw inputs are not included. They can be downloaded from the sources below.
 | 25 | `5f4ca69`, 2026-12-29 16:48 | `e214b39`, 2026-12-29 16:49 |
 | 26 | `88f9594`, 2026-12-29 21:22 | `1592cc5`, 2026-12-29 21:29 |
 | 27 | `8819648`, 2026-12-29 21:44 | `6e75b0d`, 2026-12-29 21:53 |
+| 28 | `ea125bc`, 2026-12-29 22:09 | `c0d238c`, 2026-12-29 22:17 |
 
   These hashes cannot be checked from outside. What can be checked is that the frozen file hashes in `freeze/` match the files in `code/`.
 
@@ -928,5 +962,5 @@ The raw inputs are not included. They can be downloaded from the sources below.
 
 - Code (`code/`): MIT, see `LICENSE`.
 - Text and result tables (this README, `results/`, `freeze/`): CC BY 4.0, see `LICENSE-CC-BY-4.0.md`.
-- The result tables contain identifiers and attributes from the British Columbia fire perimeter data, the British Columbia Freshwater Atlas, the British Columbia RESULTS openings and the Environment Agency Recorded Flood Outlines, used under their open government licences (see Data sources).
+- The result tables contain identifiers and attributes from the British Columbia fire perimeter data, the British Columbia Freshwater Atlas, the British Columbia RESULTS openings, the British Columbia forest inventory ground plots and the Environment Agency Recorded Flood Outlines, used under their open government licences (see Data sources).
 - `results/row10_croptype/test_sampled.csv`, `results/row14_crop_grass/test_sampled.csv` and `results/row18_crop_grass_100m/test_sampled.csv` are derived from EuroCrops (declared crop, area and a point per sampled parcel) and are shared under CC BY-SA 4.0, the licence of that dataset.

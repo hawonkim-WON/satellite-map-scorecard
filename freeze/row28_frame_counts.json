@@ -1,0 +1,14 @@
+{
+ "sites": 12238,
+ "with_height": 11069,
+ "gps_position": 3870,
+ "measured_in_years": 1222,
+ "dev": {
+  "plots": 279,
+  "blocks": 49
+ },
+ "test": {
+  "plots": 943,
+  "blocks": 146
+ }
+}

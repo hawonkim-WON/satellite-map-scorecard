@@ -1,0 +1,3 @@
+{"layer": "WHSE_FOREST_VEGETATION.ISMC_FOREST_INVENTORY_SITES_SV", "gps_codes": ["DGPS", "PPP", "VGPS", "RGPS"], "years": [2007, 2022],
+ "block_deg": 0.5, "dev_share": 0.25, "split_seed": 20270215,
+ "plot_m": 30, "max_year_gap": 2, "glclu_year": 2020, "min_valid_share": 0.9, "height_edges_m": [0, 10, 20, 30, 100], "resamples": 2000, "seed": 20270216}
