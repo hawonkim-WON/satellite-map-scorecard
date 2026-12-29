@@ -25,6 +25,7 @@
 - `row22_regrowth/` – `test_summary.json`, `test_sampled.csv` (one row per outline: the row 20 columns, then `cells`, the share of each WorldCover class `c10`…`c100`, and `top`, the most frequent class).
 - `row23_cover_after_cut/` – `test_summary.json`, `test_sampled.csv` (one row per outline: the row 20 columns, then `cells`, `how` (`inside` or `point`), and the mean, lowest and highest tree cover fraction of the cells).
 - `row24_map_difference/` – `test_summary.json`, `test_sampled_2020.csv` (the columns of row 22's `test_sampled.csv`, read in the 2020 map; the two files are row for row).
+- `row25_loss_month_bc/` – `test_summary.json`, `test_scored.csv` (one row per opening: opening id, district as `TERRITOIRE`, silvicultural system, area, start and end date, calendar `year`, `month` and `quarter` of the middle day, and `n00`…`n24` as in row 20).
 
 Column notes
 

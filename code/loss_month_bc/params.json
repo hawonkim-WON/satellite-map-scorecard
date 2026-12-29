@@ -1,0 +1,4 @@
+{"map": "Hansen Global Forest Change v1.12, loss year (30 m), 2001-2024",
+ "layer": "WHSE_FOREST_VEGETATION.RSLT_OPENING_SVW", "disturbance_code": "L", "silv_systems": ["CLEAR", "CCRES"], "min_ha": 1.0, "max_span_days": 62, "years": [2014, 2023],
+ "dev_share": 0.25, "split_seed": 20270201, "sample_seed": 20270202, "per_month": {"dev": 40, "test": 250},
+ "min_loss_share": 0.10, "resamples": 2000, "seed": 20270125}

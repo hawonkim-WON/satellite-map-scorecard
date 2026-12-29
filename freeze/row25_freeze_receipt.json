@@ -1,0 +1,7 @@
+{"frozen": "2026-12-29", "row": "Hansen GFC v1.12 loss year vs the calendar year and season of British Columbia clearcuts with short dated work (RESULTS openings); row 21 repeated in a second region",
+ "sha256": {"src/fetch_openings.py": "4fa6fff5db24d8c779a936135d96d662a2cf5ab816d78e46c0263b4204b0b6ef", "src/frame_bc.py": "c1840cb2e544b5924e46cec0e561002f69b06fbe5f4e56ec3fa96e175eef452c", "config/params.json": "b0574389f5db9ca03942ad463712791b344024ebe6964eafb076e0e6af291a0b",
+  "../row20_loss_year/src/score_year.py (used unchanged)": "5837df8a48e115e151cc131e0c77ead8b645f5bfb0b77f4d031baecbaf9888c7", "../row21_loss_month/src/summarise_month.py (used unchanged)": "51b864f776676709f087a3ed2f1689d1b6a563421f9a8629f40feec11cfa5c25",
+  "freeze/frame_counts.json": "4e140cfd6273bf16b800f437d39031e02b39399cfbd81f62e5e82c2e450155a5", "freeze/test_sample.csv": "0b107ab754db71799beedad1ca72d8a836e5a29fe81ddd4fa76711ddbbffaf0a",
+  "test_cuts.gpkg (outlines of the test sample, not in the repository)": "ccd89f2a3dad9e71dcf9d13d2c8d26692af342a9e21da6263b8264e48c0b7829"},
+ "state_at_freeze": "the map year has been looked at only for the 480 development openings (6 districts). The record was downloaded on 2026-12-29; it is a live layer and changes.",
+ "rules_set": "by the assistant, the same rules as row 21, after the result of row 21 was known and before the map was read on any test opening"}
