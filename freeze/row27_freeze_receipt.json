@@ -1,0 +1,6 @@
+{"frozen": "2026-12-29", "row": "Impact Observatory / Esri annual land cover 2017-2023: does the yearly series show a dated British Columbia clearcut in its year (row 26 sample, cut years 2018-2022)",
+ "sha256": {"src/sample_series.py": "a64f3bfe80decc5fcb16e5eb13daa2d989d2471e98f09599f5ee3a95d7896404", "src/summarise_series.py": "ddd725ef78c627c01b622cc86986ae31ea1ec8a877d0741000ea5257ceb9a249", "config/params.json": "6f1605b82db48e45d9370eafb9a69940720e2d69026bbd44e5b382463bc00ea0",
+  "../row26_regrowth_bc/freeze/test_sample.csv (the test openings; those with year 2018-2022 are used)": "61cb5aab1a8bb86774a9a28c37ca3378ce07357d9f6b79364987e3e4c889b990",
+  "test_cuts.gpkg (outlines, not in the repository; the hash equals the one in the row 26 receipt)": "754fb93cb78dfd92190a14df10084fcb9fd68abd9a2d011b3ac3aef84ae64488"},
+ "state_at_freeze": "this series has been read only on the 200 development openings (6 districts). The test openings were read with ESA WorldCover 2021 in row 26, and some with the loss year map in row 25.",
+ "rules_set": "by the assistant, after rows 21 to 26 were known and before this series was read on any test opening. The drop of 0.25 is the one of row 24 and was written before the development table was made."}

@@ -1,0 +1,2 @@
+{"maps": "Impact Observatory / Esri 10 m annual land use land cover, 2017-2023", "url": "https://io-10m-annual-lulc.s3.us-west-2.amazonaws.com/{z}_{y}.tif",
+ "map_years": [2017, 2023], "tree_class": 2, "not_valid": [0, 10], "cut_years": [2018, 2022], "drop": 0.25, "resamples": 2000, "seed": 20270210}

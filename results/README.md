@@ -27,6 +27,7 @@
 - `row24_map_difference/` – `test_summary.json`, `test_sampled_2020.csv` (the columns of row 22's `test_sampled.csv`, read in the 2020 map; the two files are row for row).
 - `row25_loss_month_bc/` – `test_summary.json`, `test_scored.csv` (one row per opening: opening id, district as `TERRITOIRE`, silvicultural system, area, start and end date, calendar `year`, `month` and `quarter` of the middle day, and `n00`…`n24` as in row 20).
 - `row26_regrowth_bc/` – `test_summary.json`, `test_halfyear.json`, `test_sampled.csv` (one row per opening: opening id, district as `TERRITOIRE`, silvicultural system as `ORIGINE`, area, start and end date, `year`, `month` of the middle day, then the WorldCover columns of row 22).
+- `row27_annual_series/` – `test_summary.json`, `test_sampled.csv` (one row per opening: the row 26 sample columns, then for each year 2017–2023 `v<year>`, the valid cells, and `t<year>`, the share of them in the tree class).
 
 Column notes
 

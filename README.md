@@ -1,7 +1,7 @@
 # Public satellite map scorecard
 
 Public satellite maps, each scored once against government records that were made without satellites.
-Twenty-six rows so far: two burned-area rows, one flood row, one land cover row, one tree height row, one forest loss row, one forest baseline row, two biomass rows, two crop rows, two surface water rows, one elevation row, one wetland row, one forest type row, one tree cover row, one row that repeats the cropland and grassland test with a 100 m map, one buildings row, three rows on the year a forest loss map gives, three rows on what land cover maps say about a clearcut as years pass, one row on subtracting two yearly land cover maps.
+Twenty-seven rows so far: two burned-area rows, one flood row, one land cover row, one tree height row, one forest loss row, one forest baseline row, two biomass rows, two crop rows, two surface water rows, one elevation row, one wetland row, one forest type row, one tree cover row, one row that repeats the cropland and grassland test with a 100 m map, one buildings row, three rows on the year a forest loss map gives, three rows on what land cover maps say about a clearcut as years pass, one row on subtracting two yearly land cover maps, one row on a yearly land cover series made with one method.
 The scoring rules were fixed and committed before the test data was scored.
 
 This is a research note. It is not a product claim, and the numbers describe these maps in the regions tested only.
@@ -38,6 +38,36 @@ so both numbers are shown. The low figure in row 1 reflects a gap in one distrib
 
 For reference, on the same 388 fires the Hansen Global Forest Change loss-year map marks 367 (94.6%).
 That map shows tree cover loss of any cause, including logging, so it is not a like-for-like burned-area map.
+
+## Row 27: a yearly land cover series made with one method
+
+Chosen after rows 21 to 26 were known. Row 24 subtracted two map versions made with different algorithms; this row follows the same places through a yearly series made with one method, with dated records.
+Impact Observatory / Esri 10 m annual land use land cover, 2017–2023, class "trees", read in every year inside the British Columbia openings of the row 26 sample whose year of cutting is 2018–2022 (1,500 test openings, 300 per year, 16 districts; all read in all seven years).
+**Drop**: the share of tree cells inside the outline is 0.25 or more below the year before (the threshold of row 24). **First drop**: the first drop from the year before the cut onwards.
+
+| | Openings | **First drop in the year of the cut** | 95% interval | Year after | Later | Never | Year before | Development (year of the cut) |
+|---|---|---|---|---|---|---|---|---|
+| All | 1,500 | **51.5%** | 46.1–57.2 | 36.1% | 0.5% | 9.1% | 2.9% | 59.5% |
+| Cut January–June | 776 | **80.4%** | 73.3–87.6 | 3.0% | | 11.9% | | 84.4% |
+| Cut July–December | 724 | **20.4%** | 16.0–25.5 | 71.7% | | 6.1% | | 20.5% |
+
+- Year of the cut or the year after: 87.6% (82.1–92.1). By year of cutting: 93%, 82%, 82%, 89%, 91% (2018–2022).
+- False alarms: 2.3% of openings (0.9–4.3; 900 openings with earlier years) show a drop more than a year before the cut; 1.2% per opening and year.
+
+The same places through time (year of the cut = 0):
+
+| Years from the cut | −4 | −3 | −2 | −1 | 0 | +1 | +2 | +3 | +4 | +5 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Openings | 600 | 900 | 1,200 | 1,500 | 1,500 | 1,500 | 1,200 | 900 | 600 | 300 |
+| Mean share of tree cells | 98% | 98% | 97% | 95% | 59% | 30% | 32% | 32% | 32% | 28% |
+| Openings more than half trees | 99% | 98% | 98% | 96% | 55% | 17% | 19% | 21% | 21% | 15% |
+
+- The series takes a clearcut out of the tree class in the year of the cut or the next one; cuts of the first half-year show in their year, cuts of the second half-year the year after: the same seasonal rule as the loss map (rows 21, 25).
+- Compared after the freeze, not a registered rule: on the same test openings cut in 2020, ESA WorldCover 2021 calls 62.7% tree cover (row 26) and this series' 2021 map has 16.3% more than half trees (cut in 2019: 64.3% and 23.3%; cut in 2018: 44.0% and 17.0%). Calling fresh clearcuts tree cover belongs to that map, not to land cover maps in general.
+- **We did not check the version history of the series.** If the producer remade several years together and used later years to correct earlier ones, the files measured here look better than what could be known in each year.
+- A clearcut is the easiest change to see; nothing here carries to thinning or small cuts (row 6). The 9.1% never shown were not examined (missed, a slow decline under the threshold, or errors in the record).
+- British Columbia only; row 24 used another region and record, so the two rows are not directly comparable. Reported dates not checked against felling dates; capture method of the outlines unknown. The 0.25 threshold is ours.
+- `sample_series.py` reads the outlines written by `code/regrowth_bc/frame_bc_years.py`.
 
 ## Row 26: years after a clearcut until the map says tree cover again, second region
 
@@ -754,6 +784,8 @@ were under water a year earlier. It does mean that a flood flag on this map is n
 
 30. The late exit of clearcuts from the tree class of a land cover map also appears in a second region, to a lesser degree: 57% of clearcuts 1 to 3 years old are still tree cover in British Columbia (row 26), 81% in Quebec (row 22). With dated records, cuts made more than a year before the map are still tree cover 63% of the time, so a fiscal-year label does not explain it.
 
+31. Calling fresh clearcuts tree cover is a property of one map, not of land cover maps in general: a yearly series made with one method takes 88% of clearcuts out of the tree class in the year of the cut or the next, with 2% false alarms before the cut (row 27), while on the same clearcuts ESA WorldCover 2021 still calls 63% of the previous year's cuts tree cover (row 26).
+
 ## Limits
 
 - Few regions: British Columbia for fire, English floodplains for flood, the European Union for land cover, forest and crops, southern and central Quebec for tree height, logging and biomass. Do not carry the numbers elsewhere.
@@ -763,6 +795,7 @@ were under water a year earlier. It does mean that a flood flag on this map is n
 - Row 3 is small: 59 outlines from 12 events, 31 of them from January 2024. Intervals are drawn by event.
 - Rows 2a and 2b are different products, so the two years are not pooled.
 - Rows 2 and 3 reuse the row 1 rules; they were not chosen separately. The row 4 rules were set before the 2022 survey was laid on any map. The row 5 rules were set before any map was read at a test plot; the lidar at the test plots had been read first, to compare its make-up with the development sheets.
+- Row 27: version history of the series not checked; clearcuts only; the 0.25 threshold is ours.
 - Row 26: varies widely by district; the difference from Quebec is unexplained; one map year laid on cuts of many years.
 - Row 25: capture method of the outlines unknown; reported dates not checked; live record layer.
 - Row 24: the two map versions use different algorithms; "between the maps" is approximate; the 0.25 threshold is ours.
@@ -792,6 +825,7 @@ were under water a year earlier. It does mean that a flood flag on this map is n
 
 - `code/fire/` – mosaic builders (`mcd64.py`, `mcd64_fill.py`, `gabam.py`), `score_fire.py`, `summarise.py`, settings.
 - `code/flood/` – `score_flood.py`, `summarise_flood.py`, settings.
+- `code/annual_series/` – `sample_series.py` (tree share inside each outline in every yearly map), `summarise_series.py`, settings.
 - `code/regrowth_bc/` – `frame_bc_years.py` (sample per year of cutting, outlines), `summarise_halfyear.py`, settings.
 - `code/loss_month_bc/` – `fetch_openings.py` (attribute pages), `frame_bc.py` (selection, split, sample, outlines), settings.
 - `code/map_difference/` – `sample_cuts_wc2020.py` (the reader of row 22 pointed at the 2020 map), `summarise_difference.py` (takes the 2020 table and the 2021 table of row 22), settings.
@@ -831,7 +865,7 @@ The raw inputs are not included. They can be downloaded from the sources below.
 - British Columbia historical fire perimeters: Province of British Columbia, Open Government Licence – British Columbia.
 - Recorded Flood Outlines: Environment Agency, Open Government Licence v3.0.
 - ESA WorldCover 2020 v100 and 2021 v200 (CC BY 4.0), read from the ESA WorldCover bucket on AWS.
-- British Columbia RESULTS – Openings (`WHSE_FOREST_VEGETATION.RSLT_OPENING_SVW`), Open Government Licence – British Columbia, read from the province's WFS on 2026-12-29 (rows 25 and 26).
+- British Columbia RESULTS – Openings (`WHSE_FOREST_VEGETATION.RSLT_OPENING_SVW`), Open Government Licence – British Columbia, read from the province's WFS on 2026-12-29 (rows 25, 26 and 27).
 - Impact Observatory / Esri 10 m annual land use land cover (CC BY 4.0), read from AWS open data.
 - Meta / WRI global canopy height maps (Tolan et al. 2024), read from the Data for Good bucket on AWS.
 - GLAD global land cover and land use 2020 v2 (Potapov et al. 2022), University of Maryland.
@@ -886,6 +920,7 @@ The raw inputs are not included. They can be downloaded from the sources below.
 | 24 | `6ad87ae`, 2026-12-27 18:32 | `4560060`, 2026-12-27 18:37 |
 | 25 | `5f4ca69`, 2026-12-29 16:48 | `e214b39`, 2026-12-29 16:49 |
 | 26 | `88f9594`, 2026-12-29 21:22 | `1592cc5`, 2026-12-29 21:29 |
+| 27 | `8819648`, 2026-12-29 21:44 | `6e75b0d`, 2026-12-29 21:53 |
 
   These hashes cannot be checked from outside. What can be checked is that the frozen file hashes in `freeze/` match the files in `code/`.
 
