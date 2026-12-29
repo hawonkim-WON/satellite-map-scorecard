@@ -1,0 +1,8 @@
+{"frozen": "2026-12-29", "row": "ESA WorldCover 2021 tree cover class on British Columbia clearcuts by years and half-years since the dated cut (RESULTS openings); row 22 repeated with dated records",
+ "sha256": {"src/frame_bc_years.py": "ce28895afc3681c2c27d13dd98ade11f7e37da0c2e47b1eb74a0971b4b69bc81", "src/summarise_halfyear.py": "e664ec37c8a090f5ed6cda0b677b3cab6c327d54030a1bf296b27f470aa94169", "config/params.json": "23c6dd807490a0abf56fd1abf7637351f5eba336290ec3f0700f4163b7391085",
+  "../row22_regrowth/src/sample_cuts_wc.py (used unchanged)": "d4bcd7059544910c71119f3d5694a7b6ed128d2a5d85eddf38c2bc1cd43bbe53", "../row22_regrowth/src/summarise_regrowth.py (used unchanged)": "ce7db6d6d9b5b47674bdce4b093b6fc03aa7101296db6dbc538df02f5a0010ef",
+  "../row25_loss_month_bc/src/fetch_openings.py (used unchanged, years 2002-2013 added)": "4fa6fff5db24d8c779a936135d96d662a2cf5ab816d78e46c0263b4204b0b6ef",
+  "freeze/frame_counts.json": "de0236a3718c91f504ed295f0c567f9a4726293c478079466e3a422a8e98cd65", "freeze/test_sample.csv": "61cb5aab1a8bb86774a9a28c37ca3378ce07357d9f6b79364987e3e4c889b990",
+  "test_cuts.gpkg (outlines of the test sample, not in the repository)": "754fb93cb78dfd92190a14df10084fcb9fd68abd9a2d011b3ac3aef84ae64488"},
+ "state_at_freeze": "this map has been read only on the 840 development openings (6 districts). Some test openings of this row were also in the row 25 test sample, where another map (loss year) was read.",
+ "rules_set": "by the assistant, the rules of row 22 plus a half-year table, after rows 22 to 25 were known and before this map was read on any test opening"}
