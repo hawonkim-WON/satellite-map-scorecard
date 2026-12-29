@@ -849,5 +849,5 @@ The raw inputs are not included. They can be downloaded from the sources below.
 
 - Code (`code/`): MIT, see `LICENSE`.
 - Text and result tables (this README, `results/`, `freeze/`): CC BY 4.0, see `LICENSE-CC-BY-4.0.md`.
-- The result tables contain identifiers and attributes from the British Columbia fire perimeter data, the British Columbia Freshwater Atlas and the Environment Agency Recorded Flood Outlines, used under their open government licences (see Data sources).
+- The result tables contain identifiers and attributes from the British Columbia fire perimeter data, the British Columbia Freshwater Atlas, the British Columbia RESULTS openings and the Environment Agency Recorded Flood Outlines, used under their open government licences (see Data sources).
 - `results/row10_croptype/test_sampled.csv`, `results/row14_crop_grass/test_sampled.csv` and `results/row18_crop_grass_100m/test_sampled.csv` are derived from EuroCrops (declared crop, area and a point per sampled parcel) and are shared under CC BY-SA 4.0, the licence of that dataset.
