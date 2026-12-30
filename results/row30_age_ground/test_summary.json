@@ -1,0 +1,187 @@
+{
+ "plots": 889,
+ "old_on_ground": {
+  "n": 841,
+  "blocks": 156,
+  "map_old": 0.7931,
+  "map_younger": 0.1784,
+  "map_no_age": 0.0285,
+  "centre_old": 0.761,
+  "centre_no_age": 0.0345,
+  "all_cells_aged": 0.9429,
+  "map_old_ci": [
+   0.739,
+   0.8429
+  ]
+ },
+ "by_ground_age": {
+  "45-80": {
+   "n": 220,
+   "blocks": 95,
+   "map_old": 0.7545,
+   "map_younger": 0.2273,
+   "map_no_age": 0.0182,
+   "centre_old": 0.7,
+   "centre_no_age": 0.0318,
+   "all_cells_aged": 0.9364,
+   "map_old_ci": [
+    0.6639,
+    0.834
+   ]
+  },
+  "80-120": {
+   "n": 372,
+   "blocks": 113,
+   "map_old": 0.8091,
+   "map_younger": 0.1586,
+   "map_no_age": 0.0323,
+   "centre_old": 0.7957,
+   "centre_no_age": 0.0349,
+   "all_cells_aged": 0.9409,
+   "map_old_ci": [
+    0.7506,
+    0.8612
+   ]
+  },
+  "120-200": {
+   "n": 227,
+   "blocks": 70,
+   "map_old": 0.8106,
+   "map_younger": 0.1586,
+   "map_no_age": 0.0308,
+   "centre_old": 0.7753,
+   "centre_no_age": 0.0352,
+   "all_cells_aged": 0.9515,
+   "map_old_ci": [
+    0.7176,
+    0.885
+   ]
+  },
+  "200-3000": {
+   "n": 22,
+   "blocks": 16,
+   "map_old": 0.7273,
+   "map_younger": 0.2273,
+   "map_no_age": 0.0455,
+   "centre_old": 0.6364,
+   "centre_no_age": 0.0455,
+   "all_cells_aged": 0.9545,
+   "map_old_ci": [
+    0.5,
+    0.9167
+   ]
+  }
+ },
+ "by_last_measured": {
+  "2015": {
+   "n": 20,
+   "blocks": 11,
+   "map_old": 0.75,
+   "map_younger": 0.15,
+   "map_no_age": 0.1,
+   "centre_old": 0.75,
+   "centre_no_age": 0.1,
+   "all_cells_aged": 0.85
+  },
+  "2016": {
+   "n": 56,
+   "blocks": 19,
+   "map_old": 0.75,
+   "map_younger": 0.2321,
+   "map_no_age": 0.0179,
+   "centre_old": 0.7143,
+   "centre_no_age": 0.0179,
+   "all_cells_aged": 0.9464
+  },
+  "2017": {
+   "n": 60,
+   "blocks": 20,
+   "map_old": 0.8833,
+   "map_younger": 0.1,
+   "map_no_age": 0.0167,
+   "centre_old": 0.8833,
+   "centre_no_age": 0.0167,
+   "all_cells_aged": 0.9833
+  },
+  "2018": {
+   "n": 66,
+   "blocks": 37,
+   "map_old": 0.6061,
+   "map_younger": 0.3788,
+   "map_no_age": 0.0152,
+   "centre_old": 0.5909,
+   "centre_no_age": 0.0152,
+   "all_cells_aged": 0.9697
+  },
+  "2019": {
+   "n": 36,
+   "blocks": 20,
+   "map_old": 0.7778,
+   "map_younger": 0.2222,
+   "map_no_age": 0.0,
+   "centre_old": 0.7778,
+   "centre_no_age": 0.0,
+   "all_cells_aged": 1.0
+  },
+  "2020": {
+   "n": 57,
+   "blocks": 8,
+   "map_old": 0.7895,
+   "map_younger": 0.193,
+   "map_no_age": 0.0175,
+   "centre_old": 0.7895,
+   "centre_no_age": 0.0175,
+   "all_cells_aged": 0.9474
+  },
+  "2021": {
+   "n": 129,
+   "blocks": 41,
+   "map_old": 0.7519,
+   "map_younger": 0.2326,
+   "map_no_age": 0.0155,
+   "centre_old": 0.7209,
+   "centre_no_age": 0.0233,
+   "all_cells_aged": 0.9612
+  },
+  "2022": {
+   "n": 166,
+   "blocks": 40,
+   "map_old": 0.8072,
+   "map_younger": 0.1205,
+   "map_no_age": 0.0723,
+   "centre_old": 0.7169,
+   "centre_no_age": 0.0904,
+   "all_cells_aged": 0.8855
+  },
+  "2023": {
+   "n": 69,
+   "blocks": 30,
+   "map_old": 0.8986,
+   "map_younger": 0.087,
+   "map_no_age": 0.0145,
+   "centre_old": 0.8986,
+   "centre_no_age": 0.029,
+   "all_cells_aged": 0.971
+  },
+  "2024": {
+   "n": 182,
+   "blocks": 36,
+   "map_old": 0.8297,
+   "map_younger": 0.1538,
+   "map_no_age": 0.0165,
+   "centre_old": 0.8022,
+   "centre_no_age": 0.0165,
+   "all_cells_aged": 0.9451
+  }
+ },
+ "younger_map_ages": {
+  "n": 150,
+  "median": 17.0,
+  "change_after_last_measurement": 21
+ },
+ "young_on_ground": {
+  "n": 48,
+  "map_old": 0.1875,
+  "within_5_years": 0.4375
+ }
+}

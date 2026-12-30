@@ -1,0 +1,6 @@
+{"frozen": "2026-12-30", "row": "The Global 30m Forest Age Map against tree ages measured at British Columbia forest inventory ground plots",
+ "sha256": {"src/prep_age.py": "ac3fabaff73238c152453e809a04980d95420b042101fc8f0617fab8c079d64c", "src/sample_age_points.py": "18222276b863d40277155f9f5ff271ba4d4bb6e189179efbd79fa66d20347384", "src/summarise_age_ground.py": "0baaf79377e08bf91a5ad2f4ef5aa5bb8c1334c58ef4e864254dab777b626796",
+  "config/params.json": "ed8be1dabfa2ea9b61af090c4c88fa128329ba2489d0bebd3007689b1d70c613", "freeze/frame_counts.json": "92dbc98ae02a3762699722215ef7e7bc646e7d488b82a58701e7fac3aea81f73", "freeze/test_plots.csv": "4219c34d858be7ca036ab7cf2ec622c5054868399a233a3a01413f640e4d8c52",
+  "site pages s_0.csv, s_1.csv (downloaded 2026-12-29, not in the repository)": ["d0925fc2960108100fe6811c1ef2ce6fba8fa722f073999742607c0d8b237035", "acd211ee00dd96308a3aa718fdf2ae2676115aca7ff77d5f9703748558b64432"]},
+ "state_at_freeze": "the age map has been read only at the 283 development plots (53 blocks). Many of these plots were read with tree height maps in row 28; the age map was read in row 29 only inside clearcut outlines.",
+ "rules_set": "by the assistant before the development result was seen (the thresholds 45 and 39 and the 3 x 3 window were not changed after it), and before the map was read at any test plot"}

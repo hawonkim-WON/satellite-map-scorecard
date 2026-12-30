@@ -1,0 +1,16 @@
+{
+ "sites": 12238,
+ "with_age": 10226,
+ "gps_position": 3637,
+ "measured_in_years": 1172,
+ "dev": {
+  "plots": 283,
+  "blocks": 53,
+  "ground_old": 270
+ },
+ "test": {
+  "plots": 889,
+  "blocks": 159,
+  "ground_old": 841
+ }
+}

@@ -30,6 +30,7 @@
 - `row27_annual_series/` – `test_summary.json`, `test_sampled.csv` (one row per opening: the row 26 sample columns, then for each year 2017–2023 `v<year>`, the valid cells, and `t<year>`, the share of them in the tree class).
 - `row28_height_ground/` – `test_summary.json`, `test_sampled.csv` (one row per ground plot: site id, position, year of the last measurement, `height_m` measured on the ground, site attributes, block, then the map columns of row 5 without the lidar ones).
 - `row29_forest_age/` – `test_summary.json` (also by year), `test_sampled.csv` (one row per opening: `cells`, `nf` and `pf` = cells with a natural-forest / planted-forest age, `h1`..`h40` = cells per age).
+- `row30_age_ground/` – `test_summary.json`, `test_sampled.csv` (one row per ground plot: `age_m` measured age, `age_2024`, then `centre` = map age of the centre cell, `aged` = cells of the 3 × 3 window with an age, `mode` = their most frequent age, `nf` = cells from the natural-forest file).
 
 Column notes
 

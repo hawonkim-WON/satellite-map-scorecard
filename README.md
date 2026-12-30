@@ -1,7 +1,7 @@
 # Public satellite map scorecard
 
 Public satellite maps, each scored once against government records that were made without satellites.
-Twenty-nine rows so far: two burned-area rows, one flood row, one land cover row, two tree height rows, one forest loss row, one forest baseline row, two biomass rows, two crop rows, two surface water rows, one elevation row, one wetland row, one forest type row, one tree cover row, one row that repeats the cropland and grassland test with a 100 m map, one buildings row, three rows on the year a forest loss map gives, three rows on what land cover maps say about a clearcut as years pass, one row on subtracting two yearly land cover maps, one row on a yearly land cover series made with one method, and one forest age row.
+Thirty rows so far: two burned-area rows, one flood row, one land cover row, two tree height rows, one forest loss row, one forest baseline row, two biomass rows, two crop rows, two surface water rows, one elevation row, one wetland row, one forest type row, one tree cover row, one row that repeats the cropland and grassland test with a 100 m map, one buildings row, three rows on the year a forest loss map gives, three rows on what land cover maps say about a clearcut as years pass, one row on subtracting two yearly land cover maps, one row on a yearly land cover series made with one method, and two forest age rows.
 The scoring rules were fixed and committed before the test data was scored.
 
 This is a research note. It is not a product claim, and the numbers describe these maps in the regions tested only.
@@ -38,6 +38,28 @@ so both numbers are shown. The low figure in row 1 reflects a gap in one distrib
 
 For reference, on the same 388 fires the Hansen Global Forest Change loss-year map marks 367 (94.6%).
 That map shows tree cover loss of any cause, including logging, so it is not a like-for-like burned-area map.
+
+## Row 30: a forest age map against tree ages measured on the ground
+
+The other side of row 29: the same map (same tiles) at places without a clearcut record.
+Record: the ground plots of row 28 (British Columbia Forest Inventory Ground Plots – Public Access), **age of the leading species**. Kept: age present, position taken with a GPS unit, last measured 2015–2024 (1,172 sites). Age in 2024 = recorded age + (2024 − year of the last measurement). Same 0.5° blocks and seed as row 28: 283 development plots, 889 test plots (159 blocks).
+Map age of a plot = the most frequent age among the cells with an age in a 3 × 3 window (about 90 m). The map's series starts in 1985, so a stand that stood before then should have the map's top ages.
+**Headline: among plots 45 years or older on the ground, the share the map gives 39 years or more.** The thresholds and the window were set before the development result was seen.
+
+| Age on the ground in 2024 | Plots (blocks) | **Map age 39 or more** | 95% interval | Map says younger | No age | Centre cell only | Development |
+|---|---|---|---|---|---|---|---|
+| **45 years or more, all** | 841 (156) | **79.3%** | 73.9–84.3 | 17.8% | 2.9% | 76.1% | 77.0% |
+| 45–80 | 220 | 75.5% | 66.4–83.4 | 22.7% | 1.8% | 70.0% | 78.7% |
+| 80–120 | 372 | 80.9% | 75.1–86.1 | 15.9% | 3.2% | 79.6% | 73.0% |
+| 120–200 | 227 | 81.1% | 71.8–88.5 | 15.9% | 3.1% | 77.5% | 80.2% |
+| 200 and more | 22 | 72.7% | 50.0–91.7 | 22.7% | 4.5% | 63.6% | 83.3% |
+
+- The 150 plots the map calls younger have a median map age of 17 years. For 21 of them the map's change falls after the last measurement (the stand may really have been cut or burned since); counting all 21 for the map leaves 15.3%.
+- **"Younger" is not always the map's error.** Trees can be old while the stand had a partial cut, insects or a light fire, which a Landsat series sees as a change. Tree age at a plot and years since the last disturbance are different things. Used for carbon, the age map would give such stands the uptake of a young forest.
+- **We did not read how "age of the leading species" is measured.** The threshold of 45 years leaves 6 years of margin to 1985.
+- Reading "39 or more" as "forest since before 1985" comes from the development result of row 29, not from the map's description.
+- Plots under 45 years on the ground (48): the map says 39 or more for 18.8%; within 5 years of the ground age for 43.8%. Too few to score the young ages.
+- The plots are mostly permanent sample plots, not an even sample of the forest. Many were read with height maps in row 28.
 
 ## Row 29: a forest age map against the recorded year of clearcuts
 
@@ -850,6 +872,8 @@ were under water a year earlier. It does mean that a flood flag on this map is n
 
 33. A forest age map dates fresh clearcuts right (92%) but older ones only half of the time: one in five is not seen at all, and 4 to 17 years after a cut more than half of the cells drop out of the map (row 29).
 
+34. A forest age map errs in both directions: it calls 19% of recorded clearcuts old forest (row 29) and 18% of stands that stood before 1985 a forest that began after (row 30).
+
 ## Limits
 
 - Few regions: British Columbia for fire, English floodplains for flood, the European Union for land cover, forest and crops, southern and central Quebec for tree height, logging and biomass. Do not carry the numbers elsewhere.
@@ -859,6 +883,7 @@ were under water a year earlier. It does mean that a flood flag on this map is n
 - Row 3 is small: 59 outlines from 12 events, 31 of them from January 2024. Intervals are drawn by event.
 - Rows 2a and 2b are different products, so the two years are not pooled.
 - Rows 2 and 3 reuse the row 1 rules; they were not chosen separately. The row 4 rules were set before the 2022 survey was laid on any map. The row 5 rules were set before any map was read at a test plot; the lidar at the test plots had been read first, to compare its make-up with the development sheets.
+- Row 30: how the ground age is measured not confirmed; tree age is not years since disturbance; almost no young plots.
 - Row 29: the matching sums were chosen from the development result; only recorded clearcuts; one reader fix after the freeze.
 - Row 28: definition of the ground height and plot size not confirmed; narrow range of heights; not an even sample.
 - Row 27: version history of the series not checked; clearcuts only; the 0.25 threshold is ours.
@@ -891,6 +916,7 @@ were under water a year earlier. It does mean that a flood flag on this map is n
 
 - `code/fire/` – mosaic builders (`mcd64.py`, `mcd64_fill.py`, `gabam.py`), `score_fire.py`, `summarise.py`, settings.
 - `code/flood/` – `score_flood.py`, `summarise_flood.py`, settings.
+- `code/age_ground/` – `prep_age.py`, `sample_age_points.py`, `summarise_age_ground.py`, settings.
 - `code/forest_age/` – `sample_age.py`, `summarise_age.py`, settings, `tools/` (taking tiles out of the archives).
 - `code/height_ground/` – `prep_ground.py` (selection and split of the ground plots), `summarise_ground.py`, settings.
 - `code/annual_series/` – `sample_series.py` (tree share inside each outline in every yearly map), `summarise_series.py`, settings.
@@ -934,8 +960,8 @@ The raw inputs are not included. They can be downloaded from the sources below.
 - Recorded Flood Outlines: Environment Agency, Open Government Licence v3.0.
 - ESA WorldCover 2020 v100 and 2021 v200 (CC BY 4.0), read from the ESA WorldCover bucket on AWS.
 - British Columbia RESULTS – Openings (`WHSE_FOREST_VEGETATION.RSLT_OPENING_SVW`), Open Government Licence – British Columbia, read from the province's WFS on 2026-12-29 (rows 25, 26, 27 and 29).
-- The Global 30m Forest Age Map (Natural vs. Planted Forest), Wang et al., Zenodo record 17636330, CC BY 4.0 (row 29; map tiles are not in this repository).
-- British Columbia Forest Inventory Ground Plots – Public Access (`WHSE_FOREST_VEGETATION.ISMC_FOREST_INVENTORY_SITES_SV`), Open Government Licence – British Columbia, read from the province's WFS on 2026-12-29 (row 28).
+- The Global 30m Forest Age Map (Natural vs. Planted Forest), Wang et al., Zenodo record 17636330, CC BY 4.0 (rows 29 and 30; map tiles are not in this repository).
+- British Columbia Forest Inventory Ground Plots – Public Access (`WHSE_FOREST_VEGETATION.ISMC_FOREST_INVENTORY_SITES_SV`), Open Government Licence – British Columbia, read from the province's WFS on 2026-12-29 (rows 28 and 30).
 - Impact Observatory / Esri 10 m annual land use land cover (CC BY 4.0), read from AWS open data.
 - Meta / WRI global canopy height maps (Tolan et al. 2024), read from the Data for Good bucket on AWS.
 - GLAD global land cover and land use 2020 v2 (Potapov et al. 2022), University of Maryland.
@@ -993,6 +1019,7 @@ The raw inputs are not included. They can be downloaded from the sources below.
 | 27 | `8819648`, 2026-12-29 21:44 | `6e75b0d`, 2026-12-29 21:53 |
 | 28 | `ea125bc`, 2026-12-29 22:09 | `c0d238c`, 2026-12-29 22:17 |
 | 29 | `92c8e40`, 2026-12-29 23:18 (reader fix `ae07776`, 23:18) | `7585a93`, 2026-12-29 23:20 |
+| 30 | `fac795f`, 2026-12-30 03:10 | `9f6b8f3`, 2026-12-30 03:12 |
 
   These hashes cannot be checked from outside. What can be checked is that the frozen file hashes in `freeze/` match the files in `code/`.
 
