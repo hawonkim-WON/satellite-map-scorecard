@@ -1,0 +1,7 @@
+{"frozen": "2026-12-29", "row": "The Global 30m Forest Age Map against the recorded year of clearcut openings in British Columbia",
+ "sha256": {"src/sample_age.py": "84a8b2fbaf376d2ffe6a283e196241425555e5c9131cfca1ad844986108f0c46", "src/summarise_age.py": "5219a673bb0b2cb4624e10f119403045841f37cce539f191e3a5b59982d6a779", "config/params.json": "f7b0ec6a16e4dfd14f576cd3e5de6466d3ea80eb38a24adfbb7da22f8c3e094e",
+  "../row26_regrowth_bc/freeze/test_sample.csv (the test openings, unchanged)": "61cb5aab1a8bb86774a9a28c37ca3378ce07357d9f6b79364987e3e4c889b990",
+  "test_cuts.gpkg (outlines of the test openings, made in row 26, not in the repository)": "754fb93cb78dfd92190a14df10084fcb9fd68abd9a2d011b3ac3aef84ae64488"},
+ "map_tiles": {"natural (CA127*, 43 tiles over British Columbia)": "extracted from NF_NorthAmerica.7z, 6,623,972,229 bytes", "planted (CA254*, 43 tiles)": "extracted from PF_NorthAmerica.7z"},
+ "state_at_freeze": "the map has been read only inside the 840 development outlines of row 26. The test outlines were scored in rows 26 and 27 with other maps.",
+ "rules_set": "by the assistant after seeing the development result (the sums 2024 and 2025 were chosen from it), before the map was read inside any test outline"}

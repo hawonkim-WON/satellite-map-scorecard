@@ -29,6 +29,7 @@
 - `row26_regrowth_bc/` – `test_summary.json`, `test_halfyear.json`, `test_sampled.csv` (one row per opening: opening id, district as `TERRITOIRE`, silvicultural system as `ORIGINE`, area, start and end date, `year`, `month` of the middle day, then the WorldCover columns of row 22).
 - `row27_annual_series/` – `test_summary.json`, `test_sampled.csv` (one row per opening: the row 26 sample columns, then for each year 2017–2023 `v<year>`, the valid cells, and `t<year>`, the share of them in the tree class).
 - `row28_height_ground/` – `test_summary.json`, `test_sampled.csv` (one row per ground plot: site id, position, year of the last measurement, `height_m` measured on the ground, site attributes, block, then the map columns of row 5 without the lidar ones).
+- `row29_forest_age/` – `test_summary.json` (also by year), `test_sampled.csv` (one row per opening: `cells`, `nf` and `pf` = cells with a natural-forest / planted-forest age, `h1`..`h40` = cells per age).
 
 Column notes
 

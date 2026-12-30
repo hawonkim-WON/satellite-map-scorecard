@@ -1,0 +1,4 @@
+{"map": "The Global 30m Forest Age Map (Natural vs. Planted Forest), Zenodo 17636330, files NF_NorthAmerica.7z and PF_NorthAmerica.7z (tiles CA127*, CA254*)",
+ "exact_sums": [2024, 2025], "near_sums": [2023, 2026], "old_age": 39,
+ "groups": {"2021-2022": [2021, 2022], "2017-2020": [2017, 2020], "2012-2016": [2012, 2016], "2007-2011": [2007, 2011], "2002-2006": [2002, 2006]},
+ "resamples": 2000, "seed": 20270220}
