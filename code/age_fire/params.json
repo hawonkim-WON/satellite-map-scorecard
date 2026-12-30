@@ -1,0 +1,5 @@
+{"layer": "WHSE_LAND_AND_NATURAL_RESOURCE.PROT_HISTORICAL_FIRE_POLYS_SP", "years": [1990, 2022], "min_ha": 50, "drop_sources": ["Buffered_Point"],
+ "block_deg": 1.0, "dev_share": 0.25, "split_seed": 20270301, "points_per_fire": 30, "point_seed": 20270302,
+ "exact_sums": [2024, 2025], "near_sums": [2023, 2026], "old_age": 39,
+ "groups": {"2018-2022": [2018, 2022], "2010-2017": [2010, 2017], "2000-2009": [2000, 2009], "1990-1999": [1990, 1999]},
+ "resamples": 2000, "seed": 20270303}

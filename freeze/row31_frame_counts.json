@@ -1,0 +1,16 @@
+{
+ "fires_in_file": 2375,
+ "years_and_size": 2011,
+ "source_kept": 1887,
+ "outlines": 1887,
+ "dev": {
+  "fires": 422,
+  "blocks": 35,
+  "points": 12660
+ },
+ "test": {
+  "fires": 1465,
+  "blocks": 104,
+  "points": 43950
+ }
+}

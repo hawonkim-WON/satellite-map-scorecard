@@ -1,0 +1,625 @@
+{
+ "points": 43950,
+ "all": {
+  "fires": 1465,
+  "blocks": 104,
+  "exact": 0.1982,
+  "near": 0.2702,
+  "old": 0.147,
+  "before": 0.1706,
+  "after": 0.0303,
+  "none": 0.3819,
+  "fires_mostly_exact": 0.101,
+  "exact_ci": [
+   0.1815,
+   0.216
+  ]
+ },
+ "by_group": {
+  "2018-2022": {
+   "fires": 427,
+   "blocks": 82,
+   "exact": 0.36,
+   "near": 0.4645,
+   "old": 0.155,
+   "before": 0.0931,
+   "after": 0.0386,
+   "none": 0.2489,
+   "fires_mostly_exact": 0.3091,
+   "exact_ci": [
+    0.3267,
+    0.3938
+   ]
+  },
+  "2010-2017": {
+   "fires": 385,
+   "blocks": 86,
+   "exact": 0.1484,
+   "near": 0.2179,
+   "old": 0.1353,
+   "before": 0.1674,
+   "after": 0.0377,
+   "none": 0.4417,
+   "fires_mostly_exact": 0.0182,
+   "exact_ci": [
+    0.1303,
+    0.1703
+   ]
+  },
+  "2000-2009": {
+   "fires": 449,
+   "blocks": 83,
+   "exact": 0.1373,
+   "near": 0.1919,
+   "old": 0.1083,
+   "before": 0.1901,
+   "after": 0.0217,
+   "none": 0.488,
+   "fires_mostly_exact": 0.0178,
+   "exact_ci": [
+    0.119,
+    0.1578
+   ]
+  },
+  "1990-1999": {
+   "fires": 204,
+   "blocks": 62,
+   "exact": 0.0874,
+   "near": 0.1345,
+   "old": 0.2374,
+   "before": 0.2961,
+   "after": 0.018,
+   "none": 0.3141,
+   "fires_mostly_exact": 0.0049,
+   "exact_ci": [
+    0.0736,
+    0.1051
+   ]
+  }
+ },
+ "by_source": {
+  "2015 ROLLOVER": {
+   "fires": 82,
+   "blocks": 40,
+   "exact": 0.2098,
+   "near": 0.2772,
+   "old": 0.1561,
+   "before": 0.1541,
+   "after": 0.0276,
+   "none": 0.385,
+   "fires_mostly_exact": 0.0366
+  },
+  "2016 ROLLOVER": {
+   "fires": 42,
+   "blocks": 19,
+   "exact": 0.0929,
+   "near": 0.131,
+   "old": 0.173,
+   "before": 0.1198,
+   "after": 0.0659,
+   "none": 0.5103,
+   "fires_mostly_exact": 0.0238
+  },
+  "2017 ROLLOVER": {
+   "fires": 61,
+   "blocks": 32,
+   "exact": 0.1727,
+   "near": 0.2727,
+   "old": 0.1344,
+   "before": 0.171,
+   "after": 0.0317,
+   "none": 0.3902,
+   "fires_mostly_exact": 0.0328
+  },
+  "2018 ROLLOVER": {
+   "fires": 203,
+   "blocks": 71,
+   "exact": 0.2386,
+   "near": 0.3626,
+   "old": 0.1391,
+   "before": 0.1788,
+   "after": 0.0356,
+   "none": 0.2839,
+   "fires_mostly_exact": 0.064
+  },
+  "2019 ROLLOVER": {
+   "fires": 20,
+   "blocks": 16,
+   "exact": 0.1517,
+   "near": 0.2,
+   "old": 0.1817,
+   "before": 0.0583,
+   "after": 0.06,
+   "none": 0.5,
+   "fires_mostly_exact": 0.05
+  },
+  "2021 ROLLOVER": {
+   "fires": 124,
+   "blocks": 41,
+   "exact": 0.4906,
+   "near": 0.6191,
+   "old": 0.1487,
+   "before": 0.0148,
+   "after": 0.0478,
+   "none": 0.1696,
+   "fires_mostly_exact": 0.5242
+  },
+  "2022 ROLLOVER": {
+   "fires": 69,
+   "blocks": 33,
+   "exact": 0.5391,
+   "near": 0.5667,
+   "old": 0.2179,
+   "before": 0.0,
+   "after": 0.028,
+   "none": 0.1874,
+   "fires_mostly_exact": 0.6957
+  },
+  "LANDSAT5": {
+   "fires": 228,
+   "blocks": 66,
+   "exact": 0.1421,
+   "near": 0.1892,
+   "old": 0.0728,
+   "before": 0.1908,
+   "after": 0.0102,
+   "none": 0.537,
+   "fires_mostly_exact": 0.0263
+  },
+  "LFDB": {
+   "fires": 98,
+   "blocks": 45,
+   "exact": 0.0857,
+   "near": 0.1398,
+   "old": 0.2762,
+   "before": 0.265,
+   "after": 0.0167,
+   "none": 0.3024,
+   "fires_mostly_exact": 0.0102
+  },
+  "OZI Explorer": {
+   "fires": 25,
+   "blocks": 12,
+   "exact": 0.1667,
+   "near": 0.244,
+   "old": 0.1187,
+   "before": 0.2507,
+   "after": 0.0293,
+   "none": 0.3573,
+   "fires_mostly_exact": 0.04
+  },
+  "OZIX": {
+   "fires": 347,
+   "blocks": 84,
+   "exact": 0.1278,
+   "near": 0.192,
+   "old": 0.1359,
+   "before": 0.173,
+   "after": 0.0368,
+   "none": 0.4622,
+   "fires_mostly_exact": 0.0029
+  },
+  "fire centre": {
+   "fires": 59,
+   "blocks": 28,
+   "exact": 0.0582,
+   "near": 0.0825,
+   "old": 0.2582,
+   "before": 0.2102,
+   "after": 0.0249,
+   "none": 0.4243,
+   "fires_mostly_exact": 0.0
+  },
+  "inventory": {
+   "fires": 50,
+   "blocks": 26,
+   "exact": 0.0907,
+   "near": 0.1373,
+   "old": 0.144,
+   "before": 0.4473,
+   "after": 0.012,
+   "none": 0.2593,
+   "fires_mostly_exact": 0.0
+  }
+ },
+ "by_size": {
+  "50-200 ha": {
+   "fires": 601,
+   "blocks": 92,
+   "exact": 0.1522,
+   "near": 0.2116,
+   "old": 0.1648,
+   "before": 0.1597,
+   "after": 0.0313,
+   "none": 0.4326,
+   "fires_mostly_exact": 0.0632
+  },
+  "200-1000 ha": {
+   "fires": 455,
+   "blocks": 86,
+   "exact": 0.2045,
+   "near": 0.2741,
+   "old": 0.1434,
+   "before": 0.1788,
+   "after": 0.028,
+   "none": 0.3757,
+   "fires_mostly_exact": 0.1187
+  },
+  "1000+ ha": {
+   "fires": 409,
+   "blocks": 84,
+   "exact": 0.2588,
+   "near": 0.3518,
+   "old": 0.1249,
+   "before": 0.1775,
+   "after": 0.0314,
+   "none": 0.3144,
+   "fires_mostly_exact": 0.1369
+  }
+ },
+ "by_year": {
+  "1990": {
+   "fires": 38,
+   "blocks": 22,
+   "exact": 0.0772,
+   "near": 0.1526,
+   "old": 0.25,
+   "before": 0.3325,
+   "after": 0.0079,
+   "none": 0.257,
+   "fires_mostly_exact": 0.0
+  },
+  "1991": {
+   "fires": 18,
+   "blocks": 10,
+   "exact": 0.1,
+   "near": 0.1407,
+   "old": 0.3019,
+   "before": 0.2741,
+   "after": 0.0185,
+   "none": 0.2648,
+   "fires_mostly_exact": 0.0
+  },
+  "1992": {
+   "fires": 27,
+   "blocks": 15,
+   "exact": 0.0963,
+   "near": 0.1383,
+   "old": 0.2025,
+   "before": 0.5086,
+   "after": 0.0259,
+   "none": 0.1247,
+   "fires_mostly_exact": 0.0
+  },
+  "1993": {
+   "fires": 5,
+   "blocks": 4,
+   "exact": 0.18,
+   "near": 0.2,
+   "old": 0.1333,
+   "before": 0.2133,
+   "after": 0.0,
+   "none": 0.4533,
+   "fires_mostly_exact": 0.2
+  },
+  "1994": {
+   "fires": 19,
+   "blocks": 11,
+   "exact": 0.0947,
+   "near": 0.1351,
+   "old": 0.0912,
+   "before": 0.3439,
+   "after": 0.0053,
+   "none": 0.4246,
+   "fires_mostly_exact": 0.0
+  },
+  "1995": {
+   "fires": 16,
+   "blocks": 11,
+   "exact": 0.0792,
+   "near": 0.1604,
+   "old": 0.3542,
+   "before": 0.225,
+   "after": 0.0125,
+   "none": 0.2479,
+   "fires_mostly_exact": 0.0
+  },
+  "1996": {
+   "fires": 7,
+   "blocks": 5,
+   "exact": 0.0619,
+   "near": 0.1095,
+   "old": 0.2,
+   "before": 0.1762,
+   "after": 0.0238,
+   "none": 0.4905,
+   "fires_mostly_exact": 0.0
+  },
+  "1997": {
+   "fires": 5,
+   "blocks": 3,
+   "exact": 0.0733,
+   "near": 0.08,
+   "old": 0.2067,
+   "before": 0.1733,
+   "after": 0.0067,
+   "none": 0.5333,
+   "fires_mostly_exact": 0.0
+  },
+  "1998": {
+   "fires": 50,
+   "blocks": 24,
+   "exact": 0.072,
+   "near": 0.1067,
+   "old": 0.2593,
+   "before": 0.214,
+   "after": 0.0247,
+   "none": 0.3953,
+   "fires_mostly_exact": 0.0
+  },
+  "1999": {
+   "fires": 19,
+   "blocks": 15,
+   "exact": 0.1123,
+   "near": 0.1439,
+   "old": 0.2404,
+   "before": 0.2684,
+   "after": 0.0316,
+   "none": 0.3158,
+   "fires_mostly_exact": 0.0
+  },
+  "2000": {
+   "fires": 10,
+   "blocks": 8,
+   "exact": 0.02,
+   "near": 0.04,
+   "old": 0.2167,
+   "before": 0.1767,
+   "after": 0.01,
+   "none": 0.5567,
+   "fires_mostly_exact": 0.0
+  },
+  "2001": {
+   "fires": 8,
+   "blocks": 7,
+   "exact": 0.0875,
+   "near": 0.1292,
+   "old": 0.0375,
+   "before": 0.15,
+   "after": 0.0042,
+   "none": 0.6792,
+   "fires_mostly_exact": 0.0
+  },
+  "2002": {
+   "fires": 9,
+   "blocks": 9,
+   "exact": 0.137,
+   "near": 0.1889,
+   "old": 0.0519,
+   "before": 0.2815,
+   "after": 0.0,
+   "none": 0.4778,
+   "fires_mostly_exact": 0.0
+  },
+  "2003": {
+   "fires": 80,
+   "blocks": 27,
+   "exact": 0.1,
+   "near": 0.1433,
+   "old": 0.0871,
+   "before": 0.1425,
+   "after": 0.0029,
+   "none": 0.6242,
+   "fires_mostly_exact": 0.0125
+  },
+  "2004": {
+   "fires": 61,
+   "blocks": 34,
+   "exact": 0.1716,
+   "near": 0.2158,
+   "old": 0.0678,
+   "before": 0.2377,
+   "after": 0.0104,
+   "none": 0.4683,
+   "fires_mostly_exact": 0.0492
+  },
+  "2005": {
+   "fires": 19,
+   "blocks": 11,
+   "exact": 0.207,
+   "near": 0.2632,
+   "old": 0.0947,
+   "before": 0.2772,
+   "after": 0.0211,
+   "none": 0.3439,
+   "fires_mostly_exact": 0.0526
+  },
+  "2006": {
+   "fires": 79,
+   "blocks": 29,
+   "exact": 0.1717,
+   "near": 0.2401,
+   "old": 0.0806,
+   "before": 0.2236,
+   "after": 0.0224,
+   "none": 0.4333,
+   "fires_mostly_exact": 0.038
+  },
+  "2007": {
+   "fires": 30,
+   "blocks": 12,
+   "exact": 0.1178,
+   "near": 0.1633,
+   "old": 0.1289,
+   "before": 0.1811,
+   "after": 0.0256,
+   "none": 0.5011,
+   "fires_mostly_exact": 0.0
+  },
+  "2008": {
+   "fires": 25,
+   "blocks": 20,
+   "exact": 0.1333,
+   "near": 0.1493,
+   "old": 0.1573,
+   "before": 0.184,
+   "after": 0.0387,
+   "none": 0.4707,
+   "fires_mostly_exact": 0.0
+  },
+  "2009": {
+   "fires": 128,
+   "blocks": 52,
+   "exact": 0.1305,
+   "near": 0.2016,
+   "old": 0.1456,
+   "before": 0.1638,
+   "after": 0.0378,
+   "none": 0.4513,
+   "fires_mostly_exact": 0.0
+  },
+  "2010": {
+   "fires": 64,
+   "blocks": 29,
+   "exact": 0.1516,
+   "near": 0.2167,
+   "old": 0.1198,
+   "before": 0.2203,
+   "after": 0.0391,
+   "none": 0.4042,
+   "fires_mostly_exact": 0.0156
+  },
+  "2011": {
+   "fires": 6,
+   "blocks": 4,
+   "exact": 0.0389,
+   "near": 0.0611,
+   "old": 0.1611,
+   "before": 0.2,
+   "after": 0.0222,
+   "none": 0.5556,
+   "fires_mostly_exact": 0.0
+  },
+  "2012": {
+   "fires": 38,
+   "blocks": 25,
+   "exact": 0.1281,
+   "near": 0.2149,
+   "old": 0.1281,
+   "before": 0.1833,
+   "after": 0.0605,
+   "none": 0.4132,
+   "fires_mostly_exact": 0.0
+  },
+  "2013": {
+   "fires": 37,
+   "blocks": 26,
+   "exact": 0.0865,
+   "near": 0.1414,
+   "old": 0.0973,
+   "before": 0.1468,
+   "after": 0.0387,
+   "none": 0.5757,
+   "fires_mostly_exact": 0.0
+  },
+  "2014": {
+   "fires": 55,
+   "blocks": 31,
+   "exact": 0.1364,
+   "near": 0.2073,
+   "old": 0.1224,
+   "before": 0.157,
+   "after": 0.0212,
+   "none": 0.4921,
+   "fires_mostly_exact": 0.0
+  },
+  "2015": {
+   "fires": 82,
+   "blocks": 40,
+   "exact": 0.2098,
+   "near": 0.2772,
+   "old": 0.1561,
+   "before": 0.1541,
+   "after": 0.0276,
+   "none": 0.385,
+   "fires_mostly_exact": 0.0366
+  },
+  "2016": {
+   "fires": 42,
+   "blocks": 19,
+   "exact": 0.0929,
+   "near": 0.131,
+   "old": 0.173,
+   "before": 0.1198,
+   "after": 0.0659,
+   "none": 0.5103,
+   "fires_mostly_exact": 0.0238
+  },
+  "2017": {
+   "fires": 61,
+   "blocks": 32,
+   "exact": 0.1727,
+   "near": 0.2727,
+   "old": 0.1344,
+   "before": 0.171,
+   "after": 0.0317,
+   "none": 0.3902,
+   "fires_mostly_exact": 0.0328
+  },
+  "2018": {
+   "fires": 203,
+   "blocks": 71,
+   "exact": 0.2386,
+   "near": 0.3626,
+   "old": 0.1391,
+   "before": 0.1788,
+   "after": 0.0356,
+   "none": 0.2839,
+   "fires_mostly_exact": 0.064
+  },
+  "2019": {
+   "fires": 20,
+   "blocks": 16,
+   "exact": 0.1517,
+   "near": 0.2,
+   "old": 0.1817,
+   "before": 0.0583,
+   "after": 0.06,
+   "none": 0.5,
+   "fires_mostly_exact": 0.05
+  },
+  "2020": {
+   "fires": 9,
+   "blocks": 7,
+   "exact": 0.3889,
+   "near": 0.4593,
+   "old": 0.0667,
+   "before": 0.0519,
+   "after": 0.0185,
+   "none": 0.4037,
+   "fires_mostly_exact": 0.4444
+  },
+  "2021": {
+   "fires": 124,
+   "blocks": 41,
+   "exact": 0.4906,
+   "near": 0.6191,
+   "old": 0.1487,
+   "before": 0.0148,
+   "after": 0.0478,
+   "none": 0.1696,
+   "fires_mostly_exact": 0.5242
+  },
+  "2022": {
+   "fires": 71,
+   "blocks": 33,
+   "exact": 0.5338,
+   "near": 0.561,
+   "old": 0.215,
+   "before": 0.0,
+   "after": 0.0272,
+   "none": 0.1967,
+   "fires_mostly_exact": 0.6901
+  }
+ }
+}

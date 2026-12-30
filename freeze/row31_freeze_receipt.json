@@ -1,0 +1,6 @@
+{"frozen": "2026-12-30", "row": "The Global 30m Forest Age Map against the year of recorded fires in British Columbia",
+ "sha256": {"src/frame_fire.py": "957408a2f2bd610d5a505ef13a2386003de78dbd326b9936c5b0619201a53195", "src/sample_age_fire.py": "a2128110a3f7c96e6a1603efb973fa18bd807dd92a6c405e3dd3f889ddf1464f", "src/summarise_age_fire.py": "fcc393f5d3119dad7d8be82a47c79efa9a53286f778fb4ed2e75e3caf6bb77a4",
+  "config/params.json": "1ad90b865da06434ddbbecc500f8bdfadf7eaaa1a7649a8716f0369c6ca50491", "freeze/frame_counts.json": "b44606855b71c6a280e92ac4d63a2c31d3831edd6730baf0c0abbe1a1218745e", "freeze/test_points.csv": "5b9b7e70784de5f685102fa5749c0f3deb66d7fdc9ec13d65fdc337e0f0bbfc4",
+  "attr.csv (fire attributes from the WFS, 2026-12-30, not in the repository)": "56b7fc9d1335e73d525caa11f98fafdbfe23be0c2a3fb36185dcd25643d97e1a"},
+ "state_at_freeze": "the age map has been read only at the 12,660 points of the 422 development fires (35 blocks).",
+ "rules_set": "by the assistant before the development result was seen; the matching sums 2024 and 2025 are those of row 29. Nothing was changed after the development result."}

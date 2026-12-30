@@ -1,7 +1,7 @@
 # Public satellite map scorecard
 
 Public satellite maps, each scored once against government records that were made without satellites.
-Thirty rows so far: two burned-area rows, one flood row, one land cover row, two tree height rows, one forest loss row, one forest baseline row, two biomass rows, two crop rows, two surface water rows, one elevation row, one wetland row, one forest type row, one tree cover row, one row that repeats the cropland and grassland test with a 100 m map, one buildings row, three rows on the year a forest loss map gives, three rows on what land cover maps say about a clearcut as years pass, one row on subtracting two yearly land cover maps, one row on a yearly land cover series made with one method, and two forest age rows.
+Thirty-one rows so far: two burned-area rows, one flood row, one land cover row, two tree height rows, one forest loss row, one forest baseline row, two biomass rows, two crop rows, two surface water rows, one elevation row, one wetland row, one forest type row, one tree cover row, one row that repeats the cropland and grassland test with a 100 m map, one buildings row, three rows on the year a forest loss map gives, three rows on what land cover maps say about a clearcut as years pass, one row on subtracting two yearly land cover maps, one row on a yearly land cover series made with one method, and three forest age rows.
 The scoring rules were fixed and committed before the test data was scored.
 
 This is a research note. It is not a product claim, and the numbers describe these maps in the regions tested only.
@@ -38,6 +38,37 @@ so both numbers are shown. The low figure in row 1 reflects a gap in one distrib
 
 For reference, on the same 388 fires the Hansen Global Forest Change loss-year map marks 367 (94.6%).
 That map shows tree cover loss of any cause, including logging, so it is not a like-for-like burned-area map.
+
+## Row 31: a forest age map against the year of recorded fires
+
+The same map and tiles as rows 29 and 30, against the British Columbia historical fire perimeters (the record of row 1): fire year 1990–2022, 50 ha or more, without the circles drawn around a point (`Buffered_Point`); 1,887 fires. Blocks of 1° were split at random: 422 development fires, 1,465 test fires (104 blocks). Inside each perimeter 30 random points; the map age of a point is the age of its cell.
+A point matches when map age + fire year is 2024 or 2025 (the rule of row 29). Headline: the share of matching points, averaged over fires. Rules were set before the development result was seen.
+
+**These numbers are not an error rate of the map.** A fire perimeter is the outer outline of a fire: it contains unburned islands, lightly burned stands where the trees survived, and land that is not forest. At such points "39 or more" or "no age" is the right answer. The province's burn severity record is not openly licensed, so we could not separate them.
+
+| Fire year | Fires | **Age matches the fire** | 95% interval | Sum 2023–2026 | Map age 39 or more | Dated before the fire | After | No age | Development |
+|---|---|---|---|---|---|---|---|---|---|
+| **All** | 1,465 | **19.8%** | 18.2–21.6 | 27.0% | 14.7% | 17.1% | 3.0% | 38.2% | 20.8% |
+| 2018–2022 | 427 | 36.0% | 32.7–39.4 | 46.5% | 15.5% | 9.3% | 3.9% | 24.9% | 38.4% |
+| 2010–2017 | 385 | 14.8% | 13.0–17.0 | 21.8% | 13.5% | 16.7% | 3.8% | 44.2% | 14.5% |
+| 2000–2009 | 449 | 13.7% | 11.9–15.8 | 19.2% | 10.8% | 19.0% | 2.2% | 48.8% | 10.5% |
+| 1990–1999 | 204 | 8.7% | 7.4–10.5 | 13.5% | 23.7% | 29.6% | 1.8% | 31.4% | 11.9% |
+
+| Group | Fires | Matches | 39 or more | No age |
+|---|---|---|---|---|
+| Perimeters of 2022 | 69 | 53.9% | 21.8% | 18.7% |
+| Perimeters of 2021 | 124 | 49.1% | 14.9% | 17.0% |
+| Perimeters of 2018 | 203 | 23.9% | 13.9% | 28.4% |
+| Source `OZIX` | 347 | 12.8% | 13.6% | 46.2% |
+| Source `LANDSAT5` (outline drawn from satellite images) | 228 | 14.2% | 7.3% | 53.7% |
+| 50–200 ha | 601 | 15.2% | 16.5% | 43.3% |
+| 200–1,000 ha | 455 | 20.5% | 14.3% | 37.6% |
+| 1,000 ha and more | 409 | 25.9% | 12.5% | 31.4% |
+
+- Inside clearcut outlines the same rule gave 57% (row 29). Even for the fires of 2021 and 2022 it is about half here.
+- The most frequent answer is "no age" (38%): 7 to 24 years after a fire, 44–49% of the points are not forest in the map.
+- **Some outlines were drawn from satellite images** (source `LANDSAT5`, 228 fires): the fire year is independent of satellites, the outline is not. That group does no better than the others.
+- Places that burned twice, or were cut after the fire, were not separated. Every fire has the same weight; weighting by area would give other numbers.
 
 ## Row 30: a forest age map against tree ages measured on the ground
 
@@ -874,6 +905,8 @@ were under water a year earlier. It does mean that a flood flag on this map is n
 
 34. A forest age map errs in both directions: it calls 19% of recorded clearcuts old forest (row 29) and 18% of stands that stood before 1985 a forest that began after (row 30).
 
+35. The age of burned ground matches far less often than the age of cut ground: inside fire perimeters the map age points to the fire year at 20% of the points (57% inside clearcuts), with the condition that not everything inside a perimeter burned (row 31).
+
 ## Limits
 
 - Few regions: British Columbia for fire, English floodplains for flood, the European Union for land cover, forest and crops, southern and central Quebec for tree height, logging and biomass. Do not carry the numbers elsewhere.
@@ -883,6 +916,7 @@ were under water a year earlier. It does mean that a flood flag on this map is n
 - Row 3 is small: 59 outlines from 12 events, 31 of them from January 2024. Intervals are drawn by event.
 - Rows 2a and 2b are different products, so the two years are not pooled.
 - Rows 2 and 3 reuse the row 1 rules; they were not chosen separately. The row 4 rules were set before the 2022 survey was laid on any map. The row 5 rules were set before any map was read at a test plot; the lidar at the test plots had been read first, to compare its make-up with the development sheets.
+- Row 31: not an error rate (perimeters contain unburned and non-forest ground); some outlines drawn from satellite images.
 - Row 30: how the ground age is measured not confirmed; tree age is not years since disturbance; almost no young plots.
 - Row 29: the matching sums were chosen from the development result; only recorded clearcuts; one reader fix after the freeze.
 - Row 28: definition of the ground height and plot size not confirmed; narrow range of heights; not an even sample.
@@ -916,6 +950,7 @@ were under water a year earlier. It does mean that a flood flag on this map is n
 
 - `code/fire/` – mosaic builders (`mcd64.py`, `mcd64_fill.py`, `gabam.py`), `score_fire.py`, `summarise.py`, settings.
 - `code/flood/` – `score_flood.py`, `summarise_flood.py`, settings.
+- `code/age_fire/` – `frame_fire.py`, `sample_age_fire.py`, `summarise_age_fire.py`, settings.
 - `code/age_ground/` – `prep_age.py`, `sample_age_points.py`, `summarise_age_ground.py`, settings.
 - `code/forest_age/` – `sample_age.py`, `summarise_age.py`, settings, `tools/` (taking tiles out of the archives).
 - `code/height_ground/` – `prep_ground.py` (selection and split of the ground plots), `summarise_ground.py`, settings.
@@ -960,7 +995,7 @@ The raw inputs are not included. They can be downloaded from the sources below.
 - Recorded Flood Outlines: Environment Agency, Open Government Licence v3.0.
 - ESA WorldCover 2020 v100 and 2021 v200 (CC BY 4.0), read from the ESA WorldCover bucket on AWS.
 - British Columbia RESULTS – Openings (`WHSE_FOREST_VEGETATION.RSLT_OPENING_SVW`), Open Government Licence – British Columbia, read from the province's WFS on 2026-12-29 (rows 25, 26, 27 and 29).
-- The Global 30m Forest Age Map (Natural vs. Planted Forest), Wang et al., Zenodo record 17636330, CC BY 4.0 (rows 29 and 30; map tiles are not in this repository).
+- The Global 30m Forest Age Map (Natural vs. Planted Forest), Wang et al., Zenodo record 17636330, CC BY 4.0 (rows 29, 30 and 31; map tiles are not in this repository).
 - British Columbia Forest Inventory Ground Plots – Public Access (`WHSE_FOREST_VEGETATION.ISMC_FOREST_INVENTORY_SITES_SV`), Open Government Licence – British Columbia, read from the province's WFS on 2026-12-29 (rows 28 and 30).
 - Impact Observatory / Esri 10 m annual land use land cover (CC BY 4.0), read from AWS open data.
 - Meta / WRI global canopy height maps (Tolan et al. 2024), read from the Data for Good bucket on AWS.
@@ -1020,6 +1055,7 @@ The raw inputs are not included. They can be downloaded from the sources below.
 | 28 | `ea125bc`, 2026-12-29 22:09 | `c0d238c`, 2026-12-29 22:17 |
 | 29 | `92c8e40`, 2026-12-29 23:18 (reader fix `ae07776`, 23:18) | `7585a93`, 2026-12-29 23:20 |
 | 30 | `fac795f`, 2026-12-30 03:10 | `9f6b8f3`, 2026-12-30 03:12 |
+| 31 | `f1166fe`, 2026-12-30 09:09 | `e8b996a`, 2026-12-30 09:11 |
 
   These hashes cannot be checked from outside. What can be checked is that the frozen file hashes in `freeze/` match the files in `code/`.
 
