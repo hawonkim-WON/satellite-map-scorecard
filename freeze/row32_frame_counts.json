@@ -1,0 +1,18 @@
+{
+ "measurements": 53632,
+ "plots_measured_twice": 12187,
+ "overlap_with_map_period": 4360,
+ "with_position": 4360,
+ "dev": {
+  "plots": 975,
+  "blocks": 9,
+  "grew": 426,
+  "lost": 190
+ },
+ "test": {
+  "plots": 3385,
+  "blocks": 35,
+  "grew": 1128,
+  "lost": 848
+ }
+}

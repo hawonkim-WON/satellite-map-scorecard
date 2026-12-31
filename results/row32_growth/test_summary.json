@@ -1,0 +1,61 @@
+{
+ "plots": 3385,
+ "read_in_both_years": 3381,
+ "spearman": 0.183,
+ "spearman_ci": [
+  0.124,
+  0.259
+ ],
+ "spearman_3x3": 0.202,
+ "pearson": 0.238,
+ "map_rate_all": {
+  "mean": 1.67,
+  "rises": 0.6454
+ },
+ "ground_rate_all": {
+  "mean": -0.019,
+  "rises": 0.5306
+ },
+ "by_ground_class": {
+  "grew": {
+   "n": 1127,
+   "ground_rate": 0.622,
+   "ba1": 12.4,
+   "map_start": 158.9,
+   "map_rate": 2.2,
+   "map_rises": 0.7045,
+   "map3_rate": 2.15,
+   "map3_rises": 0.795
+  },
+  "steady": {
+   "n": 1406,
+   "ground_rate": 0.018,
+   "ba1": 10.0,
+   "map_start": 113.3,
+   "map_rate": 2.47,
+   "map_rises": 0.697,
+   "map3_rate": 2.38,
+   "map3_rises": 0.7987
+  },
+  "lost": {
+   "n": 848,
+   "ground_rate": -0.934,
+   "ba1": 22.1,
+   "map_start": 139.2,
+   "map_rate": -0.36,
+   "map_rises": 0.4811,
+   "map3_rate": -0.08,
+   "map3_rises": 0.5613
+  }
+ },
+ "grew_minus_lost_map_rate": 2.56,
+ "grew_minus_lost_ci": [
+  1.709,
+  3.542
+ ],
+ "lost_over_1_per_year": {
+  "n": 284,
+  "map_rate": -2.54,
+  "map_falls": 0.5775
+ }
+}

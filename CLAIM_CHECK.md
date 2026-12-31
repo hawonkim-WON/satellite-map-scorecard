@@ -1,6 +1,6 @@
 # What a public map can and cannot confirm, by kind of claim
 
-This page regroups the thirty-one rows of the scorecard (see `README.md`) by the kind of statement a land or carbon project makes. **Nothing here was newly measured**: every number is copied from a row, and the conditions of that row (region, size of the objects, limits of the record) come with it.
+This page regroups the rows of the scorecard (see `README.md`) by the kind of statement a land or carbon project makes. **Nothing here was newly measured**: every number is copied from a row, and the conditions of that row (region, size of the objects, limits of the record) come with it.
 
 **The "verdict" column is our judgement, not the result of a rule set in advance.**
 - **usable** – the map largely agreed with the government record.
@@ -46,9 +46,10 @@ Almost every row is from Canada (Quebec, British Columbia) or Europe. Nothing wa
 | Biomass is x t/ha | ESA CCI Biomass (100 m) | Field mean 110, map mean 182 Mg/ha; error 80, more than twice that of writing the mean (34) (row 8) | not usable | Read 1.7 times too heavy in southern Quebec; worse in low stands. |
 | Harvest removed x of the biomass | same | Map value falls by only 34% after a clearcut (row 9) | not usable | The direction is seen (79% of clearcuts fall by more than 20%), the size is not. |
 | Trees are x m tall | Meta / WRI and GLAD height maps | Error 5.0–5.7 m against lidar, about 5 m too low (row 5); 6.0–6.9 m against ground measurements, no better than writing the mean (row 28) | not usable | Separates forest from non-forest; does not resolve height differences inside mature forest. |
+| The forest grew and gained x of biomass | same (difference of two years) | Rank correlation 0.18 with the change of basal area on the ground; stands that grew and stands that stayed the same get the same rise; 48% of stands that lost get a rise (row 32) | not usable | Units (basal area against biomass) and periods differ. Newly planted ground not measured. |
 | Ground elevation under forest | Copernicus DEM GLO-30 | 4.4 m too high in forest; within 0.3 m on open ground (row 13) | conditional | In forest it sees the middle of the trees, not the ground. |
 
-Not measured in this group: **carbon gained as a forest grows** (the central claim of planting projects). Only the losing side was measured (row 9).
+Row 32 was added after this page was first written. Growth on newly planted ground, starting from zero, is still not measured.
 
 ## 5. "It burned / it flooded / there is water"
 
@@ -85,7 +86,7 @@ Not measured in this group: **carbon gained as a forest grows** (the central cla
 | Blank | Why it matters | What blocks it |
 |---|---|---|
 | Tropical forest (harvest, forest maps, biomass) | Most forest carbon projects and most EUDR commodities are tropical | No open record independent of satellites found yet |
-| Carbon gained as forest grows | The central claim of planting and regrowth projects | Needs plots measured twice |
+| Growth on newly planted ground | The central claim of planting projects; row 32 covers standing forest only | Needs an open record with the planting year and later measurements |
 | Rice fields and water management | Methane projects | No open parcel-level record found |
 | Peatland, mangrove, saltmarsh | Blue carbon and peat projects | No open record obtained |
 | How severely a fire burned | Needed to turn row 31 into an error rate | The British Columbia severity record is not openly licensed |

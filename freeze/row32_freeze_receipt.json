@@ -1,0 +1,6 @@
+{"frozen": "2026-12-31", "row": "Change of the ESA CCI Biomass map against the change of basal area at Quebec permanent sample plots measured twice",
+ "sha256": {"src/prep_growth.py": "128ab1476b8699d8deaccc822ea089fce8d094457e384bf2ae3a52863b3e13bb", "src/sample_two_years.py": "a47c4ea50f38379c7465178ddcd54a94cdd8c081492500886c6a883c147de509", "src/summarise_growth.py": "7db6b492b9e517ef4c7b2fcb554db06b21c6caaad1f9dc9abca0a6f52a015da6",
+  "config/params.json": "a9b8dbbf717b156f3d544a01df6572714390ea865f3bfffed739718771368cb1", "freeze/frame_counts.json": "dbe4bc96f83f9789791b39668a764075fdf899fbef018dc72dda88fa4752e679", "freeze/test_plots.csv": "dbae786dcf7a2cecb43d99afb2fb35b12e38fa299edaedca9402edf9b7e29cff",
+  "PEP_GPKG.zip (downloaded 2026-12-31, not in the repository)": "a5deb82b8e05c3226f83eb8daa4842900b6564e31b30915d9215f8a031faa5e5"},
+ "state_at_freeze": "the map has been read only at the 975 development plots (9 blocks). The permanent plots have not been used in an earlier row (row 8 used the temporary plots of the 5th inventory; the map tiles are those of rows 8 and 9).",
+ "rules_set": "by the assistant before the development result was seen; nothing was changed after it"}

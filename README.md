@@ -1,7 +1,7 @@
 # Public satellite map scorecard
 
 Public satellite maps, each scored once against government records that were made without satellites.
-Thirty-one rows so far: two burned-area rows, one flood row, one land cover row, two tree height rows, one forest loss row, one forest baseline row, two biomass rows, two crop rows, two surface water rows, one elevation row, one wetland row, one forest type row, one tree cover row, one row that repeats the cropland and grassland test with a 100 m map, one buildings row, three rows on the year a forest loss map gives, three rows on what land cover maps say about a clearcut as years pass, one row on subtracting two yearly land cover maps, one row on a yearly land cover series made with one method, and three forest age rows.
+Thirty-two rows so far: two burned-area rows, one flood row, one land cover row, two tree height rows, one forest loss row, one forest baseline row, two biomass rows, two crop rows, two surface water rows, one elevation row, one wetland row, one forest type row, one tree cover row, one row that repeats the cropland and grassland test with a 100 m map, one buildings row, three rows on the year a forest loss map gives, three rows on what land cover maps say about a clearcut as years pass, one row on subtracting two yearly land cover maps, one row on a yearly land cover series made with one method, three forest age rows, and one row on growth.
 
 **By kind of claim:** [`CLAIM_CHECK.md`](CLAIM_CHECK.md) regroups the rows by the statement a project makes (forest or not, when it was cut, how old, how much carbon, fire and water, crops and land) and says for each what the tested map could and could not confirm. No new numbers; the verdicts are our judgement.
 The scoring rules were fixed and committed before the test data was scored.
@@ -40,6 +40,30 @@ so both numbers are shown. The low figure in row 1 reflects a gap in one distrib
 
 For reference, on the same 388 fires the Hansen Global Forest Change loss-year map marks 367 (94.6%).
 That map shows tree cover loss of any cause, including logging, so it is not a like-for-like burned-area map.
+
+## Row 32: does the change of a biomass map follow growth measured on the ground
+
+Map: ESA CCI Biomass v7.0 (100 m, yearly 2015–2024; the files of rows 8 and 9), read in two years and subtracted.
+Record: Quebec permanent sample plots (Placette-échantillon permanente, CC BY 4.0): the same 400 m² circle is measured again about every ten years.
+**The record has no biomass. We use the basal area of live trees (DBH over 9 cm, m²/ha), so the row compares direction and rank, not amounts.**
+Kept: plots whose last two measurements overlap the map period by 5 years or more (4,360). Ground rate = change of basal area per year between the two measurements. Map rate = (map at min(year 2, 2024) − map at max(year 1, 2015)) / years, in the cell of the plot centre.
+Blocks of map sheets were split at random: 975 development plots, 3,385 test plots (35 blocks; 3,381 read in both years). Rules were set before the development result was seen.
+
+**Headline: Spearman rank correlation between ground rate and map rate: 0.18 (95% interval 0.12–0.26).** With the mean of 3 × 3 cells: 0.20. Development: 0.09.
+
+| On the ground | Plots | Ground rate (m²/ha/yr) | Map rate (Mg/ha/yr) | Map says it rose | 3 × 3 cells: rate / rose |
+|---|---|---|---|---|---|
+| Grew (+0.2 or more) | 1,127 | +0.62 | +2.20 | 70.5% | +2.15 / 79.5% |
+| Steady | 1,406 | +0.02 | +2.47 | 69.7% | +2.38 / 79.9% |
+| Lost (−0.2 or less) | 848 | −0.93 | −0.36 | 48.1% | −0.08 / 56.1% |
+| All | 3,381 | −0.02 | +1.67 | 64.5% | |
+
+- The map does not separate stands that grew from stands that stayed the same: same rate, same share rising.
+- The map leans towards "rose" everywhere: the ground average is near zero while the map adds 1.67 Mg/ha a year, and it says "rose" for half of the stands that lost basal area. Of the plots that lost 1 m²/ha a year or more (284), the map falls in 57.8%.
+- The difference of the map rate between "grew" and "lost" is 2.56 Mg/ha/yr (1.71–3.54): the losing side is seen a little, as in row 9.
+- **The periods differ**: the two ground measurements are mostly 9–17 years apart, the two map years 5–9. We assume the ground change was even over its interval; a harvest or die-off before 2015 enters the ground side only.
+- **Units differ** (basal area against biomass). That does not explain why "steady" looks like "grew".
+- A 400 m² plot against a 1 ha cell. Managed forest of southern Quebec: almost no newly planted ground, where the result may differ. We did not re-read what the producer recommends for reading change from the yearly maps.
 
 ## Row 31: a forest age map against the year of recorded fires
 
@@ -909,6 +933,8 @@ were under water a year earlier. It does mean that a flood flag on this map is n
 
 35. The age of burned ground matches far less often than the age of cut ground: inside fire perimeters the map age points to the fire year at 20% of the points (57% inside clearcuts), with the condition that not everything inside a perimeter burned (row 31).
 
+36. The difference of two yearly biomass maps does not say whether a forest grew: stands that grew and stands that stayed the same get the same rise, and half of the stands that lost get a rise too (row 32). With row 9, neither the gain nor the loss can be confirmed with this map.
+
 ## Limits
 
 - Few regions: British Columbia for fire, English floodplains for flood, the European Union for land cover, forest and crops, southern and central Quebec for tree height, logging and biomass. Do not carry the numbers elsewhere.
@@ -918,6 +944,7 @@ were under water a year earlier. It does mean that a flood flag on this map is n
 - Row 3 is small: 59 outlines from 12 events, 31 of them from January 2024. Intervals are drawn by event.
 - Rows 2a and 2b are different products, so the two years are not pooled.
 - Rows 2 and 3 reuse the row 1 rules; they were not chosen separately. The row 4 rules were set before the 2022 survey was laid on any map. The row 5 rules were set before any map was read at a test plot; the lidar at the test plots had been read first, to compare its make-up with the development sheets.
+- Row 32: basal area against biomass; periods differ; almost no newly planted ground.
 - Row 31: not an error rate (perimeters contain unburned and non-forest ground); some outlines drawn from satellite images.
 - Row 30: how the ground age is measured not confirmed; tree age is not years since disturbance; almost no young plots.
 - Row 29: the matching sums were chosen from the development result; only recorded clearcuts; one reader fix after the freeze.
@@ -952,6 +979,7 @@ were under water a year earlier. It does mean that a flood flag on this map is n
 
 - `code/fire/` – mosaic builders (`mcd64.py`, `mcd64_fill.py`, `gabam.py`), `score_fire.py`, `summarise.py`, settings.
 - `code/flood/` – `score_flood.py`, `summarise_flood.py`, settings.
+- `code/growth/` – `prep_growth.py`, `sample_two_years.py`, `summarise_growth.py`, settings.
 - `code/age_fire/` – `frame_fire.py`, `sample_age_fire.py`, `summarise_age_fire.py`, settings.
 - `code/age_ground/` – `prep_age.py`, `sample_age_points.py`, `summarise_age_ground.py`, settings.
 - `code/forest_age/` – `sample_age.py`, `summarise_age.py`, settings, `tools/` (taking tiles out of the archives).
@@ -998,6 +1026,7 @@ The raw inputs are not included. They can be downloaded from the sources below.
 - ESA WorldCover 2020 v100 and 2021 v200 (CC BY 4.0), read from the ESA WorldCover bucket on AWS.
 - British Columbia RESULTS – Openings (`WHSE_FOREST_VEGETATION.RSLT_OPENING_SVW`), Open Government Licence – British Columbia, read from the province's WFS on 2026-12-29 (rows 25, 26, 27 and 29).
 - The Global 30m Forest Age Map (Natural vs. Planted Forest), Wang et al., Zenodo record 17636330, CC BY 4.0 (rows 29, 30 and 31; map tiles are not in this repository).
+- Quebec permanent sample plots (Placette-échantillon permanente), Gouvernement du Québec, CC BY 4.0, downloaded 2026-12-31 (row 32).
 - British Columbia Forest Inventory Ground Plots – Public Access (`WHSE_FOREST_VEGETATION.ISMC_FOREST_INVENTORY_SITES_SV`), Open Government Licence – British Columbia, read from the province's WFS on 2026-12-29 (rows 28 and 30).
 - Impact Observatory / Esri 10 m annual land use land cover (CC BY 4.0), read from AWS open data.
 - Meta / WRI global canopy height maps (Tolan et al. 2024), read from the Data for Good bucket on AWS.
@@ -1058,6 +1087,7 @@ The raw inputs are not included. They can be downloaded from the sources below.
 | 29 | `92c8e40`, 2026-12-29 23:18 (reader fix `ae07776`, 23:18) | `7585a93`, 2026-12-29 23:20 |
 | 30 | `fac795f`, 2026-12-30 03:10 | `9f6b8f3`, 2026-12-30 03:12 |
 | 31 | `f1166fe`, 2026-12-30 09:09 | `e8b996a`, 2026-12-30 09:11 |
+| 32 | `d7b0b5b`, 2026-12-31 08:47 | `56a3075`, 2026-12-31 08:48 |
 
   These hashes cannot be checked from outside. What can be checked is that the frozen file hashes in `freeze/` match the files in `code/`.
 
