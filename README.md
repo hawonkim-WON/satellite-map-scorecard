@@ -2,6 +2,8 @@
 
 Public satellite maps, each scored once against government records that were made without satellites.
 Thirty-one rows so far: two burned-area rows, one flood row, one land cover row, two tree height rows, one forest loss row, one forest baseline row, two biomass rows, two crop rows, two surface water rows, one elevation row, one wetland row, one forest type row, one tree cover row, one row that repeats the cropland and grassland test with a 100 m map, one buildings row, three rows on the year a forest loss map gives, three rows on what land cover maps say about a clearcut as years pass, one row on subtracting two yearly land cover maps, one row on a yearly land cover series made with one method, and three forest age rows.
+
+**By kind of claim:** [`CLAIM_CHECK.md`](CLAIM_CHECK.md) regroups the rows by the statement a project makes (forest or not, when it was cut, how old, how much carbon, fire and water, crops and land) and says for each what the tested map could and could not confirm. No new numbers; the verdicts are our judgement.
 The scoring rules were fixed and committed before the test data was scored.
 
 This is a research note. It is not a product claim, and the numbers describe these maps in the regions tested only.
