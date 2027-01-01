@@ -33,6 +33,7 @@
 - `row30_age_ground/` – `test_summary.json`, `test_sampled.csv` (one row per ground plot: `age_m` measured age, `age_2024`, then `centre` = map age of the centre cell, `aged` = cells of the 3 × 3 window with an age, `mode` = their most frequent age, `nf` = cells from the natural-forest file).
 - `row31_age_fire/` – `test_summary.json` (also by year and by source of the outline), `test_sampled.csv` (one row per point: fire id, fire year, cause, size, source, block, position, `age` = map age, `src` = natural-forest file, planted-forest file or none).
 - `row32_growth/` – `test_summary.json`, `test_sampled.csv` (one row per permanent plot: `y1`, `y2` years of the two measurements, `ba1`, `ba2` live basal area m²/ha, `g_rate`, `ya`, `yb` map years, `agb_a`, `agb_b` map values, `agb3_a`, `agb3_b` means of 3 × 3 cells).
+- `row33_shrub_tree/` – `test_summary.json`, `test_sampled.csv` (one row per point: `cls` ST tall shrub, SL low shrub, TC/TB/TM trees; inventory fields; `glad_m`, `tc2000`, `lossyear`, `wc`, `meta_p95`).
 
 Column notes
 

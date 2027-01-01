@@ -1,0 +1,11 @@
+{
+ "frozen_utc": "2027-01-01T11:53",
+ "sha256": {
+  "config/params.json": "40320ba95a22949b09b4bff29a535213f358d6748b56311ef1c0fa913f2e4e77",
+  "freeze/frame_counts.json": "84a9dadfba81f9c181855db5a2f4b3187b25e2a5598df65d8c32424390830924",
+  "freeze/test_plots.csv": "47b0f9f3ed2fe42394c3bff0d4fdce6747f23ecbf2614deeafc5db31a8ac65ba",
+  "src/frame_vri.py": "93d75b389a351df0a2a212069b1c85078c1fe15ba24aee02478d8f5c8fb3f85d",
+  "src/sample_maps.py": "343fe4c32637cecd54e4b8dcadebf9752ee41de0fd4f7b50bd5d4688ce6d1b9a",
+  "src/summarise_shrub.py": "97247c9608ca907594a330d480862132df096cc3f57c55b41a8a95c248dc8e4d"
+ }
+}

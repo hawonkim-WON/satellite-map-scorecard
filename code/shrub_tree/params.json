@@ -1,0 +1,4 @@
+{"tile_m": 20000, "x_range": [200000, 1880000], "y_range": [360000, 1740000], "n_tiles": 1000, "tile_seed": 20270401,
+ "dev_share": 0.25, "split_seed": 20270402, "classes": ["ST", "SL", "TC", "TB", "TM"], "max_per_class_per_tile": 10,
+ "ref_years": [2010, 2020], "min_area_ha": 5, "min_cover_pct": 80, "inner_m": 40, "point_seed": 20270403, "plot_m": 30,
+ "tree_height_m": 5, "treecover_pct": 30, "resamples": 2000, "seed": 20270404}

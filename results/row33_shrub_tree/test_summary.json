@@ -1,0 +1,892 @@
+{
+ "points": {
+  "tall_shrub": 655,
+  "low_shrub": 827,
+  "tree": 2627,
+  "tree_ge5m": 2580,
+  "tall_shrub_density_DE": 395,
+  "tall_shrub_density_OP": 249,
+  "tall_shrub_density_SP": 11,
+  "tall_shrub_ref_2010_14": 234,
+  "tall_shrub_ref_2015_20": 421,
+  "tall_shrub_no_recorded_tree_cover": 155,
+  "tall_shrub_no_loss_in_map": 637,
+  "tall_shrub_height_le4m": 461,
+  "tall_shrub_zone_CWH": 112,
+  "tall_shrub_zone_ESSF": 166,
+  "tall_shrub_zone_SBS": 170
+ },
+ "shares": {
+  "tall_shrub": {
+   "glad_ge5m": {
+    "n": 653,
+    "tiles": 96,
+    "share": 0.7596,
+    "ci95": [
+     0.7078,
+     0.8069
+    ]
+   },
+   "hansen_tc2000_ge30": {
+    "n": 655,
+    "tiles": 96,
+    "share": 0.8107,
+    "ci95": [
+     0.769,
+     0.8509
+    ]
+   },
+   "worldcover_tree": {
+    "n": 655,
+    "tiles": 96,
+    "share": 0.6809,
+    "ci95": [
+     0.6235,
+     0.7341
+    ]
+   },
+   "worldcover_shrub": {
+    "n": 655,
+    "tiles": 96,
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "meta_p95_ge5m": {
+    "n": 655,
+    "tiles": 96,
+    "share": 0.345,
+    "ci95": [
+     0.2901,
+     0.4014
+    ]
+   },
+   "glad_and_hansen": {
+    "n": 653,
+    "tiles": 96,
+    "share": 0.6998,
+    "ci95": [
+     0.6483,
+     0.751
+    ]
+   }
+  },
+  "low_shrub": {
+   "glad_ge5m": {
+    "n": 810,
+    "tiles": 115,
+    "share": 0.4309,
+    "ci95": [
+     0.3835,
+     0.4761
+    ]
+   },
+   "hansen_tc2000_ge30": {
+    "n": 827,
+    "tiles": 115,
+    "share": 0.4389,
+    "ci95": [
+     0.3863,
+     0.4962
+    ]
+   },
+   "worldcover_tree": {
+    "n": 827,
+    "tiles": 115,
+    "share": 0.347,
+    "ci95": [
+     0.31,
+     0.3856
+    ]
+   },
+   "worldcover_shrub": {
+    "n": 827,
+    "tiles": 115,
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "meta_p95_ge5m": {
+    "n": 827,
+    "tiles": 115,
+    "share": 0.0931,
+    "ci95": [
+     0.0711,
+     0.1159
+    ]
+   },
+   "glad_and_hansen": {
+    "n": 810,
+    "tiles": 115,
+    "share": 0.3025,
+    "ci95": [
+     0.2598,
+     0.3477
+    ]
+   }
+  },
+  "tree": {
+   "glad_ge5m": {
+    "n": 2608,
+    "tiles": 134,
+    "share": 0.9118,
+    "ci95": [
+     0.8977,
+     0.9244
+    ]
+   },
+   "hansen_tc2000_ge30": {
+    "n": 2627,
+    "tiles": 134,
+    "share": 0.9326,
+    "ci95": [
+     0.9182,
+     0.9458
+    ]
+   },
+   "worldcover_tree": {
+    "n": 2627,
+    "tiles": 134,
+    "share": 0.9551,
+    "ci95": [
+     0.9432,
+     0.9659
+    ]
+   },
+   "worldcover_shrub": {
+    "n": 2627,
+    "tiles": 134,
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "meta_p95_ge5m": {
+    "n": 2627,
+    "tiles": 134,
+    "share": 0.8592,
+    "ci95": [
+     0.8346,
+     0.8812
+    ]
+   },
+   "glad_and_hansen": {
+    "n": 2608,
+    "tiles": 134,
+    "share": 0.8788,
+    "ci95": [
+     0.862,
+     0.8942
+    ]
+   }
+  },
+  "tree_ge5m": {
+   "glad_ge5m": {
+    "n": 2561,
+    "tiles": 134,
+    "share": 0.9125,
+    "ci95": [
+     0.8984,
+     0.926
+    ]
+   },
+   "hansen_tc2000_ge30": {
+    "n": 2580,
+    "tiles": 134,
+    "share": 0.9341,
+    "ci95": [
+     0.9186,
+     0.9478
+    ]
+   },
+   "worldcover_tree": {
+    "n": 2580,
+    "tiles": 134,
+    "share": 0.9566,
+    "ci95": [
+     0.9439,
+     0.9673
+    ]
+   },
+   "worldcover_shrub": {
+    "n": 2580,
+    "tiles": 134,
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "meta_p95_ge5m": {
+    "n": 2580,
+    "tiles": 134,
+    "share": 0.8612,
+    "ci95": [
+     0.8356,
+     0.8844
+    ]
+   },
+   "glad_and_hansen": {
+    "n": 2561,
+    "tiles": 134,
+    "share": 0.8809,
+    "ci95": [
+     0.8635,
+     0.8973
+    ]
+   }
+  },
+  "tall_shrub_density_DE": {
+   "glad_ge5m": {
+    "n": 394,
+    "tiles": 77,
+    "share": 0.8096,
+    "ci95": [
+     0.752,
+     0.8652
+    ]
+   },
+   "hansen_tc2000_ge30": {
+    "n": 395,
+    "tiles": 77,
+    "share": 0.8582,
+    "ci95": [
+     0.8163,
+     0.8981
+    ]
+   },
+   "worldcover_tree": {
+    "n": 395,
+    "tiles": 77,
+    "share": 0.6785,
+    "ci95": [
+     0.6089,
+     0.7494
+    ]
+   },
+   "worldcover_shrub": {
+    "n": 395,
+    "tiles": 77,
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "meta_p95_ge5m": {
+    "n": 395,
+    "tiles": 77,
+    "share": 0.3519,
+    "ci95": [
+     0.2812,
+     0.4279
+    ]
+   },
+   "glad_and_hansen": {
+    "n": 394,
+    "tiles": 77,
+    "share": 0.7716,
+    "ci95": [
+     0.7102,
+     0.8253
+    ]
+   }
+  },
+  "tall_shrub_density_OP": {
+   "glad_ge5m": {
+    "n": 248,
+    "tiles": 78,
+    "share": 0.6935,
+    "ci95": [
+     0.6239,
+     0.7611
+    ]
+   },
+   "hansen_tc2000_ge30": {
+    "n": 249,
+    "tiles": 78,
+    "share": 0.751,
+    "ci95": [
+     0.6833,
+     0.8165
+    ]
+   },
+   "worldcover_tree": {
+    "n": 249,
+    "tiles": 78,
+    "share": 0.6948,
+    "ci95": [
+     0.6111,
+     0.7703
+    ]
+   },
+   "worldcover_shrub": {
+    "n": 249,
+    "tiles": 78,
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "meta_p95_ge5m": {
+    "n": 249,
+    "tiles": 78,
+    "share": 0.3414,
+    "ci95": [
+     0.2641,
+     0.4231
+    ]
+   },
+   "glad_and_hansen": {
+    "n": 248,
+    "tiles": 78,
+    "share": 0.5968,
+    "ci95": [
+     0.5187,
+     0.6694
+    ]
+   }
+  },
+  "tall_shrub_density_SP": {
+   "glad_ge5m": {
+    "n": 11,
+    "tiles": 10,
+    "share": 0.4545,
+    "ci95": [
+     0.1818,
+     0.7273
+    ]
+   },
+   "hansen_tc2000_ge30": {
+    "n": 11,
+    "tiles": 10,
+    "share": 0.4545,
+    "ci95": [
+     0.2,
+     0.7273
+    ]
+   },
+   "worldcover_tree": {
+    "n": 11,
+    "tiles": 10,
+    "share": 0.4545,
+    "ci95": [
+     0.1818,
+     0.7273
+    ]
+   },
+   "worldcover_shrub": {
+    "n": 11,
+    "tiles": 10,
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "meta_p95_ge5m": {
+    "n": 11,
+    "tiles": 10,
+    "share": 0.1818,
+    "ci95": [
+     0.0,
+     0.385
+    ]
+   },
+   "glad_and_hansen": {
+    "n": 11,
+    "tiles": 10,
+    "share": 0.4545,
+    "ci95": [
+     0.1818,
+     0.7273
+    ]
+   }
+  },
+  "tall_shrub_ref_2010_14": {
+   "glad_ge5m": {
+    "n": 234,
+    "tiles": 43,
+    "share": 0.8034,
+    "ci95": [
+     0.7108,
+     0.8848
+    ]
+   },
+   "hansen_tc2000_ge30": {
+    "n": 234,
+    "tiles": 43,
+    "share": 0.8419,
+    "ci95": [
+     0.7732,
+     0.897
+    ]
+   },
+   "worldcover_tree": {
+    "n": 234,
+    "tiles": 43,
+    "share": 0.765,
+    "ci95": [
+     0.6875,
+     0.8367
+    ]
+   },
+   "worldcover_shrub": {
+    "n": 234,
+    "tiles": 43,
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "meta_p95_ge5m": {
+    "n": 234,
+    "tiles": 43,
+    "share": 0.3974,
+    "ci95": [
+     0.3086,
+     0.4869
+    ]
+   },
+   "glad_and_hansen": {
+    "n": 234,
+    "tiles": 43,
+    "share": 0.7607,
+    "ci95": [
+     0.6667,
+     0.8434
+    ]
+   }
+  },
+  "tall_shrub_ref_2015_20": {
+   "glad_ge5m": {
+    "n": 419,
+    "tiles": 56,
+    "share": 0.7351,
+    "ci95": [
+     0.6771,
+     0.7902
+    ]
+   },
+   "hansen_tc2000_ge30": {
+    "n": 421,
+    "tiles": 56,
+    "share": 0.7933,
+    "ci95": [
+     0.7401,
+     0.8442
+    ]
+   },
+   "worldcover_tree": {
+    "n": 421,
+    "tiles": 56,
+    "share": 0.6342,
+    "ci95": [
+     0.5682,
+     0.6994
+    ]
+   },
+   "worldcover_shrub": {
+    "n": 421,
+    "tiles": 56,
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "meta_p95_ge5m": {
+    "n": 421,
+    "tiles": 56,
+    "share": 0.3159,
+    "ci95": [
+     0.2483,
+     0.3873
+    ]
+   },
+   "glad_and_hansen": {
+    "n": 419,
+    "tiles": 56,
+    "share": 0.6659,
+    "ci95": [
+     0.6061,
+     0.7283
+    ]
+   }
+  },
+  "tall_shrub_no_recorded_tree_cover": {
+   "glad_ge5m": {
+    "n": 155,
+    "tiles": 58,
+    "share": 0.6323,
+    "ci95": [
+     0.5369,
+     0.7205
+    ]
+   },
+   "hansen_tc2000_ge30": {
+    "n": 155,
+    "tiles": 58,
+    "share": 0.6903,
+    "ci95": [
+     0.5974,
+     0.7719
+    ]
+   },
+   "worldcover_tree": {
+    "n": 155,
+    "tiles": 58,
+    "share": 0.5677,
+    "ci95": [
+     0.4654,
+     0.6667
+    ]
+   },
+   "worldcover_shrub": {
+    "n": 155,
+    "tiles": 58,
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "meta_p95_ge5m": {
+    "n": 155,
+    "tiles": 58,
+    "share": 0.2065,
+    "ci95": [
+     0.1216,
+     0.3077
+    ]
+   },
+   "glad_and_hansen": {
+    "n": 155,
+    "tiles": 58,
+    "share": 0.5806,
+    "ci95": [
+     0.4793,
+     0.6752
+    ]
+   }
+  },
+  "tall_shrub_no_loss_in_map": {
+   "glad_ge5m": {
+    "n": 635,
+    "tiles": 95,
+    "share": 0.7591,
+    "ci95": [
+     0.7087,
+     0.8092
+    ]
+   },
+   "hansen_tc2000_ge30": {
+    "n": 637,
+    "tiles": 95,
+    "share": 0.81,
+    "ci95": [
+     0.7689,
+     0.8517
+    ]
+   },
+   "worldcover_tree": {
+    "n": 637,
+    "tiles": 95,
+    "share": 0.6813,
+    "ci95": [
+     0.6236,
+     0.7365
+    ]
+   },
+   "worldcover_shrub": {
+    "n": 637,
+    "tiles": 95,
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "meta_p95_ge5m": {
+    "n": 637,
+    "tiles": 95,
+    "share": 0.3454,
+    "ci95": [
+     0.29,
+     0.4017
+    ]
+   },
+   "glad_and_hansen": {
+    "n": 635,
+    "tiles": 95,
+    "share": 0.6992,
+    "ci95": [
+     0.6479,
+     0.7477
+    ]
+   }
+  },
+  "tall_shrub_height_le4m": {
+   "glad_ge5m": {
+    "n": 459,
+    "tiles": 91,
+    "share": 0.7059,
+    "ci95": [
+     0.6472,
+     0.7618
+    ]
+   },
+   "hansen_tc2000_ge30": {
+    "n": 461,
+    "tiles": 91,
+    "share": 0.7679,
+    "ci95": [
+     0.7193,
+     0.8139
+    ]
+   },
+   "worldcover_tree": {
+    "n": 461,
+    "tiles": 91,
+    "share": 0.6399,
+    "ci95": [
+     0.5864,
+     0.6907
+    ]
+   },
+   "worldcover_shrub": {
+    "n": 461,
+    "tiles": 91,
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "meta_p95_ge5m": {
+    "n": 461,
+    "tiles": 91,
+    "share": 0.269,
+    "ci95": [
+     0.2201,
+     0.3211
+    ]
+   },
+   "glad_and_hansen": {
+    "n": 459,
+    "tiles": 91,
+    "share": 0.6449,
+    "ci95": [
+     0.5873,
+     0.7024
+    ]
+   }
+  },
+  "tall_shrub_zone_CWH": {
+   "glad_ge5m": {
+    "n": 111,
+    "tiles": 23,
+    "share": 0.7207,
+    "ci95": [
+     0.625,
+     0.8074
+    ]
+   },
+   "hansen_tc2000_ge30": {
+    "n": 112,
+    "tiles": 23,
+    "share": 0.7679,
+    "ci95": [
+     0.6452,
+     0.8692
+    ]
+   },
+   "worldcover_tree": {
+    "n": 112,
+    "tiles": 23,
+    "share": 0.5714,
+    "ci95": [
+     0.4388,
+     0.697
+    ]
+   },
+   "worldcover_shrub": {
+    "n": 112,
+    "tiles": 23,
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "meta_p95_ge5m": {
+    "n": 112,
+    "tiles": 23,
+    "share": 0.375,
+    "ci95": [
+     0.2477,
+     0.5
+    ]
+   },
+   "glad_and_hansen": {
+    "n": 111,
+    "tiles": 23,
+    "share": 0.6667,
+    "ci95": [
+     0.5568,
+     0.7712
+    ]
+   }
+  },
+  "tall_shrub_zone_ESSF": {
+   "glad_ge5m": {
+    "n": 166,
+    "tiles": 36,
+    "share": 0.6807,
+    "ci95": [
+     0.5731,
+     0.7792
+    ]
+   },
+   "hansen_tc2000_ge30": {
+    "n": 166,
+    "tiles": 36,
+    "share": 0.7711,
+    "ci95": [
+     0.6882,
+     0.8457
+    ]
+   },
+   "worldcover_tree": {
+    "n": 166,
+    "tiles": 36,
+    "share": 0.5964,
+    "ci95": [
+     0.5167,
+     0.6721
+    ]
+   },
+   "worldcover_shrub": {
+    "n": 166,
+    "tiles": 36,
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "meta_p95_ge5m": {
+    "n": 166,
+    "tiles": 36,
+    "share": 0.1566,
+    "ci95": [
+     0.0903,
+     0.2374
+    ]
+   },
+   "glad_and_hansen": {
+    "n": 166,
+    "tiles": 36,
+    "share": 0.6386,
+    "ci95": [
+     0.5322,
+     0.7356
+    ]
+   }
+  },
+  "tall_shrub_zone_SBS": {
+   "glad_ge5m": {
+    "n": 170,
+    "tiles": 26,
+    "share": 0.9294,
+    "ci95": [
+     0.8791,
+     0.9683
+    ]
+   },
+   "hansen_tc2000_ge30": {
+    "n": 170,
+    "tiles": 26,
+    "share": 0.8765,
+    "ci95": [
+     0.8173,
+     0.9241
+    ]
+   },
+   "worldcover_tree": {
+    "n": 170,
+    "tiles": 26,
+    "share": 0.8294,
+    "ci95": [
+     0.7296,
+     0.9006
+    ]
+   },
+   "worldcover_shrub": {
+    "n": 170,
+    "tiles": 26,
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "meta_p95_ge5m": {
+    "n": 170,
+    "tiles": 26,
+    "share": 0.5235,
+    "ci95": [
+     0.4193,
+     0.6303
+    ]
+   },
+   "glad_and_hansen": {
+    "n": 170,
+    "tiles": 26,
+    "share": 0.8529,
+    "ci95": [
+     0.7778,
+     0.912
+    ]
+   }
+  }
+ },
+ "balanced_accuracy_tree_ge5m_vs_tall_shrub": {
+  "glad_ge5m": 0.576,
+  "hansen_tc2000_ge30": 0.562,
+  "worldcover_tree": 0.638,
+  "meta_p95_ge5m": 0.758,
+  "glad_and_hansen": 0.591
+ },
+ "median_height_m": {
+  "tall_shrub": {
+   "glad_m": 12.0,
+   "meta_p95": 2.0
+  },
+  "low_shrub": {
+   "glad_m": 0.0,
+   "meta_p95": 0.0
+  },
+  "tree": {
+   "glad_m": 17.0,
+   "meta_p95": 12.0
+  },
+  "tree_ge5m": {
+   "glad_m": 17.0,
+   "meta_p95": 12.0
+  }
+ },
+ "worldcover_classes_tall_shrub": {
+  "10.0": 0.681,
+  "30.0": 0.304,
+  "100.0": 0.014,
+  "40.0": 0.002
+ }
+}

@@ -1,7 +1,7 @@
 # Public satellite map scorecard
 
 Public satellite maps, each scored once against government records that were made without satellites.
-Thirty-two rows so far: two burned-area rows, one flood row, one land cover row, two tree height rows, one forest loss row, one forest baseline row, two biomass rows, two crop rows, two surface water rows, one elevation row, one wetland row, one forest type row, one tree cover row, one row that repeats the cropland and grassland test with a 100 m map, one buildings row, three rows on the year a forest loss map gives, three rows on what land cover maps say about a clearcut as years pass, one row on subtracting two yearly land cover maps, one row on a yearly land cover series made with one method, three forest age rows, and one row on growth.
+Thirty-three rows so far: two burned-area rows, one flood row, one land cover row, two tree height rows, one forest loss row, one forest baseline row, two biomass rows, two crop rows, two surface water rows, one elevation row, one wetland row, one forest type row, one tree cover row, one row that repeats the cropland and grassland test with a 100 m map, one buildings row, three rows on the year a forest loss map gives, three rows on what land cover maps say about a clearcut as years pass, one row on subtracting two yearly land cover maps, one row on a yearly land cover series made with one method, three forest age rows, one row on growth, and one row on tall shrubs.
 
 **By kind of claim:** [`CLAIM_CHECK.md`](CLAIM_CHECK.md) regroups the rows by the statement a project makes (forest or not, when it was cut, how old, how much carbon, fire and water, crops and land) and says for each what the tested map could and could not confirm. No new numbers; the verdicts are our judgement.
 The scoring rules were fixed and committed before the test data was scored.
@@ -40,6 +40,31 @@ so both numbers are shown. The low figure in row 1 reflects a gap in one distrib
 
 For reference, on the same 388 fires the Hansen Global Forest Change loss-year map marks 367 (94.6%).
 That map shows tree cover loss of any cause, including logging, so it is not a like-for-like burned-area map.
+
+## Row 33: do the maps call tall shrubs trees
+
+Maps: GLAD land cover 2020 (30 m, height carried by its tree classes), Hansen tree cover 2000 (30 m), ESA WorldCover 2021 v200 (10 m, most frequent class of 3 × 3 cells), Meta / WRI canopy height (about 1 m, 95th percentile in a 30 m square).
+Record: British Columbia Vegetation Resources Inventory 2025, rank 1 layer (Open Government Licence – British Columbia). People read air photos and give each polygon a cover class: tall shrub (2 m or more), low shrub, or trees.
+Kept: photo year 2010–2020, 5 ha or more, first cover at least 80% of the polygon, no harvest or disturbance recorded. 1,000 random 20 km tiles; up to 10 polygons per class and tile; one random point per polygon, 40 m or more inside. 25% of the tiles for development, 75% for the test.
+The topic was chosen knowing rows 5 and 28. Rules were written before the development result was seen; after it we added two breakdowns (shrub height up to 4 m, and the separation column), not the headline.
+
+**Headline: of 655 points in tall shrub, GLAD 2020 gives a tree height of 5 m or more at 76.0% (95% interval 70.8–80.7, resampled by tile).** Development: 77.3%.
+
+| Map (what counts as tree) | Tall shrub (655) | Low shrub (827) | Trees of 5 m or more (2,580) | Separation (0.5 = coin) |
+|---|---|---|---|---|
+| GLAD 2020 height, 5 m or more | 76.0% (70.8–80.7) | 43.1% | 91.3% | 0.58 |
+| Hansen tree cover 2000, 30% or more | 81.1% (76.9–85.1) | 43.9% | 93.4% | 0.56 |
+| Both of these | 70.0% (64.8–75.1) | 30.3% | 88.1% | 0.59 |
+| ESA WorldCover 2021, tree class | 68.1% (62.4–73.4) | 34.7% | 95.7% | 0.64 |
+| Meta height, 5 m or more | **34.5%** (29.0–40.1) | 9.3% | 86.1% | **0.76** |
+
+Separation = mean of the share of trees called tree and the share of tall shrub not called tree.
+
+- WorldCover has a shrubland class; it was not given to any of the 655 tall shrub points (68% tree, 30% grassland).
+- GLAD and Hansen agree on "tree" at 70% of tall shrub points. They come from the same laboratory and the same satellites: their agreement is not a confirmation.
+- **The shrub polygons are not pure.** They may hold some trees, and 500 of the 655 points lie in polygons with a tree cover value. In the 155 without one, GLAD still says tree at 63.2% (Meta 20.7%). With shrub height read as 4 m or less: 70.6% (Meta 26.9%).
+- Photo years and map years differ, so some shrub may have grown into trees; for photos from 2015–2020 the GLAD share is 73.5%.
+- The error of the photo reading is not measured, and the class of a polygon is applied to one point in it. Shares are not area-weighted. British Columbia only; shrubs elsewhere may behave differently. We did not check whether any map used this inventory in training.
 
 ## Row 32: does the change of a biomass map follow growth measured on the ground
 
@@ -935,6 +960,8 @@ were under water a year earlier. It does mean that a flood flag on this map is n
 
 36. The difference of two yearly biomass maps does not say whether a forest grew: stands that grew and stands that stayed the same get the same rise, and half of the stands that lost get a rise too (row 32). With row 9, neither the gain nor the loss can be confirmed with this map.
 
+37. Three of four forest maps call most tall shrub trees (GLAD 76%, Hansen 81%, WorldCover 68%); the 1 m Meta height map does so at 35% (row 33). Two of them agreeing on "tree" does not rule out shrub.
+
 ## Limits
 
 - Few regions: British Columbia for fire, English floodplains for flood, the European Union for land cover, forest and crops, southern and central Quebec for tree height, logging and biomass. Do not carry the numbers elsewhere.
@@ -944,6 +971,7 @@ were under water a year earlier. It does mean that a flood flag on this map is n
 - Row 3 is small: 59 outlines from 12 events, 31 of them from January 2024. Intervals are drawn by event.
 - Rows 2a and 2b are different products, so the two years are not pooled.
 - Rows 2 and 3 reuse the row 1 rules; they were not chosen separately. The row 4 rules were set before the 2022 survey was laid on any map. The row 5 rules were set before any map was read at a test plot; the lidar at the test plots had been read first, to compare its make-up with the development sheets.
+- Row 33: shrub polygons may hold some trees; photo and map years differ; British Columbia only.
 - Row 32: basal area against biomass; periods differ; almost no newly planted ground.
 - Row 31: not an error rate (perimeters contain unburned and non-forest ground); some outlines drawn from satellite images.
 - Row 30: how the ground age is measured not confirmed; tree age is not years since disturbance; almost no young plots.
@@ -979,6 +1007,7 @@ were under water a year earlier. It does mean that a flood flag on this map is n
 
 - `code/fire/` – mosaic builders (`mcd64.py`, `mcd64_fill.py`, `gabam.py`), `score_fire.py`, `summarise.py`, settings.
 - `code/flood/` – `score_flood.py`, `summarise_flood.py`, settings.
+- `code/shrub_tree/` – `frame_vri.py`, `sample_maps.py`, `summarise_shrub.py`, settings.
 - `code/growth/` – `prep_growth.py`, `sample_two_years.py`, `summarise_growth.py`, settings.
 - `code/age_fire/` – `frame_fire.py`, `sample_age_fire.py`, `summarise_age_fire.py`, settings.
 - `code/age_ground/` – `prep_age.py`, `sample_age_points.py`, `summarise_age_ground.py`, settings.
@@ -1026,6 +1055,7 @@ The raw inputs are not included. They can be downloaded from the sources below.
 - ESA WorldCover 2020 v100 and 2021 v200 (CC BY 4.0), read from the ESA WorldCover bucket on AWS.
 - British Columbia RESULTS – Openings (`WHSE_FOREST_VEGETATION.RSLT_OPENING_SVW`), Open Government Licence – British Columbia, read from the province's WFS on 2026-12-29 (rows 25, 26, 27 and 29).
 - The Global 30m Forest Age Map (Natural vs. Planted Forest), Wang et al., Zenodo record 17636330, CC BY 4.0 (rows 29, 30 and 31; map tiles are not in this repository).
+- BC Vegetation Resources Inventory 2025, rank 1 layer (`WHSE_FOREST_VEGETATION.VEG_COMP_LYR_R1_POLY`), Province of British Columbia, Open Government Licence – British Columbia, read 2027-01-01 (row 33; maps as in rows 5, 4 and 6, plus Hansen tree cover 2000).
 - Quebec permanent sample plots (Placette-échantillon permanente), Gouvernement du Québec, CC BY 4.0, downloaded 2026-12-31 (row 32).
 - British Columbia Forest Inventory Ground Plots – Public Access (`WHSE_FOREST_VEGETATION.ISMC_FOREST_INVENTORY_SITES_SV`), Open Government Licence – British Columbia, read from the province's WFS on 2026-12-29 (rows 28 and 30).
 - Impact Observatory / Esri 10 m annual land use land cover (CC BY 4.0), read from AWS open data.
@@ -1088,6 +1118,7 @@ The raw inputs are not included. They can be downloaded from the sources below.
 | 30 | `fac795f`, 2026-12-30 03:10 | `9f6b8f3`, 2026-12-30 03:12 |
 | 31 | `f1166fe`, 2026-12-30 09:09 | `e8b996a`, 2026-12-30 09:11 |
 | 32 | `d7b0b5b`, 2026-12-31 08:47 | `56a3075`, 2026-12-31 08:48 |
+| 33 | `27fb524`, 2027-01-01 11:53 | `288540b`, 2027-01-01 11:56 |
 
   These hashes cannot be checked from outside. What can be checked is that the frozen file hashes in `freeze/` match the files in `code/`.
 

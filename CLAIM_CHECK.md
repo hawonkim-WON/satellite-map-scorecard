@@ -14,6 +14,8 @@ Almost every row is from Canada (Quebec, British Columbia) or Europe. Nothing wa
 | Claim | Map tested | Result | Verdict | Watch out for |
 |---|---|---|---|---|
 | It was forest at the reference date | JRC Global Forest Cover 2020 (10 m) | 94% of field-surveyed forest called forest; 2.3% of non-forest called forest (row 7) | usable | Forest under 5 m: only 62%. 21% of shrubland called forest. Europe only. |
+| These are trees, not shrubs (or the reverse) | GLAD height 2020, Hansen tree cover 2000, ESA WorldCover 2021 | 76%, 81% and 68% of tall shrub called tree (row 33) | not usable | GLAD and Hansen agree on "tree" at 70% of tall shrub points. British Columbia only. |
+| These are trees, not shrubs (or the reverse) | Meta / WRI canopy height (1 m) | 35% of tall shrub and 86% of trees of 5 m or more called tree (row 33) | conditional | Image dates differ from place to place: check the date. |
 | It is farmland, not forest | same | 1 of 2,585 cropland sites called forest (row 7) | usable | Orchards and shrubland are weaker. |
 | Tree cover is x% | Copernicus LC100 tree cover fraction (100 m) | Almost every forest gets more than 80%; class agreement 41%, below the constant guess of 46% (row 17) | not usable | "30% or more" is right (99.8%); differences above that are not resolved. |
 | It is conifer / broadleaf forest | Copernicus LC100 forest type (100 m) | Conifer and broadleaf swapped in 1.2%; three classes with "mixed": 64% (row 16) | conditional | Right for pure stands; the map overuses "mixed". |

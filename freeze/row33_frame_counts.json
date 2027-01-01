@@ -1,0 +1,31 @@
+{
+ "tiles_drawn": 1000,
+ "tiles_dev": 250,
+ "eligible_polygons": {
+  "ST": 3283,
+  "SL": 4960,
+  "TC": 111446,
+  "TB": 5044,
+  "TM": 6914
+ },
+ "points": {
+  "dev": {
+   "TC": 576,
+   "SL": 417,
+   "ST": 356,
+   "TM": 334,
+   "TB": 278
+  },
+  "test": {
+   "TC": 1272,
+   "SL": 827,
+   "TM": 728,
+   "ST": 655,
+   "TB": 627
+  }
+ },
+ "tiles_with_points": {
+  "dev": 59,
+  "test": 135
+ }
+}
